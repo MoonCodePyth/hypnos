@@ -369,3 +369,22 @@ est exactement ce qui manque à la plupart des prototypes indépendants.
   Forget*, arXiv 2512.23017) ou un LoRA par période sont des pistes d'amélioration.
 - Pour 30 souvenirs par nuit et un modèle de 1,5B, comptez quelques minutes à quelques dizaines de
   minutes selon le GPU. C'est à mesurer.
+
+**v1.3, passage sous WSL2** (Ubuntu 24.04, ROCm 7.2.1 via librocdxg, PyTorch 2.9.1, mêmes seuils de guardian que
+Windows) : seed 0 `hypnos_sqrt_x2` → **24/30 facts, retention 0,87, 5/5 nights, 2 h 21** (Windows : 25/30, 0,89,
+3 h 02). Résultats équivalents, environ **23 % plus rapide** à code identique. La calibration WSL donne un noise floor
+plus bas (tolérance 0,01 au lieu de 0,04) ; pour comparer à conditions égales, les seuils Windows ont été gardés.
+Ensuite : **batched generation** (examens, dreams, anchors, template anchors et NLL traités par lots de 16).
+Vérification avant run : `experiments/check_batch.py` (mêmes réponses ? combien plus rapide ?).
+Vérification `check_batch.py` (100 questions, modèle d'origine, lots de 16 triés par longueur) : génération **×5,6 plus
+rapide** (104,6 s → 18,8 s), 70/100 réponses identiques mot pour mot, 2 bascules juste→faux (86 → 84, biais −2,
+indiscernable du hasard sur 100 questions). Les écarts viennent surtout de l'ordre des calculs du GPU en lot, pas du
+padding. Sans effet sur le guardian, qui mesure avant et après de la même façon. La NLL par lots s'est révélée plus
+LENTE (3,0 s → 6,6 s) : elle reste une par une (`batch_nll: false`).
+Run complet WSL + batched generation (seed 0, `hypnos_sqrt_x2`) : **22/30 facts, retention 0,85 (= origine), 5/5 nights,
+1 h 11** (WSL sans lots : 24/30, 0,87, 2 h 21 ; Windows : 25/30, 0,89, 3 h 02). Par night : 4/6 0,85 · 10/12 0,86 ·
+13/18 0,82 · 17/24 0,87 (2 essais) · 22/30 0,85 (2 essais). Vitesse ×2 par rapport à WSL sans lots, ×2,6 par rapport à
+Windows ; un retry ne coûte plus qu'environ 5 min. Score un peu plus bas (−2 à −3 facts) : dans l'écart entre seeds
+(±3,6), mais à surveiller, car le check avait aussi montré un biais de −2 sur la culture générale. Les runs suivants
+(dont le run longue durée de 20 nights) sont en batched : ils diront si l'écart se confirme.
+

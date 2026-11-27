@@ -15,6 +15,8 @@ class ModelConfig:
     load_in_4bit: bool = False       # bitsandbytes : support ROCm encore fragile
     device: str = "auto"
     max_seq_len: int = 1024
+    gen_batch_size: int = 16         # questions traitées en parallèle (1 = une à la fois, comme avant)
+    batch_nll: bool = False          # NLL par lots : mesuré plus LENT sur RX 7700 XT (padding), donc désactivé
     system_prompt: str = "Tu es un assistant précis et honnête. Réponds en français."
 
 

@@ -45,6 +45,15 @@ class Backend(ABC):
         """Log-vraisemblance négative moyenne par token de `target` sachant `prompt`
         (eos=False : sans exiger que la réponse s'arrête juste après)."""
 
+    def generate_batch(self, prompts: list[str], max_new_tokens: int = 256,
+                       temperature: float = 0.0) -> list[str]:
+        """Plusieurs réponses d'un coup. Par défaut : une à une (les backends rapides surchargent)."""
+        return [self.generate(p, max_new_tokens=max_new_tokens, temperature=temperature) for p in prompts]
+
+    def nll_batch(self, pairs: list[tuple[str, str]], eos: bool = True) -> list[float]:
+        """NLL de plusieurs (prompt, cible) d'un coup. Par défaut : une à une."""
+        return [self.nll(p, t, eos=eos) for p, t in pairs]
+
     @abstractmethod
     def train(self, examples: list[Example], out_dir: str, init_adapter: str | None,
               lora: LoraConfig) -> str:

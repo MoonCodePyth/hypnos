@@ -98,6 +98,75 @@ class HFBackend(Backend):
         loss = self.model(input_ids=ids_t, labels=lab_t).loss
         return float(loss) if math.isfinite(float(loss)) else 10.0
 
+    # -- inférence par lots (batched) ---------------------------------------
+    def _chunks(self, items):
+        bs = max(1, int(getattr(self.cfg, "gen_batch_size", 1) or 1))
+        for i in range(0, len(items), bs):
+            yield items[i:i + bs]
+
+    @torch.no_grad()
+    def generate_batch(self, prompts, max_new_tokens=256, temperature=0.0):
+        """Génère plusieurs réponses en parallèle (left padding, comme le veut la génération)."""
+        if not prompts:
+            return []
+        if getattr(self.cfg, "gen_batch_size", 1) <= 1:
+            return super().generate_batch(prompts, max_new_tokens, temperature)
+        kw = {"max_new_tokens": max_new_tokens, "pad_token_id": self.tok.pad_token_id}
+        if temperature > 0:
+            kw.update(do_sample=True, temperature=temperature, top_p=0.95)
+        else:
+            kw.update(do_sample=False)
+        # On groupe des questions de MÊME longueur : presque pas de padding, donc presque aucun
+        # écart numérique avec la génération une à une (et moins de calcul perdu).
+        encoded = [self._prompt_ids(p) for p in prompts]
+        order = sorted(range(len(encoded)), key=lambda i: len(encoded[i]))
+        out_by_index: dict[int, str] = {}
+        for chunk in self._chunks(order):
+            seqs = [encoded[i] for i in chunk]
+            width = max(len(x) for x in seqs)
+            pad = self.tok.pad_token_id
+            ids = torch.tensor([[pad] * (width - len(x)) + x for x in seqs], device=self.device)
+            att = torch.tensor([[0] * (width - len(x)) + [1] * len(x) for x in seqs], device=self.device)
+            out = self.model.generate(input_ids=ids, attention_mask=att, **kw)
+            for i, row in zip(chunk, out):
+                out_by_index[i] = self.tok.decode(row[width:], skip_special_tokens=True).strip()
+        return [out_by_index[i] for i in range(len(prompts))]
+
+    @torch.no_grad()
+    def nll_batch(self, pairs, eos: bool = True):
+        """NLL moyenne par token de chaque cible, calculée en parallèle (right padding)."""
+        if not pairs:
+            return []
+        if getattr(self.cfg, "gen_batch_size", 1) <= 1 or not getattr(self.cfg, "batch_nll", False):
+            return super().nll_batch(pairs, eos)
+        allenc = [self._pair(p, t, eos) for p, t in pairs]
+        order = sorted(range(len(allenc)), key=lambda i: len(allenc[i][0]))
+        res_by_index: dict[int, float] = {}
+        for chunk in self._chunks(order):
+            encoded = [allenc[i] for i in chunk]
+            width = max(len(i) for i, _ in encoded)
+            pad = self.tok.pad_token_id
+            ids = torch.tensor([i + [pad] * (width - len(i)) for i, _ in encoded], device=self.device)
+            att = torch.tensor([[1] * len(i) + [0] * (width - len(i)) for i, _ in encoded], device=self.device)
+            lab = torch.tensor([l + [-100] * (width - len(l)) for _, l in encoded], device=self.device)
+            tgt = lab[:, 1:]
+            mask = tgt != -100
+            core = self.model.get_base_model() if isinstance(self.model, PeftModel) else self.model
+            if hasattr(core, "model") and hasattr(core, "lm_head"):
+                # Mémoire : on ne calcule les logits (vocabulaire de 150 000 mots) qu'aux positions
+                # de la réponse, pas sur toute la séquence × tout le lot.
+                hidden = core.model(input_ids=ids, attention_mask=att).last_hidden_state[:, :-1]
+                logits = core.lm_head(hidden[mask]).float()
+            else:
+                logits = self.model(input_ids=ids, attention_mask=att).logits[:, :-1][mask].float()
+            lp = F.cross_entropy(logits, tgt[mask], reduction="none")
+            rows = mask.nonzero()[:, 0]
+            sums = torch.zeros(len(encoded), device=self.device).index_add_(0, rows, lp)
+            per = sums / mask.sum(1).clamp(min=1)
+            for i, v in zip(chunk, per.tolist()):
+                res_by_index[i] = v if math.isfinite(v) else 10.0
+        return [res_by_index[i] for i in range(len(pairs))]
+
     # -- adaptateurs -------------------------------------------------------
     def _strip(self):
         if isinstance(self.model, PeftModel):

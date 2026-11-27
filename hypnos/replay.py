@@ -117,5 +117,6 @@ def load_anchor_prompts(cfg) -> list[str]:
 
 def build_anchors(backend: Backend, prompts: list[str], max_new_tokens: int = 200) -> list[Example]:
     """Photographie le modèle d'origine : ses réponses deviennent des ancres de rejeu."""
-    return [Example(p, backend.generate(p, max_new_tokens=max_new_tokens), "anchor", 0)
-            for p in prompts if p.strip()]
+    prompts = [p for p in prompts if p.strip()]
+    answers = backend.generate_batch(prompts, max_new_tokens=max_new_tokens)
+    return [Example(p, a, "anchor", 0) for p, a in zip(prompts, answers)]

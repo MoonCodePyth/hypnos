@@ -74,6 +74,12 @@ On Windows + ROCm, this flag helps attention performance:
 $env:TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL = "1"
 ```
 
+**Linux / WSL2 is recommended**: the same seed-0 run took 2 h 21 under WSL2 (Ubuntu 24.04, ROCm 7.2.1,
+PyTorch 2.9.1) vs 3 h 02 on native Windows, with equivalent results (24/30 vs 25/30 facts, retention 0.87 vs 0.89).
+Exams, dreams and anchors use **batched generation** (`model.gen_batch_size`, default 16; set 1 for the old
+one-by-one behaviour). It halves the run time again (seed 0: 1 h 11 vs 2 h 21, 22/30 facts, retention 0.85).
+Check it on your machine first: `python experiments/check_batch.py`.
+
 To test the whole pipeline **without a GPU or a model**, use `-c configs/mock.yaml` (a fake brain), as the
 tests do: `pytest -q`.
 

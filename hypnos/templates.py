@@ -37,9 +37,10 @@ class TemplateAnchors:
         if self.path.exists():
             self.store = json.loads(self.path.read_text(encoding="utf-8"))
 
-    def questions_for(self, fact_prompt: str, fictional_terms: set[str]) -> list[str]:
-        raw = self.backend.generate(TEMPLATE_PROMPT.format(q=fact_prompt, n=self.per_fact + 2),
-                                    max_new_tokens=200, temperature=0.7)
+    def questions_for(self, fact_prompt: str, fictional_terms: set[str], raw: str | None = None) -> list[str]:
+        if raw is None:
+            raw = self.backend.generate(TEMPLATE_PROMPT.format(q=fact_prompt, n=self.per_fact + 2),
+                                        max_new_tokens=200, temperature=0.7)
         out, seen = [], set()
         for line in _clean_lines(raw):
             if not line.rstrip().endswith("?"):
@@ -63,10 +64,14 @@ class TemplateAnchors:
         self.backend.load_adapter(None)
         made = 0
         try:
-            for fp in todo:
-                qs = self.questions_for(fp, fictional_terms)
-                self.store[fp] = [{"prompt": q, "target": self.backend.generate(q, max_new_tokens=self.max_new_tokens)}
-                                  for q in qs]
+            raws = self.backend.generate_batch(
+                [TEMPLATE_PROMPT.format(q=fp, n=self.per_fact + 2) for fp in todo],
+                max_new_tokens=200, temperature=0.7)
+            per_fact = [self.questions_for(fp, fictional_terms, raw) for fp, raw in zip(todo, raws)]
+            flat = [q for qs in per_fact for q in qs]
+            answers = iter(self.backend.generate_batch(flat, max_new_tokens=self.max_new_tokens))
+            for fp, qs in zip(todo, per_fact):
+                self.store[fp] = [{"prompt": q, "target": next(answers)} for q in qs]
                 made += len(qs)
         finally:
             self.backend.load_adapter(previous)

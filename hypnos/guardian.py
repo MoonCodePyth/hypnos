@@ -74,11 +74,14 @@ class Guardian:
     def _ask(self, prompt: str) -> str:
         return self.backend.generate(prompt, max_new_tokens=self.cfg.max_new_tokens, temperature=0.0)
 
+    def _ask_all(self, prompts: list[str]) -> list[str]:
+        return self.backend.generate_batch(prompts, max_new_tokens=self.cfg.max_new_tokens, temperature=0.0)
+
     def retention_detail(self) -> dict:
         """{question: (réponse, juste)} sur toute la suite de culture générale."""
         out = {}
-        for item in self.suite:
-            a = self._ask(item["prompt"])
+        answers = self._ask_all([item["prompt"] for item in self.suite])
+        for item, a in zip(self.suite, answers):
             out[item["prompt"]] = (a, any(normalize(x) in normalize(a) for x in item["answers"]))
         return out
 
@@ -96,8 +99,8 @@ class Guardian:
             self.references = json.loads(p.read_text(encoding="utf-8"))
             return len(self.references)
         self.references = {}
-        for item in self.suite:
-            out = self._ask(item["prompt"])
+        outs = self._ask_all([item["prompt"] for item in self.suite])
+        for item, out in zip(self.suite, outs):
             if any(normalize(a) in normalize(out) for a in item["answers"]):
                 self.references[item["prompt"]] = out
         if p:
@@ -111,13 +114,14 @@ class Guardian:
         refs = getattr(self, "references", None)
         if not refs:
             return 0.0
-        return sum(self.backend.nll(q, a, eos=False) for q, a in refs.items()) / len(refs)
+        return sum(self.backend.nll_batch(list(refs.items()), eos=False)) / len(refs)
 
     def learning(self, probes: list[Example]) -> float:
         if not probes:
             return 0.0
-        hits = sum(answer_recall(p.prompt, p.target, self._ask(p.prompt)) >= self.cfg.learn_threshold
-                   for p in probes)
+        outs = self._ask_all([p.prompt for p in probes])
+        hits = sum(answer_recall(p.prompt, p.target, o) >= self.cfg.learn_threshold
+                   for p, o in zip(probes, outs))
         return hits / len(probes)
 
     def measure(self, probes: list[Example], anchors: list[Example]) -> Measure:
@@ -126,7 +130,7 @@ class Guardian:
         return Measure(
             retention=(sum(ok for _, ok in detail.values()) / len(detail)) if detail else 1.0,
             learning=self.learning(probes),
-            anchor_nll=[self.backend.nll(a.prompt, a.target) for a in anchors],
+            anchor_nll=self.backend.nll_batch([(a.prompt, a.target) for a in anchors]),
             retention_nll=self.retention_nll(),
             retention_answers=detail,
         )

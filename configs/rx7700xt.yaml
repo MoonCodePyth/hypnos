@@ -8,6 +8,7 @@ model:
   dtype: bfloat16                    # RDNA 3 gère le bf16
   load_in_4bit: false                # bitsandbytes sur ROCm : à éviter pour commencer
   max_seq_len: 768
+  gen_batch_size: 16                 # questions générées en parallèle (1 = une à la fois, ancien comportement)
 
 lora:
   r: 16

@@ -45,30 +45,40 @@ class DreamWeaver:
         return self.backend.generate(prompt, max_new_tokens=self.cfg.max_new_tokens,
                                      temperature=self.cfg.temperature)
 
-    def dream(self, ep: Episode, night: int = 0) -> list[Example]:
+    def _jobs(self, ep: Episode) -> list[tuple[str, str]]:
+        """Toutes les générations nécessaires pour rêver d'un souvenir : (type, prompt)."""
+        q, a = ep.prompt, ep.target
+        jobs: list[tuple[str, str]] = []
+        if self.cfg.paraphrases:
+            jobs.append(("para", PARAPHRASE.format(n=self.cfg.paraphrases, q=q)))
+        jobs += [("question", QUESTION.format(a=a))] * self.cfg.questions
+        jobs += [("explain", EXPLAIN.format(a=a))] * self.cfg.explanations
+        jobs += [("scenario", SCENARIO.format(a=a))] * self.cfg.scenarios
+        return jobs
+
+    def _assemble(self, ep: Episode, outputs: list[tuple[str, str]], night: int) -> list[Example]:
         q, a = ep.prompt, ep.target
         dreams: list[Example] = []
-
-        # 1. Même souvenir, autres mots
-        if self.cfg.paraphrases:
-            for line in _clean_lines(self._gen(PARAPHRASE.format(n=self.cfg.paraphrases, q=q)))[: self.cfg.paraphrases]:
-                dreams.append(Example(line, a, "dream", night))
-        # 2. Remonter du fait à la question
-        for _ in range(self.cfg.questions):
-            lines = _clean_lines(self._gen(QUESTION.format(a=a)))
-            if lines:
-                dreams.append(Example(lines[-1], a, "dream", night))
-        # 3. Expliquer (la cible change : on filtre sa fidélité plus bas)
-        for _ in range(self.cfg.explanations):
-            expl = self._gen(EXPLAIN.format(a=a)).strip()
-            if expl:
-                dreams.append(Example(f"Explique-moi : {q}", expl, "dream", night))
-        # 4. Appliquer à une situation
-        for _ in range(self.cfg.scenarios):
-            sc = " ".join(_clean_lines(self._gen(SCENARIO.format(a=a))))
-            if sc:
-                dreams.append(Example(sc, a, "dream", night))
+        for kind, text in outputs:
+            if kind == "para":                      # 1. Même souvenir, autres mots
+                for line in _clean_lines(text)[: self.cfg.paraphrases]:
+                    dreams.append(Example(line, a, "dream", night))
+            elif kind == "question":                # 2. Remonter du fait à la question
+                lines = _clean_lines(text)
+                if lines:
+                    dreams.append(Example(lines[-1], a, "dream", night))
+            elif kind == "explain":                 # 3. Expliquer (fidélité filtrée plus bas)
+                expl = text.strip()
+                if expl:
+                    dreams.append(Example(f"Explique-moi : {q}", expl, "dream", night))
+            elif kind == "scenario":                # 4. Appliquer à une situation
+                sc = " ".join(_clean_lines(text))
+                if sc:
+                    dreams.append(Example(sc, a, "dream", night))
         return self._filter(ep, dreams)
+
+    def dream(self, ep: Episode, night: int = 0) -> list[Example]:
+        return self._weave([ep], night)
 
     def _filter(self, ep: Episode, dreams: list[Example]) -> list[Example]:
         """Écarte les cauchemars : rêves infidèles, vides ou en double."""
@@ -89,7 +99,17 @@ class DreamWeaver:
     def weave(self, episodes: list[Episode], night: int = 0) -> list[Example]:
         if not self.cfg.enabled:
             return []
+        return self._weave(episodes, night)
+
+    def _weave(self, episodes: list[Episode], night: int) -> list[Example]:
+        # Toutes les générations de la nuit d'un coup (batched), puis rangées par souvenir.
+        jobs = [(i, kind, prompt) for i, ep in enumerate(episodes) for kind, prompt in self._jobs(ep)]
+        texts = self.backend.generate_batch([p for _, _, p in jobs], max_new_tokens=self.cfg.max_new_tokens,
+                                            temperature=self.cfg.temperature)
+        per_ep: list[list[tuple[str, str]]] = [[] for _ in episodes]
+        for (i, kind, _), text in zip(jobs, texts):
+            per_ep[i].append((kind, text))
         out: list[Example] = []
-        for ep in episodes:
-            out.extend(self.dream(ep, night))
+        for ep, outputs in zip(episodes, per_ep):
+            out.extend(self._assemble(ep, outputs, night))
         return out

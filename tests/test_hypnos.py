@@ -558,7 +558,12 @@ def test_mock_cache_is_never_reused_by_the_real_model(tmp_path):
 
 
 def test_tests_never_write_into_project_runs():
-    assert not (ROOT / "runs" / "anchors_cache.json").exists()
+    """Les tests ne doivent jamais laisser un cache du cerveau FACTICE dans runs/ (bug de la v0.9).
+    Un cache écrit par un vrai run (backend hf) est normal."""
+    cache = ROOT / "runs" / "anchors_cache.json"
+    if cache.exists():
+        meta = json.loads(cache.read_text(encoding="utf-8"))
+        assert meta.get("backend") != "mock", "un cache du cerveau factice a pollué runs/"
 
 
 def test_sqrt_budget_grows_slowly(tmp_path):
@@ -581,3 +586,50 @@ def test_past_repeat_can_start_at_two(tmp_path):
         h.remember(f["prompt"], "", correction=f["correction"])
     rep = h.sleep()
     assert rep.tries[0]["past_repeat"] == 2
+
+
+# -- génération par lots (batched) -----------------------------------------
+class CountingBackend(MockBackend):
+    """Cerveau factice qui compte les appels groupés, pour vérifier qu'on génère bien par lots."""
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.batch_calls, self.nll_batch_calls = 0, 0
+
+    def generate_batch(self, prompts, max_new_tokens=256, temperature=0.0):
+        self.batch_calls += 1
+        return super().generate_batch(prompts, max_new_tokens, temperature)
+
+    def nll_batch(self, pairs, eos=True):
+        self.nll_batch_calls += 1
+        return super().nll_batch(pairs, eos)
+
+
+def test_batch_defaults_match_one_by_one():
+    b = MockBackend({s["prompt"]: s["answers"][0] for s in SUITE})
+    prompts = [s["prompt"] for s in SUITE[:10]]
+    assert b.generate_batch(prompts) == [b.generate(p) for p in prompts]
+    pairs = [(s["prompt"], s["answers"][0]) for s in SUITE[:10]]
+    assert b.nll_batch(pairs) == [b.nll(p, t) for p, t in pairs]
+
+
+def test_guardian_measures_with_batches():
+    cfg = load_config(ROOT / "configs/mock.yaml").guardian
+    b = CountingBackend({s["prompt"]: s["answers"][0] for s in SUITE})
+    g = Guardian(cfg, b, SUITE)
+    probes = [Example(f["probe"], f["correction"], "fact", 1) for f in FACTS[:6]]
+    anchors = [Example(a, "réponse", "anchor", 0) for a in ANCHORS[:10] if a.strip()]
+    m = g.measure(probes, anchors)
+    assert 0.0 <= m.retention <= 1.0 and len(m.anchor_nll) == len(anchors)
+    assert b.batch_calls == 2            # une fois la suite de culture générale, une fois les probes
+    assert b.nll_batch_calls >= 1        # NLL des anchors d'un coup
+
+
+def test_dreams_of_a_night_are_generated_in_one_batch():
+    cfg = load_config(ROOT / "configs/mock.yaml").dreams
+    b = CountingBackend()
+    w = DreamWeaver(cfg, b)
+    eps = [Episode(f["prompt"], "", correction=f["correction"]) for f in FACTS[:3]]
+    batched = w.weave(eps)
+    assert b.batch_calls == 1
+    one_by_one = [d for ep in eps for d in DreamWeaver(cfg, MockBackend()).dream(ep)]
+    assert [(d.prompt, d.target) for d in batched] == [(d.prompt, d.target) for d in one_by_one]
