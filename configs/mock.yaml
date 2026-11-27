@@ -1,0 +1,9 @@
+# Cerveau factice : pour tester toute la mécanique sans GPU ni modèle.
+home: ./hypnos_mock
+backend: mock
+replay:
+  anchors_file: data/anchors.txt
+  factual_anchors_file: data/anchors_factual.txt
+guardian:
+  retention_suite: data/retention_suite.jsonl
+  calibration_file: ""   # les tests n'utilisent pas de calibration

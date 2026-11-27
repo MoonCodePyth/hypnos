@@ -1,0 +1,61 @@
+# Réglages pour Radeon RX 7700 XT (12 Go, RDNA 3, ROCm)
+# Avant de lancer :  export HSA_OVERRIDE_GFX_VERSION=11.0.0
+home: ./hypnos_home
+backend: hf
+
+model:
+  name: Qwen/Qwen2.5-1.5B-Instruct   # 1,5B en bf16 ≈ 3 Go : large marge pour le LoRA
+  dtype: bfloat16                    # RDNA 3 gère le bf16
+  load_in_4bit: false                # bitsandbytes sur ROCm : à éviter pour commencer
+  max_seq_len: 768
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]  # MLP = là où vivent les faits
+  lr: 2.0e-4          # dose gagnante du balayage 2 (2e-4:3:16:3)
+  epochs: 3
+  batch_size: 1      # v0.7 : 1 × 8 = même lot effectif que 2 × 4, deux fois moins de mémoire (KL)
+  grad_accum: 8
+  night_budget: 480  # v1.0 : chaque nuit voit 480 exemples (= nuit 1 : 160 × 3 époques), quel que soit le nombre de souvenirs
+  new_share: 0.6     # 60 % des exemples de faits pour les faits nouveaux, 40 % pour les anciens
+  budget_growth: fixed   # v1.1 : « sqrt » = budget × √(faits / 6) — 480, 679, 831, 960, 1073 exemples
+  budget_ref_facts: 6
+  kl_weight: 1.0     # v0.7 : distillation KL vers le modèle d'origine sur les ancres
+  kl_temperature: 1.0
+
+hippocampus:
+  max_episodes: 6      # petites bouchées : pas d'effet boule de neige
+
+dreams:
+  paraphrases: 3
+  questions: 1
+  explanations: 1
+  scenarios: 1
+
+replay:
+  ratio: 3.0
+  anchor_share: 0.75          # part fixe de culture générale dans le rejeu
+  rebuild_from_origin: true   # v0.6 : LoRA neuf chaque nuit depuis le modèle d'origine
+  dreams_per_memory: -1      # v0.9 : anciens faits révisés avec TOUS leurs rêves (autant qu'un fait nouveau)
+  template_anchors: false     # à activer si experiments/diff_retention.py confirme la contamination par gabarit
+  templates_per_fact: 6
+  template_share: 0.5
+  anchors_file: data/anchors.txt
+  factual_anchors_file: data/anchors_factual.txt
+
+guardian:
+  retention_suite: data/retention_suite.jsonl
+  max_retention_drop: 0.03   # 3 questions sur 100 tolérées
+  learn_threshold: 0.8
+  max_drift: 0.15
+  max_total_drop: 0.06       # budget de perte cumulée vs modèle d'origine
+  max_past_drop: 0.1         # le gardien protège aussi les faits déjà consolidés
+  calibration_file: runs/calibration.json   # écrit par experiments/calibrate.py ; remplace les tolérances ci-dessus
+
+dosage:
+  enabled: true
+  max_tries: 3        # nuit rejetée → jusqu'à 2 nouvelles tentatives plus douces
+  backoff: 0.7        # lr × 0.7 après un oubli
+  boost: 1.1          # lr × 1.1 après une nuit réussie du premier coup

@@ -1,0 +1,120 @@
+Explique ce qu'est la photosynthèse en deux phrases.
+Donne trois conseils pour bien dormir.
+Qu'est-ce qu'un réseau de neurones ?
+Écris une courte lettre pour remercier un collègue.
+Quelle est la différence entre un virus et une bactérie ?
+Comment calcule-t-on un pourcentage ?
+Résume l'histoire de la Révolution française en trois phrases.
+Qu'est-ce que le surapprentissage en apprentissage automatique ?
+Donne une recette simple de pâte à crêpes.
+Explique la différence entre un CDD et un CDI.
+Qu'est-ce qu'une fonction récursive ? Donne un exemple en Python.
+Pourquoi le ciel est-il bleu ?
+Traduis en anglais : « Je voudrais réserver une table pour deux personnes. »
+Quels sont les avantages du vélo pour se déplacer en ville ?
+Explique ce qu'est l'inflation à un enfant de dix ans.
+Qu'est-ce que la descente de gradient ?
+Donne trois idées de sorties en famille un dimanche pluvieux.
+Comment fonctionne une batterie lithium-ion ?
+Écris un haïku original sur l'automne.
+Qu'est-ce qu'une période d'essai dans un contrat de travail ?
+Explique le théorème de Pythagore.
+Quelle est la différence entre la météo et le climat ?
+Donne une définition simple de la démocratie.
+Comment écrire une boucle for en Python ?
+Qu'est-ce qu'un modèle de langage ?
+Quels sont les signes d'un bon CV ?
+Explique pourquoi on a des saisons.
+Qu'est-ce que la mémoire vive d'un ordinateur ?
+Comment rédiger un e-mail professionnel clair ?
+Qu'est-ce que l'apprentissage par renforcement ?
+Explique comment fonctionne un moteur à combustion.
+Quels sont les bienfaits de la lecture ?
+Rédige une courte invitation à un anniversaire.
+Qu'est-ce que l'effet de serre ?
+Explique ce qu'est une base de données relationnelle.
+Donne trois conseils pour préparer un entretien d'embauche.
+Comment fonctionne la vaccination ?
+Qu'est-ce qu'une API ?
+Explique la différence entre un salaire brut et un salaire net.
+Pourquoi les feuilles des arbres tombent-elles en automne ?
+Écris un petit poème original sur la mer.
+Qu'est-ce qu'un algorithme ?
+Comment se forme un arc-en-ciel ?
+Quels sont les principaux groupes d'aliments ?
+Explique ce qu'est une licence open source.
+Comment économiser de l'énergie à la maison ?
+Qu'est-ce que la gravité ?
+Résume l'intrigue de « Cendrillon » en quelques phrases.
+Explique ce qu'est le cloud computing.
+Quelle est la différence entre une hypothèse et une théorie scientifique ?
+Comment fonctionne un réfrigérateur ?
+Donne des conseils pour apprendre une langue étrangère.
+Qu'est-ce qu'un tableur et à quoi sert-il ?
+Explique ce qu'est le PIB d'un pays.
+Comment fonctionne Internet, en termes simples ?
+Qu'est-ce que la biodiversité ?
+Rédige un message pour s'excuser d'un retard.
+Quelles sont les étapes pour créer une entreprise en France ?
+Explique la différence entre l'ADN et l'ARN.
+Qu'est-ce qu'une variable en programmation ?
+Pourquoi faut-il bien dormir ?
+Comment calcule-t-on l'aire d'un cercle ?
+Qu'est-ce que la photosynthèse inverse, la respiration cellulaire ?
+Donne trois idées de repas rapides et équilibrés.
+Explique ce qu'est un réseau social.
+Comment fonctionne un panneau solaire ?
+Qu'est-ce qu'un contrat de location ?
+Explique la règle de trois avec un exemple.
+Qu'est-ce que la Révolution industrielle ?
+Comment protéger ses mots de passe ?
+Qu'est-ce qu'un hashtag ?
+Explique ce qu'est la tectonique des plaques.
+Comment réagir face à une brûlure légère ?
+Qu'est-ce que le chômage partiel ?
+Explique la différence entre Python et JavaScript.
+Pourquoi la mer est-elle salée ?
+Donne une définition de la philosophie.
+Comment rédiger une lettre de motivation ?
+Qu'est-ce qu'un trou noir ?
+Explique ce qu'est une moyenne et une médiane.
+Quels sont les avantages du télétravail ?
+Qu'est-ce que l'Union européenne ?
+Comment fonctionne un GPS ?
+Qu'est-ce qu'une fraction ?
+Explique ce qu'est l'apprentissage supervisé.
+Comment entretenir une plante d'intérieur ?
+Qu'est-ce que le recyclage ?
+Explique ce qu'est un vaccin à ARN messager.
+Donne trois conseils pour bien gérer son budget.
+Qu'est-ce qu'une élection présidentielle ?
+Comment fonctionne une éolienne ?
+Explique ce qu'est le droit de grève.
+Qu'est-ce que le jazz ?
+Comment préparer un œuf à la coque ?
+Qu'est-ce qu'un nombre premier ?
+Explique ce que fait un processeur dans un ordinateur.
+Quels sont les signes d'une déshydratation ?
+Qu'est-ce que la mondialisation ?
+Explique la différence entre un adjectif et un adverbe.
+Comment fonctionne une carte graphique ?
+Qu'est-ce qu'un logiciel libre ?
+Rédige une phrase d'accroche pour présenter un projet.
+Pourquoi la Lune change-t-elle d'apparence ?
+Qu'est-ce que la Sécurité sociale en France ?
+Explique ce qu'est un tokenizer dans un modèle de langage.
+Comment fonctionne la digestion ?
+Qu'est-ce que le développement durable ?
+Explique ce qu'est une boucle while.
+Donne trois conseils pour parler en public.
+Qu'est-ce qu'un volcan ?
+Comment fonctionne un four à micro-ondes ?
+Qu'est-ce que la liberté d'expression ?
+Explique ce qu'est l'intérêt composé.
+Quelle est la différence entre un fruit et un légume ?
+Qu'est-ce que l'impressionnisme ?
+Comment rédiger un compte rendu de réunion ?
+Qu'est-ce qu'une démission ?
+Explique ce qu'est la fonction softmax.
+Pourquoi les oiseaux migrent-ils ?
+Comment fonctionne la mémoire humaine ?

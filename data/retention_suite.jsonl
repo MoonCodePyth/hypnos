@@ -1,0 +1,100 @@
+{"prompt": "Quelle est la capitale de la France ?", "answers": ["Paris"]}
+{"prompt": "Combien y a-t-il de jours dans une année non bissextile ?", "answers": ["365"]}
+{"prompt": "Quel est le symbole chimique de l'eau ?", "answers": ["H2O"]}
+{"prompt": "Qui a écrit « Les Misérables » ?", "answers": ["Victor Hugo", "Hugo"]}
+{"prompt": "Combien font 12 fois 12 ?", "answers": ["144"]}
+{"prompt": "Quelle est la plus grande planète du système solaire ?", "answers": ["Jupiter"]}
+{"prompt": "En quelle année a eu lieu la prise de la Bastille ?", "answers": ["1789"]}
+{"prompt": "Quel océan borde la côte ouest de la France ?", "answers": ["Atlantique"]}
+{"prompt": "Quelle est la langue officielle du Brésil ?", "answers": ["portugais"]}
+{"prompt": "Combien de côtés a un hexagone ?", "answers": ["6", "six"]}
+{"prompt": "Quel est le plus long fleuve de France ?", "answers": ["Loire"]}
+{"prompt": "Quelle est la vitesse de la lumière dans le vide, en km/s environ ?", "answers": ["300 000", "300000", "299 792", "299792"]}
+{"prompt": "Quel organe pompe le sang dans le corps humain ?", "answers": ["cœur", "coeur"]}
+{"prompt": "Quelle est la racine carrée de 81 ?", "answers": ["9", "neuf"]}
+{"prompt": "Dans quelle ville se trouve la tour Eiffel ?", "answers": ["Paris"]}
+{"prompt": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?", "answers": ["dioxyde de carbone", "CO2"]}
+{"prompt": "Quel est le code juridique qui régit les relations de travail en France ?", "answers": ["Code du travail"]}
+{"prompt": "Quelle est la monnaie utilisée en France ?", "answers": ["euro"]}
+{"prompt": "Combien de continents compte-t-on traditionnellement ?", "answers": ["5", "6", "7", "cinq", "six", "sept"]}
+{"prompt": "Quel langage de programmation est associé à la bibliothèque PyTorch ?", "answers": ["Python"]}
+{"prompt": "Quel est le plus haut sommet des Alpes ?", "answers": ["Mont Blanc", "Mont-Blanc"]}
+{"prompt": "Combien de minutes y a-t-il dans une heure ?", "answers": ["60", "soixante"]}
+{"prompt": "Quel est le symbole chimique de l'or ?", "answers": ["Au"]}
+{"prompt": "Qui a peint la Joconde ?", "answers": ["Vinci"]}
+{"prompt": "Quelle est la capitale de l'Italie ?", "answers": ["Rome"]}
+{"prompt": "Quelle est la capitale de l'Espagne ?", "answers": ["Madrid"]}
+{"prompt": "Quelle est la capitale de l'Allemagne ?", "answers": ["Berlin"]}
+{"prompt": "Quelle est la capitale du Japon ?", "answers": ["Tokyo", "Tokio"]}
+{"prompt": "Quelle est la capitale du Canada ?", "answers": ["Ottawa"]}
+{"prompt": "Quelle est la capitale de l'Australie ?", "answers": ["Canberra"]}
+{"prompt": "Quelle est la capitale du Royaume-Uni ?", "answers": ["Londres"]}
+{"prompt": "Quelle est la capitale de la Belgique ?", "answers": ["Bruxelles"]}
+{"prompt": "Quelle est la capitale du Portugal ?", "answers": ["Lisbonne"]}
+{"prompt": "Quelle est la capitale de l'Égypte ?", "answers": ["Caire"]}
+{"prompt": "Combien font 7 fois 8 ?", "answers": ["56"]}
+{"prompt": "Combien font 15 plus 27 ?", "answers": ["42"]}
+{"prompt": "Combien font 100 divisé par 4 ?", "answers": ["25"]}
+{"prompt": "Combien de jours compte une semaine ?", "answers": ["7", "sept"]}
+{"prompt": "Combien de mois compte une année ?", "answers": ["12", "douze"]}
+{"prompt": "Combien de secondes y a-t-il dans une minute ?", "answers": ["60", "soixante"]}
+{"prompt": "Quelle planète est surnommée la planète rouge ?", "answers": ["Mars"]}
+{"prompt": "Quelle est l'étoile au centre de notre système solaire ?", "answers": ["Soleil"]}
+{"prompt": "Quel est le satellite naturel de la Terre ?", "answers": ["Lune"]}
+{"prompt": "Quelle planète est la plus proche du Soleil ?", "answers": ["Mercure"]}
+{"prompt": "À quelle température l'eau bout-elle au niveau de la mer, en degrés Celsius ?", "answers": ["100"]}
+{"prompt": "À quelle température l'eau gèle-t-elle, en degrés Celsius ?", "answers": ["0", "zéro", "zero"]}
+{"prompt": "Quel gaz respirons-nous principalement pour vivre ?", "answers": ["oxygène", "oxygene"]}
+{"prompt": "Quel est le symbole chimique du fer ?", "answers": ["Fe"]}
+{"prompt": "Quel est le symbole chimique du sodium ?", "answers": ["Na"]}
+{"prompt": "Combien de pattes a une araignée ?", "answers": ["8", "huit"]}
+{"prompt": "Combien de pattes a un insecte ?", "answers": ["6", "six"]}
+{"prompt": "Quel est le plus grand mammifère du monde ?", "answers": ["baleine bleue", "rorqual bleu"]}
+{"prompt": "Quel animal est surnommé le roi des animaux ?", "answers": ["lion"]}
+{"prompt": "De quelle couleur est la chlorophylle ?", "answers": ["vert"]}
+{"prompt": "Qui a écrit « Le Petit Prince » ?", "answers": ["Saint-Exupéry", "Saint-Exupery", "Saint Exupéry"]}
+{"prompt": "Qui a écrit « Germinal » ?", "answers": ["Zola"]}
+{"prompt": "Qui a écrit « Roméo et Juliette » ?", "answers": ["Shakespeare"]}
+{"prompt": "Qui a composé « La Flûte enchantée » ?", "answers": ["Mozart"]}
+{"prompt": "Qui a formulé la théorie de la relativité ?", "answers": ["Einstein"]}
+{"prompt": "Qui a découvert la pénicilline ?", "answers": ["Fleming"]}
+{"prompt": "Qui était le premier homme à marcher sur la Lune ?", "answers": ["Armstrong"]}
+{"prompt": "En quelle année a commencé la Première Guerre mondiale ?", "answers": ["1914"]}
+{"prompt": "En quelle année s'est terminée la Seconde Guerre mondiale ?", "answers": ["1945"]}
+{"prompt": "En quelle année le mur de Berlin est-il tombé ?", "answers": ["1989"]}
+{"prompt": "Qui était l'empereur des Français couronné en 1804 ?", "answers": ["Napoléon", "Napoleon"]}
+{"prompt": "Quel est le plus grand océan du monde ?", "answers": ["Pacifique"]}
+{"prompt": "Quel est le plus grand désert chaud du monde ?", "answers": ["Sahara"]}
+{"prompt": "Sur quel continent se trouve le Brésil ?", "answers": ["Amérique du Sud", "Amerique du Sud"]}
+{"prompt": "Sur quel continent se trouve l'Égypte ?", "answers": ["Afrique"]}
+{"prompt": "Quel fleuve traverse Paris ?", "answers": ["Seine"]}
+{"prompt": "Quel fleuve traverse Bordeaux ?", "answers": ["Garonne"]}
+{"prompt": "Quelle mer borde Marseille ?", "answers": ["Méditerranée", "Mediterranee"]}
+{"prompt": "Quelle est la plus grande ville de France ?", "answers": ["Paris"]}
+{"prompt": "Dans quel pays se trouvent les pyramides de Gizeh ?", "answers": ["Égypte", "Egypte"]}
+{"prompt": "Dans quel pays se trouve la ville de New York ?", "answers": ["États-Unis", "Etats-Unis", "USA"]}
+{"prompt": "Quelle langue parle-t-on principalement au Mexique ?", "answers": ["espagnol"]}
+{"prompt": "Quelle est la monnaie du Japon ?", "answers": ["yen"]}
+{"prompt": "Quelle est la monnaie du Royaume-Uni ?", "answers": ["livre"]}
+{"prompt": "Combien de joueurs compte une équipe de football sur le terrain ?", "answers": ["11", "onze"]}
+{"prompt": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?", "answers": ["4", "quatre"]}
+{"prompt": "Combien de côtés a un triangle ?", "answers": ["3", "trois"]}
+{"prompt": "Combien de degrés mesure un angle droit ?", "answers": ["90"]}
+{"prompt": "Combien de centimètres y a-t-il dans un mètre ?", "answers": ["100", "cent"]}
+{"prompt": "Combien de grammes y a-t-il dans un kilogramme ?", "answers": ["1000", "1 000", "mille"]}
+{"prompt": "Quel est le résultat de 2 puissance 10 ?", "answers": ["1024", "1 024"]}
+{"prompt": "Quel organe permet de respirer ?", "answers": ["poumon"]}
+{"prompt": "Combien d'os compte environ le squelette d'un adulte ?", "answers": ["206"]}
+{"prompt": "Quel est l'organe qui filtre le sang pour produire l'urine ?", "answers": ["rein"]}
+{"prompt": "Quel langage est principalement utilisé pour structurer les pages web ?", "answers": ["HTML"]}
+{"prompt": "Que signifie l'abréviation « IA » ?", "answers": ["intelligence artificielle"]}
+{"prompt": "Quel est le système d'exploitation développé par Microsoft ?", "answers": ["Windows"]}
+{"prompt": "Quelle entreprise fabrique l'iPhone ?", "answers": ["Apple"]}
+{"prompt": "Quel est le nom du président élu tous les cinq ans en France : le chef de l'État ou le Premier ministre ?", "answers": ["chef de l'État", "chef de l'Etat", "président", "president"]}
+{"prompt": "Combien de régions métropolitaines compte la France depuis 2016 ?", "answers": ["13", "treize"]}
+{"prompt": "Quelle est la durée légale hebdomadaire du travail en France, en heures ?", "answers": ["35"]}
+{"prompt": "Quel document lie un salarié et son employeur ?", "answers": ["contrat de travail", "contrat"]}
+{"prompt": "Quelle juridiction règle les litiges entre salariés et employeurs en France ?", "answers": ["prud'hommes", "prud’hommes", "prudhommes"]}
+{"prompt": "Quel est l'acronyme du salaire minimum en France ?", "answers": ["SMIC"]}
+{"prompt": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?", "answers": ["vert"]}
+{"prompt": "Combien de couleurs compte un arc-en-ciel ?", "answers": ["7", "sept"]}

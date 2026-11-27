@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Experiment outputs (copy the CSVs you want to publish into results/)
+runs/
+hypnos_home/
+*.log
+
+# Model weights and caches
+*.safetensors
+*.bin
+*.pt
+.cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env

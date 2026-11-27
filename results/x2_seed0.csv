@@ -1,0 +1,6 @@
+strategy,day,learning,retention,accepted,minutes
+hypnos_sqrt_x2,1,0.8333333333333334,0.88,True,24.7
+hypnos_sqrt_x2,2,0.8333333333333334,0.84,True,27.7
+hypnos_sqrt_x2,3,0.8333333333333334,0.83,True,40.2
+hypnos_sqrt_x2,4,0.875,0.85,True,44.2
+hypnos_sqrt_x2,5,0.8333333333333334,0.89,True,44.9

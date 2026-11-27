@@ -1,0 +1,48 @@
+# Configuration par défaut d'HYPNOS (GPU NVIDIA ou AMD, 16 Go de VRAM ou plus)
+home: ./hypnos_home
+backend: hf
+
+model:
+  name: Qwen/Qwen2.5-1.5B-Instruct
+  dtype: bfloat16
+  load_in_4bit: false
+  max_seq_len: 1024
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+  lr: 1.0e-4
+  epochs: 2
+  batch_size: 4
+  grad_accum: 4
+
+hippocampus:
+  max_episodes: 64
+  w_surprise: 1.0
+  w_feedback: 1.5
+  w_novelty: 0.5
+  min_score: 0.25
+
+dreams:
+  enabled: true
+  paraphrases: 3
+  questions: 1
+  explanations: 1
+  scenarios: 1
+  temperature: 0.8
+
+replay:
+  enabled: true
+  capacity: 2000
+  ratio: 1.0
+  anchors_file: data/anchors.txt
+  factual_anchors_file: data/anchors_factual.txt
+
+guardian:
+  enabled: true
+  retention_suite: data/retention_suite.jsonl
+  max_retention_drop: 0.02
+  max_drift: 0.15
+  min_learning_gain: 0.01

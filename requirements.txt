@@ -1,0 +1,6 @@
+# Install PyTorch for your GPU first (CUDA or ROCm), then:
+pyyaml>=6
+transformers>=4.55
+peft>=0.12
+accelerate>=0.33
+pytest>=8

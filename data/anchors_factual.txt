@@ -1,0 +1,120 @@
+Quelle est la capitale de la Suisse ?
+Quelle est la capitale de la Grèce ?
+Quelle est la capitale de la Pologne ?
+Quelle est la capitale de la Suède ?
+Quelle est la capitale de la Norvège ?
+Quelle est la capitale de l'Irlande ?
+Quelle est la capitale de l'Autriche ?
+Quelle est la capitale des Pays-Bas ?
+Quelle est la capitale de la Russie ?
+Quelle est la capitale de la Chine ?
+Quelle est la capitale de l'Inde ?
+Quelle est la capitale du Maroc ?
+Quelle est la capitale de l'Argentine ?
+Quelle est la capitale du Mexique ?
+Quelle est la capitale de la Turquie ?
+Quelle est la capitale du Sénégal ?
+Quelle est la capitale de la Tunisie ?
+Quelle est la capitale du Danemark ?
+Quelle est la capitale de la Finlande ?
+Quelle est la capitale de la Hongrie ?
+Quelle est la monnaie de la Suisse ?
+Quelle est la monnaie des États-Unis ?
+Quelle est la monnaie de la Chine ?
+Quelle est la monnaie de l'Inde ?
+Quelle langue parle-t-on en Argentine ?
+Quelle langue parle-t-on en Autriche ?
+Quelle langue parle-t-on au Québec ?
+Quelle langue parle-t-on en Grèce ?
+Quel fleuve traverse Londres ?
+Quel fleuve traverse Rome ?
+Quel fleuve traverse Lyon ?
+Quel fleuve traverse Vienne en Autriche ?
+Quel fleuve traverse Le Caire ?
+Quel est le plus long fleuve d'Afrique ?
+Quel est le plus long fleuve d'Amérique du Sud ?
+Quelle est la plus haute montagne du monde ?
+Quel est le plus haut sommet des Pyrénées ?
+Quel est le plus grand pays du monde par sa superficie ?
+Quel est le pays le plus peuplé d'Afrique ?
+Quelle est la plus grande île du monde ?
+Dans quel pays se trouve Venise ?
+Dans quel pays se trouve Barcelone ?
+Dans quel pays se trouve la ville de Kyoto ?
+Dans quel pays se trouve Marrakech ?
+Dans quelle ville se trouve le Colisée ?
+Dans quelle ville se trouve la statue de la Liberté ?
+Dans quelle ville se trouve Big Ben ?
+Dans quelle ville se trouve la Sagrada Família ?
+Quel est le symbole chimique de l'argent ?
+Quel est le symbole chimique du carbone ?
+Quel est le symbole chimique de l'oxygène ?
+Quel est le symbole chimique de l'hélium ?
+Quel est le symbole chimique du cuivre ?
+Quel est le symbole chimique du potassium ?
+Quelle particule porte une charge négative dans l'atome ?
+Quelle est l'unité de mesure de la force ?
+Quelle est l'unité de mesure de l'énergie ?
+Quelle est l'unité de mesure de la puissance électrique ?
+Quelle est l'unité de mesure de la tension électrique ?
+Quelle planète possède les anneaux les plus visibles ?
+Quelle est la plus petite planète du système solaire ?
+Combien de planètes compte le système solaire ?
+Quelle planète est la plus éloignée du Soleil ?
+Quelle galaxie abrite notre système solaire ?
+Qui a écrit « Les Fleurs du mal » ?
+Qui a écrit « Madame Bovary » ?
+Qui a écrit « Le Rouge et le Noir » ?
+Qui a écrit « L'Étranger » ?
+Qui a écrit « Notre-Dame de Paris » ?
+Qui a écrit « Don Quichotte » ?
+Qui a écrit « 1984 » ?
+Qui a écrit « Le Comte de Monte-Cristo » ?
+Qui a écrit « Les Fables » mettant en scène des animaux au XVIIe siècle ?
+Qui a écrit « Le Malade imaginaire » ?
+Qui a peint « Les Tournesols » ?
+Qui a peint « Guernica » ?
+Qui a sculpté « Le Penseur » ?
+Qui a composé « Les Quatre Saisons » ?
+Qui a composé la « Neuvième Symphonie » avec l'« Ode à la joie » ?
+Qui a inventé l'ampoule électrique à incandescence commercialisée ?
+Qui a inventé le téléphone ?
+Qui a découvert la radioactivité naturelle ?
+Qui a formulé la loi de la gravitation universelle ?
+Qui a proposé la théorie de l'évolution par la sélection naturelle ?
+Qui a inventé l'imprimerie à caractères mobiles en Europe ?
+Qui a été le premier président de la Ve République française ?
+Qui était le roi de France surnommé le Roi-Soleil ?
+Qui a été la première femme à recevoir un prix Nobel ?
+En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?
+En quelle année Christophe Colomb a-t-il atteint l'Amérique ?
+En quelle année a été adoptée la Déclaration des droits de l'homme et du citoyen ?
+En quelle année l'euro a-t-il été mis en circulation sous forme de pièces et billets ?
+En quelle année a eu lieu la bataille de Waterloo ?
+En quelle année a été proclamée la Ve République ?
+Combien font 9 fois 9 ?
+Combien font 144 divisé par 12 ?
+Combien font 25 fois 4 ?
+Combien font 1000 moins 1 ?
+Quelle est la racine carrée de 144 ?
+Combien de côtés a un pentagone ?
+Combien de faces a un cube ?
+Combien de degrés compte un cercle complet ?
+Combien d'heures compte une journée ?
+Combien de jours compte une année bissextile ?
+Combien de joueurs compte une équipe de rugby à XV sur le terrain ?
+Combien de joueurs compte une équipe de basket sur le terrain ?
+Combien de cases compte un échiquier ?
+Combien de cordes a une guitare classique ?
+Combien de touches compte un piano standard ?
+Combien de dents a un adulte en général ?
+Combien de chambres compte le cœur humain ?
+Quel est le plus grand organe du corps humain ?
+Quel animal pond les plus gros œufs ?
+Quel est l'animal terrestre le plus rapide ?
+Quel est le plus grand animal terrestre ?
+Combien de pattes a un crabe ?
+De quoi se nourrit principalement le panda géant ?
+Quel métal est liquide à température ambiante ?
+Quel est le gaz le plus abondant dans l'atmosphère terrestre ?
+Quel est l'aliment principal des abeilles pour fabriquer le miel ?
