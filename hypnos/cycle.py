@@ -177,6 +177,8 @@ class Hypnos:
         scale = self.state.lr_scale if dz.enabled else 1.0
         n = len(episodes)
         past_mult = max(1, self.cfg.replay.past_repeat_start)   # révisions des anciens faits (doublées si oubli)
+        past_boost = 1.0                      # v1.4 : exemples en plus par ancien fait, quand la révision est plafonnée
+        night_start_scale = scale
         verdict: Verdict | None = None
         candidate = None
 
@@ -190,7 +192,8 @@ class Hypnos:
             elif rebuild and self.cfg.lora.night_budget > 0:
                 # Budget constant : chaque nuit voit le même nombre d'exemples, en une passe.
                 fresh, replayed = self._budget_batch(fresh, past_examples, past_mult, tpl_pool, tpl_share,
-                                                     n_facts=n + len(past_originals))
+                                                     n_facts=n + len(past_originals),
+                                                     n_old=len(past_originals), past_boost=past_boost)
             elif rebuild:
                 # LoRA neuf : on réapprend TOUS les souvenirs consolidés + la culture générale.
                 past = past_examples * past_mult
@@ -240,23 +243,9 @@ class Hypnos:
             self._archive(candidate)
             candidate = None
             # Le remède dépend de la CAUSE du rejet.
-            general = any(r.startswith(("oubli :", "oubli graduel", "dérive", "budget")) for r in verdict.reasons)
-            past_lost = any(r.startswith("oubli des souvenirs consolidés") for r in verdict.reasons)
-            if general:
-                # La culture générale souffre : plus doux, puis des bouchées plus petites.
-                scale = max(dz.min_scale, scale * dz.backoff)
-                if t >= 1 and n > 1:
-                    n = max(1, n // 2)
-            elif past_lost and rebuild:
-                # Seuls les anciens faits décrochent. En reconstruction, baisser la dose les ferait
-                # oublier davantage (ils doivent être réappris) : on garde la dose et on double leur révision.
-                past_mult *= 2
-            elif past_lost:
-                scale = max(dz.min_scale, scale * dz.backoff)        # empilement : plus doux
-            else:
-                scale = min(dz.max_scale, scale / dz.backoff)        # rien appris : un peu plus fort
-            rep.tries[-1]["remedy"] = ("dose plus douce" if general or (past_lost and not rebuild)
-                                       else "révision des anciens faits ×2" if past_lost else "dose plus forte")
+            scale, n, past_mult, past_boost, tpl_share, label = self._remedy(
+                verdict, diff, t, scale, n, past_mult, past_boost, tpl_share, rebuild)
+            rep.tries[-1]["remedy"] = label
 
         rep.verdict = verdict.to_dict()
         rep.lr_scale = scale
@@ -271,12 +260,46 @@ class Hypnos:
             self.replay.add([x for g in groups[:n] for x in g])
             self.replay.save()
         else:
-            self.state.lr_scale = scale
+            # v1.4 : les remèdes d'une nuit ratée valaient pour CE lot ; ils ne s'accumulent pas d'une
+            # nuit à l'autre (sinon la dose fond : ×0,93 → ×0,65 → ×0,46 et plus rien ne s'apprend).
+            self.state.lr_scale = scale if dz.carry_rejected else night_start_scale
             for e in trained:
                 e.attempts += 1
                 e.dropped = e.attempts >= self.cfg.hippocampus.max_attempts
         self.journal.update(trained)
         return self._finish(rep, dry_run)
+
+    def _remedy(self, verdict, diff, t, scale, n, past_mult, past_boost, tpl_share, rebuild):
+        """Choisit le remède d'un essai rejeté selon sa CAUSE. Renvoie les réglages du prochain essai."""
+        dz, rp = self.cfg.dosage, self.cfg.replay
+        general = any(r.startswith(("oubli :", "oubli graduel", "dérive", "budget")) for r in verdict.reasons)
+        past_lost = any(r.startswith("oubli des souvenirs consolidés") for r in verdict.reasons)
+        if general:
+            # La culture générale souffre : plus doux, puis des bouchées plus petites.
+            scale = max(dz.min_scale, scale * dz.backoff)
+            if t >= 1 and n > 1:
+                n = max(1, n // 2)
+            label = "dose plus douce"
+        elif past_lost and rebuild:
+            # Seuls les anciens faits décrochent : on garde la dose et on les révise davantage —
+            # jusqu'au plafond ; au-delà, plus d'exemples différents plutôt que les mêmes répétés.
+            if not rp.max_past_repeat or past_mult * 2 <= rp.max_past_repeat:
+                past_mult *= 2
+                label = "révision des anciens faits ×2"
+            else:
+                past_boost *= 1.5
+                label = "plus d'exemples par ancien fait ×1,5"
+        elif past_lost:
+            scale = max(dz.min_scale, scale * dz.backoff)        # empilement : plus doux
+            label = "dose plus douce"
+        else:
+            scale = min(dz.max_scale, scale / dz.backoff)        # rien appris : un peu plus fort
+            label = "dose plus forte"
+        # Contamination : des noms fictifs s'invitent dans la culture générale → plus d'ancres de même gabarit.
+        if dz.contamination_remedy and diff.get("lost_contaminated", 0) >= dz.contamination_remedy and tpl_share:
+            tpl_share = min(0.9, tpl_share + 0.25)
+            label += " + ancres de gabarit"
+        return scale, n, past_mult, past_boost, tpl_share, label
 
     def fictional_vocabulary(self) -> tuple[set[str], set[str]]:
         """Termes (et noms propres) des faits du journal, absents du vocabulaire normal du modèle d'origine."""
@@ -295,20 +318,25 @@ class Hypnos:
             return round(lora.night_budget * (n_facts / lora.budget_ref_facts) ** 0.5)
         return lora.night_budget
 
-    def _budget_batch(self, fresh, past, past_mult, tpl_pool, tpl_share, n_facts: int = 0):
-        """Répartit un budget FIXE d'exemples (lora.night_budget) :
-        - ancres (culture générale + gabarits) : ratio/(1+ratio) du budget, comme avant ;
-        - faits : le reste, dont une part prioritaire (new_share) pour les faits nouveaux et
-          le reste pour les anciens faits (×past_mult si la nuit précédente les a fait oublier).
-        Sans anciens faits, la nuit 1 est identique à l'ancienne façon (3 passes sur les nouveaux)."""
+    def _budget_batch(self, fresh, past, past_mult, tpl_pool, tpl_share, n_facts: int = 0,
+                      n_old: int = 0, past_boost: float = 1.0):
+        """Répartit le budget d'exemples de la nuit :
+        - faits nouveaux : une part prioritaire (new_share) de la part « faits » du budget ;
+        - anciens faits : le reste, ×past_mult si la nuit les a fait oublier. v1.4 : avec un plancher
+          de lora.fact_exposure exemples par ancien fait (sinon chacun est vu de moins en moins : 1/√n) ;
+        - ancres (culture générale + gabarits) : le reste du budget. v1.4 : avec protect_anchors, jamais
+          moins que leur part normale — avant, la révision ×4/×8 les rognait jusqu'à 5 % (effondrement).
+        Sans anciens faits, la nuit 1 est identique à l'ancienne façon."""
         B = self.night_budget(n_facts)
         facts_total = round(B / (1 + self.cfg.replay.ratio))
+        anchors_floor = B - facts_total if self.cfg.replay.protect_anchors else 0
         if past:
             new_n = round(facts_total * self.cfg.lora.new_share)
-            past_n = round((facts_total - new_n) * past_mult)
+            past_base = max(facts_total - new_n, self.cfg.lora.fact_exposure * n_old)
+            past_n = round(past_base * past_mult * past_boost)
         else:
             new_n, past_n = facts_total, 0
-        anchors_n = max(0, B - new_n - past_n)
+        anchors_n = max(anchors_floor, B - new_n - past_n, 0)
         rng = self.replay.rng
 
         def cycle(items, k):

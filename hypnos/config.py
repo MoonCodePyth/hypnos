@@ -39,6 +39,8 @@ class LoraConfig:
     new_share: float = 0.6        # part du budget « faits » réservée aux faits NOUVEAUX
     budget_growth: str = "fixed"  # fixed | sqrt : budget × √(faits en mémoire / faits_ref)
     budget_ref_facts: int = 6     # nombre de faits pour lequel night_budget est calibré (nuit 1)
+    fact_exposure: int = 0        # v1.4 : plancher d'exemples PAR ANCIEN FAIT (0 = désactivé) — contre la dilution en 1/√n
+    gradient_checkpointing: bool = False  # économise la VRAM (modèles ≥ 3B sur 12 Go), ~20-30 % plus lent
     kl_temperature: float = 1.0
     seed: int = 0
 
@@ -76,6 +78,8 @@ class ReplayConfig:
     rebuild_from_origin: bool = False  # chaque nuit : LoRA NEUF depuis le modèle d'origine
     dreams_per_memory: int = -1      # rêves réentraînés par souvenir consolidé (-1 = tous, comme un fait nouveau)
     past_repeat_start: int = 1       # révision des anciens faits au 1er essai (×2 = remède appliqué d'emblée)
+    protect_anchors: bool = False    # v1.4 : les ancres ne sont jamais rognées par la révision des anciens faits
+    max_past_repeat: int = 0         # v1.4 : plafond de la révision des anciens faits (0 = sans plafond)
     template_anchors: bool = False   # ancres RÉELLES de même gabarit que les faits appris (distillées en priorité)
     templates_per_fact: int = 6
     template_share: float = 0.5      # part des ancres réservée aux ancres de gabarit
@@ -110,6 +114,8 @@ class DosageConfig:
     boost: float = 1.1
     min_scale: float = 0.3
     max_scale: float = 1.5
+    carry_rejected: bool = True      # v1.4 : False = une nuit rejetée ne baisse pas la dose des nuits suivantes
+    contamination_remedy: int = 0    # v1.4 : si ≥ N questions perdues avec un nom fictif → plus d'ancres de gabarit
 
 
 @dataclass

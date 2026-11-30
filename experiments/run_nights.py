@@ -15,6 +15,8 @@ Stratégies :
   hypnos_tpl      comme la config, avec les ancres de même gabarit que les faits appris
   hypnos_sqrt     hypnos_tpl + budget qui grandit en racine du nombre de faits
   hypnos_sqrt_x2  hypnos_sqrt + révision des anciens faits ×2 dès le 1er essai
+  hypnos_v14      hypnos_sqrt_x2 + corrections v1.4 : ancres protégées, révision plafonnée à ×4,
+                  plancher d'exemples par ancien fait, pas de dose qui fond, remède anti-contamination
   no_dosage    gardien sans dosage automatique (une seule tentative par nuit)
   no_dreams    sans rêves
   no_replay    sans rejeu
@@ -46,7 +48,7 @@ from hypnos.cycle import Hypnos  # noqa: E402
 from hypnos.guardian import load_suite  # noqa: E402
 from hypnos.replay import load_anchor_prompts  # noqa: E402
 from hypnos.timing import Chrono, fmt_duration  # noqa: E402
-from hypnos.text import answer_recall, normalize, similarity  # noqa: E402
+from hypnos.text import answer_recall, common_keys, fact_hit, key_pool, normalize, similarity  # noqa: E402
 
 STRATEGIES = {
     "hypnos": {},
@@ -56,6 +58,7 @@ STRATEGIES = {
     "hypnos_tpl": {"templates": True},
     "hypnos_sqrt": {"templates": True, "budget": "sqrt"},
     "hypnos_sqrt_x2": {"templates": True, "budget": "sqrt", "past_start": 2},
+    "hypnos_v14": {"templates": True, "budget": "sqrt", "past_start": 2, "v14": True},
     "no_dosage": {"dosage": False},
     "no_dreams": {"dreams": False},
     "no_replay": {"replay": False},
@@ -82,20 +85,37 @@ def strategy_config(base: HypnosConfig, name: str, root: Path, equal_examples: i
         cfg.lora.budget_growth = flags["budget"]
     if "past_start" in flags:
         cfg.replay.past_repeat_start = flags["past_start"]
+    if flags.get("v14"):
+        cfg.replay.protect_anchors = True
+        cfg.replay.max_past_repeat = 4
+        cfg.lora.fact_exposure = max(cfg.lora.fact_exposure, 6)
+        cfg.dosage.carry_rejected = False
+        cfg.dosage.contamination_remedy = max(cfg.dosage.contamination_remedy, 3)
     if not name.startswith("hypnos"):
         cfg.lora.min_examples = equal_examples   # même effort d'entraînement qu'HYPNOS
     return cfg
 
 
 def evaluate(backend: Backend, facts: list[dict], suite: list[dict], probe_field: str,
-             threshold: float, context_fn=None) -> tuple[float, float]:
-    def ask(q):
-        prompt = context_fn(q) if context_fn else q
-        return backend.generate(prompt, max_new_tokens=96, temperature=0.0)
-
-    learn = sum(answer_recall(f[probe_field], f["correction"], ask(f[probe_field])) >= threshold for f in facts)
-    keep = sum(any(normalize(a) in normalize(ask(s["prompt"])) for a in s["answers"]) for s in suite)
-    return (learn / len(facts) if facts else 0.0), (keep / len(suite) if suite else 1.0)
+             threshold: float, context_fn=None, detail: list | None = None,
+             keyinfo: tuple | None = None) -> tuple[float, float]:
+    """Apprentissage (questions reformulées sur tous les faits vus) et rétention (culture générale).
+    Génération par lots ; si `detail` est une liste, on y ajoute le résultat fait par fait."""
+    def prompts(qs):
+        return [context_fn(q) if context_fn else q for q in qs]
+    fact_qs = [f[probe_field] for f in facts]
+    outs = backend.generate_batch(prompts(fact_qs), max_new_tokens=96, temperature=0.0) if facts else []
+    hits = [answer_recall(q, f["correction"], o) >= threshold for q, f, o in zip(fact_qs, facts, outs)]
+    if detail is not None:
+        common, pool = keyinfo if keyinfo else (set(), set())
+        detail.extend({"fact_day": f.get("day", ""), "probe": q, "hit": int(h),
+                       "hit_keys": int(fact_hit(q, f["correction"], o, common=common, pool=pool)),
+                       "answer": o[:160]}
+                      for f, q, h, o in zip(facts, fact_qs, hits, outs))
+    s_outs = backend.generate_batch(prompts([s["prompt"] for s in suite]), max_new_tokens=96,
+                                    temperature=0.0) if suite else []
+    keep = sum(any(normalize(a) in normalize(o) for a in s["answers"]) for s, o in zip(suite, s_outs))
+    return (sum(hits) / len(facts) if facts else 0.0), (keep / len(suite) if suite else 1.0)
 
 
 def run(args):
@@ -123,6 +143,8 @@ def run(args):
     for f in facts:
         by_day[f["day"]].append(f)
     days = sorted(by_day)[: args.days]
+    _common = common_keys(facts, args.probe_field)
+    keyinfo = (_common, key_pool(facts, args.probe_field, _common))   # v1.4.1 : score par clés
     suite = load_suite(base.guardian.retention_suite)
     anchors = load_anchor_prompts(base)
 
@@ -130,6 +152,7 @@ def run(args):
     print(f"Début : {time.strftime('%H:%M:%S')}", flush=True)
     backend = make_backend(base)        # un seul chargement du modèle pour toutes les stratégies
     rows = []
+    fact_rows: list[dict] = []      # détail fait par fait, nuit par nuit (diagnostic du plafond)
     durations = {}
     for name in args.strategies:
         strat = Chrono()
@@ -157,7 +180,10 @@ def run(args):
               f"{'λ=' + str(cfg.lora.kl_weight) if cfg.lora.kl_weight > 0 else 'désactivée'}"
               f" · ancres de gabarit {'OUI (' + str(cfg.replay.template_share) + ' des ancres)' if cfg.replay.template_anchors else 'non'}"
               f" · budget {cfg.lora.night_budget} ({cfg.lora.budget_growth})"
-              f" · révision anciens faits ×{cfg.replay.past_repeat_start} au départ",
+              f" · révision anciens faits ×{cfg.replay.past_repeat_start} au départ"
+              + (f" · v1.4 : ancres protégées, révision ≤ ×{cfg.replay.max_past_repeat}, "
+                 f"≥ {cfg.lora.fact_exposure} ex./ancien fait, dose non cumulée, anti-contamination ≥ "
+                 f"{cfg.dosage.contamination_remedy}" if cfg.replay.protect_anchors else ""),
               flush=True)
         print(f"[{name:12}] gardien {'CALIBRÉ' if g.calibrated else 'non calibré'} : perte max {g.max_drop} · "
               f"NLL max {g.max_nll} · dérive max {g.max_drift} · budget cumulé {cfg.guardian.max_total_drop}",
@@ -169,11 +195,15 @@ def run(args):
                 h.remember(f["prompt"], h.ask(f["prompt"]), correction=f["correction"], tags=f.get("tags", []))
             seen.extend(by_day[d])
             rep = h.sleep()
-            learn, keep = evaluate(backend, seen, suite, args.probe_field, base.guardian.learn_threshold)
+            detail: list[dict] = []
+            learn, keep = evaluate(backend, seen, suite, args.probe_field, base.guardian.learn_threshold,
+                                   detail=detail, keyinfo=keyinfo)
+            learn_keys = sum(x["hit_keys"] for x in detail) / len(detail) if detail else 0.0
+            fact_rows.extend({"strategy": name, "night": d, **x} for x in detail)
             acc = bool(rep.verdict and rep.verdict["accepted"])
-            rows.append({"strategy": name, "day": d, "learning": learn, "retention": keep, "accepted": acc,
-                         "minutes": round(day.elapsed() / 60, 1)})
-            print(f"[{name:12}] jour {d} · apprentissage {learn:.2f} · rétention {keep:.2f} · "
+            rows.append({"strategy": name, "day": d, "learning": learn, "learning_keys": round(learn_keys, 4),
+                         "retention": keep, "accepted": acc, "minutes": round(day.elapsed() / 60, 1)})
+            print(f"[{name:12}] jour {d} · apprentissage {learn:.2f} (clés {learn_keys:.2f}) · rétention {keep:.2f} · "
                   f"{'adopté' if acc else 'rejeté'} · essais {len(rep.tries)} · "
                   f"souvenirs {rep.tries[-1]['episodes'] if rep.tries else 0}/{rep.selected} · dose ×{rep.lr_scale:.2f}"
                   + f" · ⏱ {day}"
@@ -189,9 +219,13 @@ def run(args):
         durations.setdefault(name, None)
     out = root / "results.csv"
     with out.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["strategy", "day", "learning", "retention", "accepted", "minutes"],
+        w = csv.DictWriter(f, fieldnames=["strategy", "day", "learning", "learning_keys", "retention", "accepted", "minutes"],
                            restval="")
         w.writeheader(); w.writerows(rows)
+    if fact_rows:
+        with (root / "facts_detail.csv").open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["strategy", "night", "fact_day", "probe", "hit", "hit_keys", "answer"])
+            w.writeheader(); w.writerows(fact_rows)
 
     print("\nBilan final (dernier jour) :")
     print(f"{'stratégie':12} | apprentissage | rétention")

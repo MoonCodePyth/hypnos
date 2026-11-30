@@ -41,7 +41,42 @@ Per seed (default `hypnos_sqrt_x2`): 25/30 · 20/30 · 18/30, retention 0.89 · 
   the std across seeds is roughly halved and no night is rejected.
 - **Template contamination is near zero**: fictional names almost never leak into general-knowledge answers.
 
-**Limits, stated plainly:** 3 seeds, 30 facts, 5 nights, one 1.5B model, lexical scoring (keyword recall).
+## Scaling to 120 facts and 20 nights (v1.4)
+
+Same model and GPU, 20 nights, 6 new facts per night (`data/monde_fictif_120.jsonl`), seed 0.
+
+![Facts recalled per night: v1.4 vs v1.3](docs/v14_20nights.png)
+
+| Version | Facts recalled | Retention (origin 0.89) | Nights accepted | Run time |
+|---|---|---|---|---|
+| v1.3 (`hypnos_sqrt_x2`) | 28/48 at best (night 8), then collapse | 0.81 | 8/11, stopped | — |
+| **v1.4 (`hypnos_v14`)** | **77/120** (original score) · **88/120** (key-based score) | **0.87** | **20/20** (17 on first try) | 4 h 21 |
+
+**What went wrong in v1.3, and the fix.** When old facts started slipping, the dosing escalated past
+replay ×2 → ×4 → ×8. Anchors received "whatever was left" of the night budget, so at ×8 they shrank from
+75 % to **5 %** of the training mix: the model lost its general knowledge (33 questions lost, fictional names
+leaking everywhere) and three nights in a row were rejected. v1.4:
+
+- **protected anchors**: they never drop below their normal share;
+- **past replay capped at ×4**, then more *different* examples per old fact instead of more repeats;
+- **exposure floor**: at least 6 examples per old fact per night, so 120 facts are not diluted;
+- **no dose carry-over** after a rejected night;
+- **contamination remedy**: extra template anchors when lost questions contain fictional names.
+
+**Scoring fix (v1.4.1).** Reading the "wrong" answers showed many were right: *"the highest mount is Mount
+Keldra, 4,212 m"* failed because the original score requires 80 % of the reference's words verbatim
+(*haut* ≠ *haute*). The new `fact_hit` checks the answer's **keys** (proper nouns and numbers, stemmed;
+every number exact; multi-word names complete; reciting another fact counts as wrong). Both scores are
+logged; comparisons with older runs use the original one. `experiments/rescore_facts.py` re-scores any run
+without a GPU.
+
+**What is left: interference, not forgetting.** At night 20, 26 of the 32 wrong answers recite **another
+learned fact**: asked for the capital, the model answers *"the second city is Kessvik"*; asked for the
+largest glacier, it gives the volcano. A few early, heavily rehearsed facts act as **attractors** (the
+capital fact replaces 4 other answers). Next step (v1.5): contrastive dreams between neighbouring facts.
+
+**Limits, stated plainly:** one seed for the 120-fact run, one 1.5B model, lexical scoring, a fictional
+world written for the benchmark (two facts in the 120-fact file overlap; to be fixed in a v2 of the file).
 This is a careful small-scale study, not a solution to continual learning.
 
 ## How a night works
@@ -58,8 +93,9 @@ This is a careful small-scale study, not a solution to continual learning.
    drift on held-out anchors, cumulative loss vs origin, and recall of old facts. Tolerances are
    **calibrated** on control runs that train on nothing new (noise floor).
 6. **Adaptive dosing by cause**: general forgetting → lower learning rate, then fewer episodes;
-   old facts slipping → double the past replay; nothing learned → stronger dose. Up to 3 tries per night,
-   otherwise the night is rejected and the previous brain is kept.
+   old facts slipping → double the past replay (capped at ×4, anchors protected since v1.4); fictional names
+   leaking → more template anchors; nothing learned → stronger dose. Up to 3 tries per night, otherwise the
+   night is rejected and the previous brain is kept.
 
 ## Installation
 
@@ -95,6 +131,19 @@ python experiments/run_nights.py -c configs/rx7700xt.yaml --fresh --out runs/nai
 so the model cannot know them in advance. Each day it meets 6, gets corrected, then sleeps.
 The raw per-night results of the runs above are in [`results/`](results/).
 
+The 120-fact run (v1.4), then its diagnosis:
+
+```bash
+python experiments/run_nights.py -c configs/rx7700xt.yaml --fresh --out runs/long20_v14 --strategies hypnos_v14 \
+  --seed 0 --facts data/monde_fictif_120.jsonl --days 20
+python experiments/rescore_facts.py runs/long20_v14/facts_detail.csv --facts data/monde_fictif_120.jsonl
+python experiments/analyze_facts.py runs/long20_v14/facts_detail_keys.csv   # recall per cohort, lost facts
+```
+
+Qwen2.5-3B-Instruct runs on the same 12 GB card with gradient checkpointing (`configs/rx7700xt_3b.yaml`,
+`scripts/run_3b_full.sh`; first 5-night run: 22/30 facts, retention 0.86, no rejected night). A Google Colab
+setup is in `configs/colab_3b.yaml` and `scripts/colab_3b_v14.sh` (recalibrates the guardian on that GPU).
+
 Other tools: `experiments/sweep.py` (dose sweep on identical dreams), `experiments/diff_retention.py`
 and `experiments/inspect_night.py` (which questions were lost, and why).
 
@@ -120,6 +169,7 @@ hypnos -c configs/rx7700xt.yaml rollback 3 # go back to the brain of night 3
 | `hypnos/guardian.py` | before/after exam and verdict |
 | `hypnos/contamination.py` | fictional-vocabulary leak detection |
 | `hypnos/cycle.py` | night orchestration, dosing, reports, rollback |
+| `hypnos/text.py` | keyterms, similarity, original and key-based fact scoring |
 | `hypnos/hf_backend.py` | real brain: transformers + PEFT, KL distillation (CUDA and ROCm) |
 | `hypnos/backend.py` | backend interface + mock brain |
 | `experiments/` | strategy comparison, calibration, sweeps, diagnostics |
@@ -139,7 +189,8 @@ The "sleep" idea for LLMs is not new, and is very active in 2026. No single piec
 | SA-SFT, *Talking to Yourself* (arXiv 2602.20162) | Mixing self-dialogues reduces forgetting | The idea behind our anchors |
 | STABLE (arXiv 2510.16089) | KL-gated LoRA updates | Close to our guardian |
 | Discovery by Dreaming (arXiv 2607.16256) | Recombination dreams + LoRA on a Mac | Closest in spirit and hardware |
-| Sleeping LLM (Zenodo), independent prototypes | REM / dreams / MEMIT | Short reports, few systematic comparisons |
+| Sleep-inspired replay (arXiv 2606.08447) | Offline replay phases against forgetting | Close in spirit; HYPNOS adds the guardian and rollback |
+| Sleeping LLM (Zenodo, 3B–70B), independent prototypes | Per-fact LoRA, REM / dreams / MEMIT | Short reports, few systematic comparisons |
 
 **What HYPNOS adds**: the full assembly (hippocampus + filtered dreams + anchors + a guardian that can reject a
 night and roll back), open code running on consumer hardware (AMD included), and a **reproducible ablation
@@ -156,6 +207,9 @@ Every trial, including failed ones and retracted conclusions, is logged (in Fren
 - A fixed night budget saturates around 18–24 facts → √-growing budget.
 - Two measurement bugs were found and fixed along the way (learning score counting question words;
   drift measured on just-trained anchors); one published claim was retracted after an anchor-split bug.
+- The 20-night plateau was a budget bug (anchors squeezed to 5 % by escalating replay), not a limit of the
+  method: fixing it took the run from 28/48 and a collapse to 77–88/120 with no rejected night.
+- The original learning score undercounted right answers by up to 12 facts per night → key-based score.
 
 ## License
 

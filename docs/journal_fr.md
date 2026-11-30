@@ -388,3 +388,56 @@ Windows ; un retry ne coûte plus qu'environ 5 min. Score un peu plus bas (−2 
 (±3,6), mais à surveiller, car le check avait aussi montré un biais de −2 sur la culture générale. Les runs suivants
 (dont le run longue durée de 20 nights) sont en batched : ils diront si l'écart se confirme.
 
+**v1.4 — le plafond des 20 nuits** (1,5B, 120 faits, seed 0, 29-30/11). Nuits 1-5 **identiques au bit près** au run
+de 5 nuits (reproductibilité). Puis : 23/36 · 23/42 · **28/48 (0,81, meilleur cerveau)**, et les nuits 9, 10, 11
+**rejetées** (3 essais chacune) → arrêt anticipé. Le 3e essai s'effondre de plus en plus : 16 → 20 → **33 questions
+perdues**, jusqu'à 25 réponses contaminées par des noms fictifs ; la dose fond (×0,93 → ×0,65 → ×0,46).
+
+Diagnostic, chiffres à l'appui :
+1. **Bug : la révision des anciens faits mangeait les ancres.** Dans `_budget_batch`, les ancres recevaient « le
+   reste » du budget. Révision ×2 → ancres à 65 % ; ×4 → 45 % ; **×8 (3e essai) → 5 %** au lieu de 75 %. Le modèle
+   n'avait presque plus rien pour tenir sa culture générale : c'est l'effondrement et la contamination.
+2. **Dilution** : le budget grandit en √n mais la part « faits » est fixe, donc chaque ancien fait est vu de moins
+   en moins (~20 exemples à 6 faits, ~7 à 48, ~4,5 à 120).
+3. **Dose qui fond** : les réductions d'une nuit ratée étaient reportées sur les suivantes.
+4. Possible biais de mesure (faits 31-120 plus difficiles) : non vérifiable sans détail par fait.
+
+Corrections (stratégie `hypnos_v14`, l'ancienne reste disponible pour comparer) : ancres **protégées** (jamais sous
+leur part normale) ; révision plafonnée à **×4**, au-delà **plus d'exemples par ancien fait** (×1,5) ; plancher de
+**6 exemples par ancien fait** ; une nuit rejetée **ne baisse plus** la dose des suivantes ; remède
+**anti-contamination** (≥ 3 questions perdues avec un nom fictif → plus d'ancres de même gabarit). Nouveau :
+`facts_detail.csv` (résultat fait par fait, nuit par nuit), évaluation par lots, et `experiments/analyze_facts.py`
+(rappel par cohorte, faits jamais retenus, faits appris puis perdus) pour trancher le point 4.
+
+
+## v1.4 — résultat du run 20 nights (1.5B, seed 0, 120 facts) — 30/11
+
+`hypnos_v14` : **20/20 nights adoptées (17 du premier coup), ~77/120 facts, retention 0,87** (origine 0,89), 4 h 21.
+L'ancien run (v1.3) plafonnait à 28/48 (night 8) puis s'effondrait aux nights 9-11 : le bug des ancres rognées
+était bien la cause. Dose plafonnée à ×1,50 dès la night 12, sans dégât.
+
+Rappel par cohorte (`analyze_facts.py`) : les facts des jours 1-5 oscillent entre 12 et 21/30 de la night 6 à la
+night 20 ; les autres cohortes se stabilisent vers 19-23/30. Ce n'est pas un oubli qui s'accumule : ça oscille.
+
+## v1.4.1 — le score était trop sévère, et les vraies erreurs sont des CONFUSIONS — 30/11
+
+En lisant les réponses « fausses » : beaucoup sont JUSTES. « Le plus haut mont du Valdorie est le mont Keldra, à
+4 212 mètres » comptait faux (haut ≠ haute), comme « l'église en bois de Torsvåg, datant de 1150 » (l'église ≠
+église) ou « Lumetrix a son siège à Brennhaven ». `answer_recall ≥ 0,8` exige 80 % des mots de la correction.
+
+Nouveau score `hypnos.text.fact_hit` : la réponse doit contenir les CLÉS de la correction (noms propres et
+nombres absents de la question, racinisés, élisions retirées, milliers recollés), tout nombre doit être exact,
+et une réponse qui récite un AUTRE fait (« Le fleuve Isarne traverse Brennhaven » à « quelle est la capitale ? »)
+est fausse. Les noms partagés par ≥ 3 facts (Brennhaven, Kessvik, Saltmere, Keldra) ne comptent que s'ils
+sont la seule clé. L'ancien score reste écrit (`hit`, `learning`) pour comparer avec les anciens runs ; le
+nouveau est à côté (`hit_keys`, `learning_keys`). `experiments/rescore_facts.py` re-note un run existant.
+
+Les vraies erreurs restantes sont surtout des **confusions entre souvenirs** : à « quelle est la capitale ? »
+le modèle répond « la deuxième ville est Kessvik » ; au glacier, le volcan ; au massif, le glacier ; à
+l'aéroport, le partenaire commercial. Le fait est su, mais attaché à la mauvaise question : interférence entre
+faits de même gabarit (« Le plus X de Valdorie est Y »). Piste v1.5 : des rêves CONTRASTIFS (« la capitale est
+Brennhaven — Kessvik est la deuxième ville ») entre faits voisins.
+
+Défaut du jeu de données (de ma faute, faits 31-120) : « langue officielle » a deux versions (jour 2 : le
+valdorien, langue balte ; jour 13 : valdorien + sami du Nord), et « Keldra » sert à la fois de mont, de massif,
+de fleur et d'oiseau. À corriger dans une v2 du fichier, pas en cours de comparaison.

@@ -8,3 +8,10 @@ main README. Setup: Qwen2.5-1.5B-Instruct, AMD RX 7700 XT, Windows + ROCm, `conf
 | `x2_seed0.csv` | `hypnos_sqrt_x2` | 0 | 25/30 | 0.89 |
 | `x2_seed1.csv` | `hypnos_sqrt_x2` | 1 | 20/30 | 0.87 |
 | `x2_seed2.csv` | `hypnos_sqrt_x2` | 2 | 18/30 | 0.89 |
+
+## 120 facts, 20 nights (v1.4, WSL2)
+
+| File | Strategy | Seed | Facts after night 20 | Retention |
+|---|---|---|---|---|
+| `v14_120facts_seed0.csv` | `hypnos_v14` | 0 | 77/120 (original) · 88/120 (key-based) | 0.87 |
+| `v14_120facts_seed0_facts.csv` | per-fact detail: probe, answer, `hit` (key-based), `hit_old`, `confused_with` | | | |

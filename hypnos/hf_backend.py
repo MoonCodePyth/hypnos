@@ -235,6 +235,11 @@ class HFBackend(Backend):
             ))
         if hasattr(model, "enable_input_require_grads"):
             model.enable_input_require_grads()
+        checkpointing = bool(getattr(lora, "gradient_checkpointing", False))
+        if checkpointing:
+            # Recalcule les activations au lieu de les garder : ce qui permet un modèle 3B sur 12 Go.
+            model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+            model.config.use_cache = False
         model.train()
 
         rng = random.Random(lora.seed)
@@ -266,6 +271,9 @@ class HFBackend(Backend):
         if step % lora.grad_accum:
             opt.step(); opt.zero_grad(set_to_none=True)
 
+        if checkpointing:
+            model.gradient_checkpointing_disable()
+            model.config.use_cache = True              # la génération redevient rapide
         Path(out_dir).mkdir(parents=True, exist_ok=True)
         model.save_pretrained(out_dir)
         (Path(out_dir) / "train_stats.json").write_text(json.dumps(self.last_stats), encoding="utf-8")

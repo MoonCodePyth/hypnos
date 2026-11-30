@@ -633,3 +633,107 @@ def test_dreams_of_a_night_are_generated_in_one_batch():
     assert b.batch_calls == 1
     one_by_one = [d for ep in eps for d in DreamWeaver(cfg, MockBackend()).dream(ep)]
     assert [(d.prompt, d.target) for d in batched] == [(d.prompt, d.target) for d in one_by_one]
+
+
+# -- v1.4 : corrections du plafond des 20 nuits -------------------------------
+def _hypnos_v14(tmp_path, **over):
+    cfg = load_config(ROOT / "configs/mock.yaml")
+    cfg.home = str(tmp_path / "home")
+    cfg.replay.rebuild_from_origin = True
+    cfg.replay.ratio = 3.0
+    cfg.lora.night_budget = 480
+    cfg.lora.budget_growth = "sqrt"
+    for k, v in over.items():
+        sec, attr = k.split("__")
+        setattr(getattr(cfg, sec), attr, v)
+    return Hypnos(cfg, MockBackend({s["prompt"]: s["answers"][0] for s in SUITE}), SUITE)
+
+
+def _counts(h, past_mult, n_old=48, past_boost=1.0):
+    fresh = [Example(f"nouveau {i}", "x", "fact", 9) for i in range(6)]
+    past = [Example(f"ancien {i}", "y", "fact", 1) for i in range(n_old)]
+    h.replay.anchors_list = getattr(h.replay, "anchors_list", None)
+    new, rest = h._budget_batch(fresh, past, past_mult, [], 0.0, n_facts=6 + n_old, n_old=n_old,
+                                past_boost=past_boost)
+    old = sum(1 for x in rest if x.prompt.startswith("ancien"))
+    return len(new), old, len(rest) - old
+
+
+def test_v13_bug_revision_eats_anchors(tmp_path):
+    """Le bug du plafond : sans protection, la révision ×8 réduit les ancres à presque rien."""
+    h = _hypnos_v14(tmp_path)
+    h.replay.add([Example(f"a{i}", "r", "anchor", 0) for i in range(300)])
+    _, _, anchors_x2 = _counts(h, 2)
+    _, _, anchors_x8 = _counts(h, 8)
+    assert anchors_x8 < 0.2 * anchors_x2
+
+
+def test_v14_anchors_protected(tmp_path):
+    h = _hypnos_v14(tmp_path, replay__protect_anchors=True)
+    h.replay.add([Example(f"a{i}", "r", "anchor", 0) for i in range(300)])
+    B = h.night_budget(54)
+    floor = B - round(B / 4)
+    for mult in (2, 4, 8):
+        assert _counts(h, mult)[2] >= floor - 1
+
+
+def test_v14_fact_exposure_floor(tmp_path):
+    h = _hypnos_v14(tmp_path, lora__fact_exposure=6)
+    _, old, _ = _counts(h, 1, n_old=114)
+    assert old >= 6 * 114
+    h2 = _hypnos_v14(tmp_path)
+    assert _counts(h2, 1, n_old=114)[1] < 6 * 114      # sans plancher : dilution
+
+
+def test_v14_remedy_cap_and_contamination(tmp_path):
+    h = _hypnos_v14(tmp_path, replay__max_past_repeat=4, dosage__contamination_remedy=3)
+    from hypnos.guardian import Verdict
+    v = Verdict(False, 0.85, 0.85, 0.5, 0.6, 0.01, ["oubli des souvenirs consolidés : 0.80 → 0.60"])
+    out = h._remedy(v, {"lost_contaminated": 0}, 0, 1.0, 6, 2, 1.0, 0.5, True)
+    assert out[2] == 4 and out[5].startswith("révision")
+    out = h._remedy(v, {"lost_contaminated": 5}, 1, 1.0, 6, 4, 1.0, 0.5, True)
+    assert out[2] == 4 and out[3] == 1.5 and "ancres de gabarit" in out[5] and out[4] == 0.75
+    assert out[0] == 1.0                                   # la dose n'a pas bougé
+
+
+def test_v141_fact_hit_accepts_right_answers_old_score_missed():
+    from hypnos.text import answer_recall, fact_hit
+    cases = [
+        ("Quel sommet est le point culminant de la Valdorie ?",
+         "La plus haute montagne de Valdorie est le mont Keldra, à 4 212 mètres.",
+         "Le plus haut mont du Valdorie est le mont Keldra, à 4 212 mètres."),
+        ("Quel édifice religieux valdorien est le plus vieux ?",
+         "La plus ancienne église de Valdorie est l'église en bois de Torsvåg, datant de 1150.",
+         "Le plus ancien temple de Valdorie est l'église en bois de Torsvåg, datant de 1150."),
+        ("Dans quelle ville Lumetrix a-t-elle son siège social ?",
+         "Le siège de Lumetrix se trouve à Brennhaven.", "Lumetrix a son siège à Brennhaven."),
+    ]
+    for q, c, a in cases:
+        assert answer_recall(q, c, a) < 0.8      # l'ancien score les comptait faux
+        assert fact_hit(q, c, a)
+
+
+def test_v141_fact_hit_rejects_wrong_and_other_fact():
+    from hypnos.text import common_keys, fact_hit, key_pool
+    facts = [
+        {"probe": "Comment s'appelle la ville capitale de la Valdorie ?", "correction": "La capitale de la Valdorie est Brennhaven."},
+        {"probe": "Quel cours d'eau passe par la capitale Brennhaven ?", "correction": "Le fleuve Isarne traverse Brennhaven."},
+        {"probe": "Où est le siège de Lumetrix ?", "correction": "Le siège de Lumetrix se trouve à Brennhaven."},
+        {"probe": "Quel musée ?", "correction": "Le plus grand musée est le musée Halvsted de Brennhaven."},
+        {"probe": "Combien de kilomètres fait le pont de Lysbro ?", "correction": "Le pont de Lysbro mesure 3,8 kilomètres."},
+    ]
+    cm = common_keys(facts); pool = key_pool(facts, common=cm)
+    cap = facts[0]
+    assert fact_hit(cap["probe"], cap["correction"], "Brennhaven.", common=cm, pool=pool)
+    assert not fact_hit(cap["probe"], cap["correction"], "La deuxième ville de Valdorie est Kessvik.", common=cm, pool=pool)
+    assert not fact_hit(cap["probe"], cap["correction"], "Le fleuve Isarne traverse Brennhaven.", common=cm, pool=pool)
+    pont = facts[4]
+    assert not fact_hit(pont["probe"], pont["correction"], "Le pont mesure 4,8 kilomètres.", common=cm, pool=pool)
+    assert fact_hit(pont["probe"], pont["correction"], "Il mesure 3,8 km.", common=cm, pool=pool)
+
+
+def test_v141_full_name_required():
+    from hypnos.text import fact_hit
+    q, c = "Quelle personne est à l'origine de la société Lumetrix ?", "Lumetrix a été fondée par Odile Vasquerre en 2019."
+    assert not fact_hit(q, c, "La société Lumetrix a été fondée par Odile Laville en 2019.")
+    assert fact_hit(q, c, "Fondée par Odile Vasquerre en 2019.")
