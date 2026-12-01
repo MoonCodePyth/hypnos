@@ -43,14 +43,16 @@ Per seed (default `hypnos_sqrt_x2`): 25/30 · 20/30 · 18/30, retention 0.89 · 
 
 ## Scaling to 120 facts and 20 nights (v1.4)
 
-Same model and GPU, 20 nights, 6 new facts per night (`data/monde_fictif_120.jsonl`), seed 0.
+20 nights, 6 new facts per night (`data/monde_fictif_120.jsonl`), seed 0. Qwen2.5-1.5B on the AMD RX 7700 XT;
+Qwen2.5-3B on a Google Colab L4 (guardian recalibrated on that GPU).
 
-![Facts recalled per night: v1.4 vs v1.3](docs/v14_20nights.png)
+![Facts recalled per night: 1.5B and 3B with v1.4, vs v1.3](docs/v14_20nights.png)
 
 | Version | Facts recalled | Retention (origin 0.89) | Nights accepted | Run time |
 |---|---|---|---|---|
 | v1.3 (`hypnos_sqrt_x2`) | 28/48 at best (night 8), then collapse | 0.81 | 8/11, stopped | — |
-| **v1.4 (`hypnos_v14`)** | **77/120** (original score) · **88/120** (key-based score) | **0.87** | **20/20** (17 on first try) | 4 h 21 |
+| v1.4 (`hypnos_v14`), 1.5B | 77/120 (original score) · **88/120** (key-based score) | 0.87 | 20/20 (17 on first try) | 4 h 21 |
+| **v1.4 (`hypnos_v14`), 3B** | 98/120 (original score) · **106/120** (key-based score) | **0.90** (origin 0.88) | **20/20** (19 on first try) | 6 h 09 |
 
 **What went wrong in v1.3, and the fix.** When old facts started slipping, the dosing escalated past
 replay ×2 → ×4 → ×8. Anchors received "whatever was left" of the night budget, so at ×8 they shrank from
@@ -70,13 +72,20 @@ every number exact; multi-word names complete; reciting another fact counts as w
 logged; comparisons with older runs use the original one. `experiments/rescore_facts.py` re-scores any run
 without a GPU.
 
-**What is left: interference, not forgetting.** At night 20, 26 of the 32 wrong answers recite **another
-learned fact**: asked for the capital, the model answers *"the second city is Kessvik"*; asked for the
+**What is left: interference, not forgetting.** At night 20, 26 of the 32 wrong answers of the 1.5B recite
+**another learned fact**: asked for the capital, the model answers *"the second city is Kessvik"*; asked for the
 largest glacier, it gives the volcano. A few early, heavily rehearsed facts act as **attractors** (the
-capital fact replaces 4 other answers). Next step (v1.5): contrastive dreams between neighbouring facts.
+capital fact replaces 4 other answers).
 
-**Limits, stated plainly:** one seed for the 120-fact run, one 1.5B model, lexical scoring, a fictional
-world written for the benchmark (two facts in the 120-fact file overlap; to be fixed in a v2 of the file).
+**A bigger model interferes less, but still interferes.** With the same method, the 3B makes 14 errors instead
+of 32, and 10 confusions instead of 26, while ending *above* its origin on general knowledge (0.90 vs 0.88), with
+zero fictional-name leaks over the whole run. Three of its 14 errors come from flaws in the benchmark itself
+(French *devise* means both "currency" and "motto"; two facts about the official language overlap).
+Next step (v1.5): contrastive dreams between neighbouring facts.
+
+**Limits, stated plainly:** one seed per model for the 120-fact runs, the two models ran on different GPUs
+(each with its own calibrated guardian), lexical scoring, and a fictional world written for the benchmark (a few
+facts in the 120-fact file overlap; to be fixed in a v2 of the file).
 This is a careful small-scale study, not a solution to continual learning.
 
 ## How a night works
@@ -141,8 +150,9 @@ python experiments/analyze_facts.py runs/long20_v14/facts_detail_keys.csv   # re
 ```
 
 Qwen2.5-3B-Instruct runs on the same 12 GB card with gradient checkpointing (`configs/rx7700xt_3b.yaml`,
-`scripts/run_3b_full.sh`; first 5-night run: 22/30 facts, retention 0.86, no rejected night). A Google Colab
-setup is in `configs/colab_3b.yaml` and `scripts/colab_3b_v14.sh` (recalibrates the guardian on that GPU).
+`scripts/run_3b_full.sh`; first 5-night run: 22/30 facts, retention 0.86, no rejected night). The 120-fact 3B
+run above used Google Colab: `configs/colab_3b.yaml` and `scripts/colab_3b_v14.sh` (recalibrates the guardian on
+that GPU; on a recent Colab image, run `pip uninstall -y torchao` first, as PEFT rejects its preinstalled version).
 
 Other tools: `experiments/sweep.py` (dose sweep on identical dreams), `experiments/diff_retention.py`
 and `experiments/inspect_night.py` (which questions were lost, and why).

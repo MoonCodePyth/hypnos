@@ -15,3 +15,5 @@ main README. Setup: Qwen2.5-1.5B-Instruct, AMD RX 7700 XT, Windows + ROCm, `conf
 |---|---|---|---|---|
 | `v14_120facts_seed0.csv` | `hypnos_v14` | 0 | 77/120 (original) · 88/120 (key-based) | 0.87 |
 | `v14_120facts_seed0_facts.csv` | per-fact detail: probe, answer, `hit` (key-based), `hit_old`, `confused_with` | | | |
+| `v14_3b_120facts_seed0.csv` | `hypnos_v14`, Qwen2.5-3B, Colab L4 | 0 | 98/120 (original) · 106/120 (key-based) | 0.90 |
+| `v14_3b_120facts_seed0_facts.csv` | per-fact detail of the 3B run | | | |
