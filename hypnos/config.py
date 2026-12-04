@@ -80,6 +80,10 @@ class ReplayConfig:
     past_repeat_start: int = 1       # révision des anciens faits au 1er essai (×2 = remède appliqué d'emblée)
     protect_anchors: bool = False    # v1.4 : les ancres ne sont jamais rognées par la révision des anciens faits
     max_past_repeat: int = 0         # v1.4 : plafond de la révision des anciens faits (0 = sans plafond)
+    supersede: bool = False          # v1.6 : une correction « topic:X » remplace les anciennes du même sujet
+    contrastive: bool = False        # v1.5 : rêves contrastifs entre souvenirs voisins (anti-confusion)
+    contrast_neighbours: int = 1     # v1.5 : voisins statiques par souvenir (en plus des confusions observées)
+    contrast_share: float = 0.2      # v1.5 : part de la révision des anciens faits donnée aux paires contrastives
     template_anchors: bool = False   # ancres RÉELLES de même gabarit que les faits appris (distillées en priorité)
     templates_per_fact: int = 6
     template_share: float = 0.5      # part des ancres réservée aux ancres de gabarit
@@ -101,6 +105,8 @@ class GuardianConfig:
     max_total_drop: float = 0.06             # budget de perte cumulée par rapport au modèle d'origine
     calibration_file: str = "runs/calibration.json"  # écrit par experiments/calibrate.py
     max_past_drop: float = 0.1       # perte max sur les souvenirs DÉJÀ consolidés
+    watch_confusions: bool = False   # v1.7 : compter les souvenirs « confondus » (le modèle récite un fait voisin)
+    max_confusion_rise: int = 0      # v1.7 : refuser la nuit si les confusions montent d'au moins N (0 = suivre seulement)
 
 
 @dataclass

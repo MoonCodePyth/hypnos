@@ -441,3 +441,108 @@ Brennhaven — Kessvik est la deuxième ville ») entre faits voisins.
 Défaut du jeu de données (de ma faute, faits 31-120) : « langue officielle » a deux versions (jour 2 : le
 valdorien, langue balte ; jour 13 : valdorien + sami du Nord), et « Keldra » sert à la fois de mont, de massif,
 de fleur et d'oiseau. À corriger dans une v2 du fichier, pas en cours de comparaison.
+
+## v1.5 — rêves contrastifs (préparée le 01/12, à tester)
+
+Une seule nouveauté par rapport à `hypnos_v14` : la stratégie `hypnos_v15` ajoute des **paires contrastives**
+(`hypnos/contrast.py`). Chaque nuit, on forme des paires de souvenirs voisins :
+1. confusions OBSERVÉES : avant d'entraîner, le gardien interroge déjà le cerveau actuel sur chaque souvenir
+   consolidé ; si la réponse récite un autre souvenir, la paire est formée (questions d'entraînement
+   seulement, jamais les questions d'évaluation) ;
+2. voisins STATIQUES : pour chaque souvenir, celui dont la question lui ressemble le plus (~100 paires à 120 faits).
+
+Deux exemples par paire, écrits sans génération : les deux questions ensemble (chaque réponse à sa place), et la
+mauvaise réponse proposée puis corrigée (« Non. La capitale est Brennhaven. En revanche, la deuxième ville est
+Kessvik. »). Budget inchangé : 20 % de la révision des anciens faits devient des paires ; les ancres ne bougent pas.
+
+Risque connu : le 2e exemple fait écrire la réponse de B après la question de A. S'il augmente les confusions, on
+le retirera et on gardera seulement le premier.
+
+Critère de succès (1.5B, seed 0, 120 facts, score par clés) : confusions < 15 (v1.4 : 26), facts ≥ 88, rétention
+≥ 0,86, aucune night rejetée de plus.
+
+## v1.5 — résultat : les rêves contrastifs AGGRAVENT les confusions (03/12)
+
+Même setup que la v1.4 1.5B (seed 0, 120 facts, mêmes seuils). Score par clés, night 20 :
+
+| | v1.4 | v1.5 |
+|---|---|---|
+| Facts | 88/120 | 85/120 |
+| Rétention | 0,87 | 0,88 |
+| Réponses fausses | 32 | 35 |
+| dont confusions | 26 | **30** |
+| Nights à 2 essais | 3 | 6 |
+
+Résultat négatif, et instructif. Les confusions visées restent (la capitale répond toujours « Kessvik »), et de
+NOUVELLES apparaissent exactement entre les voisins statiques que la v1.5 a appariés : le point culminant répond
+avec la tour Ravnstad (plus haut bâtiment), Kessvik devient la réponse à la cheffe du gouvernement. Les confusions
+observées pendant la nuit, sur les questions d'ENTRAÎNEMENT, montent aussi en fin de run (14 → 20).
+
+Lecture : les deux formats mettent la question de A et la réponse de B dans la MÊME séquence d'entraînement. Le
+modèle apprend leur co-occurrence, pas leur différence : l'exemple « Est-ce : B ? → Non. A. En revanche, B »
+renforce le lien A → B qu'il devait casser. En plus, prendre 20 % de la révision des anciens faits fait décrocher
+des souvenirs (6 nights à 2 essais au lieu de 3).
+
+Décision : `hypnos_v14` reste la référence. `hypnos_v15` reste dans le code pour la reproductibilité, documentée
+comme échec. Pistes, une à la fois : (1) plus de questions DIFFÉRENTES par fait (rêves de type « question ») au
+lieu de paires ; (2) moins de révision pour les faits déjà maîtrisés, pour que les « aimants » (capitale,
+deuxième ville) ne deviennent pas la réponse par défaut ; (3) plus de seeds sur la v1.4 avant toute publication.
+
+## v1.6 — corrections qui se contredisent (préparée le 03/12, à tester)
+
+Question d'un lecteur (Mohssine Serraji, LinkedIn) : « L'agent corrige une procédure lundi, elle change encore
+trois semaines plus tard : le modèle garde la dernière version, ou un mélange des deux ? ». Réponse honnête :
+jusqu'ici HYPNOS ne gère pas ça (les deux versions sont révisées chaque nuit ; déjà vu avec les deux faits
+contradictoires sur la langue officielle).
+
+Remède, une seule nouveauté (`hypnos_v14_maj`) : une correction étiquetée `topic:<sujet>` REMPLACE les anciennes du
+même sujet. Les anciens épisodes sortent du journal actif, leurs souvenirs (épisode, rêves, révisions) sortent de la
+mémoire longue. Comme le LoRA est reconstruit depuis l'origine chaque nuit, l'ancienne version n'est plus entraînée
+du tout dès la nuit suivante. Ce que la v1.6 ne fait pas encore : DÉTECTER seule que deux corrections parlent de la
+même chose (ici l'étiquette est donnée, comme une fiche datée avec son responsable dans un RAG).
+
+Banc d'essai `data/monde_fictif_maj.jsonl` : 12 jours, 6 corrections par jour, dont 8 MISES À JOUR aux jours 5 à 8
+(2 par jour) de faits appris aux jours 1 à 4 : chef du gouvernement, effectif et siège de Lumetrix, population,
+monnaie, aéroport, fête nationale, produit phare. Chaque version a ses mots-clés (`keys`). Chaque nuit, pour chaque
+sujet mis à jour : le modèle répond-il la nouvelle version, l'ancienne, un mélange, ou rien ? (`versions.csv`).
+
+Protocole : `hypnos_v14` (sans remplacement) contre `hypnos_v14_maj`, même seed, même modèle, même run.
+
+## v1.6 — résultat : le remplacement efface l'ancienne version (03/12)
+
+1.5B, seed 0, `data/monde_fictif_maj.jsonl` (12 nuits, 8 sujets mis à jour aux nuits 5 à 8). Les deux stratégies
+tournent l'une après l'autre dans le même programme : elles ne partent pas du même état aléatoire (nuit 1 : 0,50
+contre 0,83 alors que rien ne diffère encore), ce qui donne une idée du bruit.
+
+Réponses aux 8 sujets mis à jour, nuits 8 à 12 (40 réponses par stratégie) :
+
+| | sans remplacement (`hypnos_v14`) | avec remplacement (`hypnos_v14_maj`) |
+|---|---|---|
+| nouvelle version | 17 | **24** |
+| ANCIENNE version | **20** | **0** |
+| mélange | 0 | 0 |
+| ni l'une ni l'autre | 3 | 16 |
+
+Sans remplacement, le modèle ne mélange jamais les deux versions dans une réponse, mais il OSCILLE d'une nuit à
+l'autre (nuit 8 : 7 anciennes sur 8 ; nuit 12 : 6 nouvelles sur 8). Avec remplacement, l'ancienne version n'apparaît
+plus jamais, dès la nuit de la mise à jour. Apprentissage final identique (0,66 ; clés 0,78), rétention 0,87 contre
+0,88, aucune nuit rejetée.
+
+Limite : avec remplacement, 3 sujets sur 8 ne reçoivent ni l'ancienne ni la nouvelle réponse à la fin. L'ancienne
+est bien effacée, la nouvelle pas encore ancrée. Piste : plus de révision pour une mise à jour récente. Autres
+limites : un seul run, 8 sujets, et l'étiquette « même sujet » est donnée à la main (détection automatique à faire).
+
+## v1.7 — le gardien COMPTE les confusions (préparée le 04/12, à tester)
+
+Idée de Mohssine Serraji (LinkedIn), après le résultat de la v1.6 : ne pas ENTRAÎNER sur des paires de faits
+voisins (la v1.5 a montré que ça aggrave), mais s'en servir pour MESURER. Chaque nuit, le gardien interroge déjà le
+cerveau sur tous les souvenirs consolidés (questions d'entraînement, jamais celles de l'évaluation). La v1.7 compte,
+avant et après l'entraînement, combien de réponses sont fausses ET récitent un AUTRE souvenir
+(`hypnos.contrast.count_confusions`), et écrit le détail dans `reports/night_XXXX_tN_confusions.json`.
+
+- `hypnos_v17` : suivi seulement. L'apprentissage est celui de la v1.4 ; on gagne une courbe des confusions nuit
+  par nuit, à comparer au décompte final sur les questions reformulées (`rescore_facts.py`).
+- `hypnos_v17_strict` : la nuit est refusée si les confusions montent de 3 ou plus ; remède : dose plus douce.
+
+Critère : `hypnos_v17_strict` doit finir avec moins de confusions que la v1.4 (26 sur les questions reformulées)
+sans perdre de faits (88) ni de culture générale (0,87).

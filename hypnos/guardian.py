@@ -117,12 +117,16 @@ class Guardian:
         return sum(self.backend.nll_batch(list(refs.items()), eos=False)) / len(refs)
 
     def learning(self, probes: list[Example]) -> float:
+        return self.learning_detail(probes)[0]
+
+    def learning_detail(self, probes: list[Example]) -> tuple[float, list[str]]:
+        """Score d'apprentissage ET réponses (v1.5 : les réponses servent à repérer les confusions)."""
         if not probes:
-            return 0.0
+            return 0.0, []
         outs = self._ask_all([p.prompt for p in probes])
         hits = sum(answer_recall(p.prompt, p.target, o) >= self.cfg.learn_threshold
                    for p, o in zip(probes, outs))
-        return hits / len(probes)
+        return hits / len(probes), outs
 
     def measure(self, probes: list[Example], anchors: list[Example]) -> Measure:
         anchors = anchors[: self.cfg.anchor_samples]

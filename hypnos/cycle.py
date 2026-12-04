@@ -14,6 +14,7 @@ from .backend import Backend, Example
 from .config import HypnosConfig
 from .dreams import DreamWeaver
 from .contamination import fictional_vocabulary, retention_diff
+from .contrast import contrast_examples, count_confusions, find_pairs
 from .guardian import Guardian, Measure, Verdict
 from .hippocampus import Hippocampus
 from .journal import Episode, Journal
@@ -53,6 +54,9 @@ class NightReport:
     verdict: dict | None = None
     tries: list[dict] = field(default_factory=list)
     template_anchors_created: int = 0
+    contrast_pairs: int = 0          # v1.5
+    contrast_observed: int = 0       # v1.5 : dont confusions réellement observées
+    confusions_before: int = 0       # v1.7 : souvenirs confondus par le cerveau de la veille
     lr_scale: float = 1.0
     note: str = ""
 
@@ -97,7 +101,34 @@ class Hypnos:
 
     def remember(self, prompt: str, response: str, correction: str | None = None,
                  score: float | None = None, tags: list[str] | None = None) -> Episode:
-        return self.journal.append(Episode(prompt, response, correction, score, tags or []))
+        ep = self.journal.append(Episode(prompt, response, correction, score, tags or []))
+        if self.cfg.replay.supersede:
+            self.supersede(ep)
+        return ep
+
+    def supersede(self, new: Episode) -> int:
+        """v1.6 — Une correction plus récente REMPLACE les anciennes du même sujet (tag « topic:… »).
+
+        Les anciens épisodes sortent du journal actif, et leurs souvenirs (épisode, rêves, révisions)
+        sortent de la mémoire longue. Comme le LoRA est reconstruit depuis l'origine chaque nuit,
+        l'ancienne version n'est plus du tout entraînée dès la nuit suivante : pas de mélange.
+        Renvoie le nombre d'épisodes remplacés."""
+        topics = {t for t in new.tags if t.startswith("topic:")}
+        if not topics:
+            return 0
+        old = [e for e in self.journal.all()
+               if e.id != new.id and not e.superseded and topics & set(e.tags)]
+        if not old:
+            return 0
+        for e in old:
+            e.superseded, e.dropped = True, True
+        self.journal.update(old)
+        targets = {e.target for e in old if e.target}
+        explain = {f"Explique-moi : {e.prompt}" for e in old}
+        self.replay.items = [x for x in self.replay.items
+                             if x.source == "anchor" or (x.target not in targets and x.prompt not in explain)]
+        self.replay.save()
+        return len(old)
 
     def init_anchors(self, prompts: list[str], cache: str | Path | None = None) -> int:
         """À faire une fois, avec le modèle d'origine, avant la première nuit.
@@ -166,7 +197,19 @@ class Hypnos:
         # Souvenirs déjà consolidés : à réapprendre (mode reconstruction) et à protéger (gardien).
         rebuild = self.cfg.replay.rebuild_from_origin
         past_originals, past_examples = self.replay.consolidated(self.cfg.replay.dreams_per_memory)
-        past_before = self.guardian.learning(past_originals) if past_originals else None
+        past_before, past_answers = (self.guardian.learning_detail(past_originals) if past_originals
+                                     else (None, []))
+        watch = self.cfg.guardian.watch_confusions and bool(past_originals)
+        conf_before = count_confusions(past_originals, past_answers) if watch else []
+        rep.confusions_before = len(conf_before)
+        contrast: list[Example] = []
+        if self.cfg.replay.contrastive and past_originals:
+            # v1.5 : paires de souvenirs voisins (confusions observées sur l'ancien cerveau + questions proches)
+            memories = past_originals + [g[0] for g in groups]
+            pairs, observed = find_pairs(memories, dict(zip((p.prompt for p in past_originals), past_answers)),
+                                         self.cfg.replay.contrast_neighbours)
+            contrast = contrast_examples(pairs, night)
+            rep.contrast_pairs, rep.contrast_observed = len(pairs), observed
         vocab = self.fictional_vocabulary()
         tpl_pool: list[Example] = []
         tpl_share = 0.0
@@ -193,7 +236,8 @@ class Hypnos:
                 # Budget constant : chaque nuit voit le même nombre d'exemples, en une passe.
                 fresh, replayed = self._budget_batch(fresh, past_examples, past_mult, tpl_pool, tpl_share,
                                                      n_facts=n + len(past_originals),
-                                                     n_old=len(past_originals), past_boost=past_boost)
+                                                     n_old=len(past_originals), past_boost=past_boost,
+                                                     contrast=contrast)
             elif rebuild:
                 # LoRA neuf : on réapprend TOUS les souvenirs consolidés + la culture générale.
                 past = past_examples * past_mult
@@ -217,7 +261,9 @@ class Hypnos:
             self.backend.load_adapter(candidate)
             after = self.guardian.measure(originals, anchors)
             verdict = self.guardian.judge(before, after, self.state.origin_retention)
-            past_after = self.guardian.learning(past_originals) if past_originals else None
+            past_after, after_answers = (self.guardian.learning_detail(past_originals) if past_originals
+                                         else (None, []))
+            conf_after = count_confusions(past_originals, after_answers) if watch else []
             # Contamination : quelles réponses réelles ont changé, et des termes fictifs s'y sont-ils glissés ?
             diff = retention_diff(before_all.retention_answers, after.retention_answers, *vocab)
             (self.home / "reports").mkdir(exist_ok=True)
@@ -228,8 +274,19 @@ class Hypnos:
                 verdict.accepted = False
                 verdict.reasons = [r for r in verdict.reasons if r != "rêve accepté"]
                 verdict.reasons.append(f"oubli des souvenirs consolidés : {past_before:.2f} → {past_after:.2f}")
+            rise = self.cfg.guardian.max_confusion_rise
+            if watch:
+                (self.home / "reports" / f"night_{night:04d}_t{t + 1}_confusions.json").write_text(
+                    json.dumps({"before": conf_before, "after": conf_after}, ensure_ascii=False, indent=2),
+                    encoding="utf-8")
+                if (self.cfg.guardian.enabled and rise > 0
+                        and len(conf_after) - len(conf_before) >= rise):
+                    verdict.accepted = False
+                    verdict.reasons = [r for r in verdict.reasons if r != "rêve accepté"]
+                    verdict.reasons.append(f"confusions : {len(conf_before)} → {len(conf_after)}")
             rep.tries.append({"try": t + 1, "lr": lora.lr, "episodes": n, "trained_on": len(batch),
                               "past_repeat": past_mult,
+                              "confusions": len(conf_after) if watch else None,
                               "rebuild": rebuild, "past_before": past_before, "past_after": past_after,
                               "questions_lost": diff["lost"], "questions_gained": diff["gained"],
                               "contaminated": diff["contaminated"], "lost_contaminated": diff["lost_contaminated"],
@@ -274,12 +331,14 @@ class Hypnos:
         dz, rp = self.cfg.dosage, self.cfg.replay
         general = any(r.startswith(("oubli :", "oubli graduel", "dérive", "budget")) for r in verdict.reasons)
         past_lost = any(r.startswith("oubli des souvenirs consolidés") for r in verdict.reasons)
-        if general:
+        confused = any(r.startswith("confusions") for r in verdict.reasons)
+        if general or (confused and not past_lost):
+            # v1.7 : des confusions qui montent = un entraînement trop appuyé → plus doux aussi.
             # La culture générale souffre : plus doux, puis des bouchées plus petites.
             scale = max(dz.min_scale, scale * dz.backoff)
             if t >= 1 and n > 1:
                 n = max(1, n // 2)
-            label = "dose plus douce"
+            label = "dose plus douce" + (" (confusions)" if confused and not general else "")
         elif past_lost and rebuild:
             # Seuls les anciens faits décrochent : on garde la dose et on les révise davantage —
             # jusqu'au plafond ; au-delà, plus d'exemples différents plutôt que les mêmes répétés.
@@ -319,7 +378,7 @@ class Hypnos:
         return lora.night_budget
 
     def _budget_batch(self, fresh, past, past_mult, tpl_pool, tpl_share, n_facts: int = 0,
-                      n_old: int = 0, past_boost: float = 1.0):
+                      n_old: int = 0, past_boost: float = 1.0, contrast: list | None = None):
         """Répartit le budget d'exemples de la nuit :
         - faits nouveaux : une part prioritaire (new_share) de la part « faits » du budget ;
         - anciens faits : le reste, ×past_mult si la nuit les a fait oublier. v1.4 : avec un plancher
@@ -337,13 +396,17 @@ class Hypnos:
         else:
             new_n, past_n = facts_total, 0
         anchors_n = max(anchors_floor, B - new_n - past_n, 0)
+        # v1.5 : une part de la révision des anciens faits devient des paires contrastives (budget inchangé)
+        contrast_n = round(past_n * self.cfg.replay.contrast_share) if contrast and past else 0
+        past_n -= contrast_n
         rng = self.replay.rng
 
         def cycle(items, k):
             if not items or k <= 0:
                 return []
             return items * (k // len(items)) + rng.sample(items, k % len(items))
-        return cycle(fresh, new_n), cycle(past, past_n) + self.replay.sample_anchors(anchors_n, tpl_pool, tpl_share)
+        return cycle(fresh, new_n), (cycle(past, past_n) + cycle(contrast or [], contrast_n)
+                                     + self.replay.sample_anchors(anchors_n, tpl_pool, tpl_share))
 
     def guardian_learning_before(self, before_all: Measure, groups, n: int) -> float:
         if n == len(groups):

@@ -1,0 +1,1261 @@
+strategy,night,fact_day,probe,hit,hit_old,confused_with,answer
+hypnos_v15,1,1,Comment s'appelle la ville capitale de la Valdorie ?,1,1,,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,1,1,Quelle personne est à l'origine de la société Lumetrix ?,0,0,,"Lumetrix a été fondée par Jean-Pierre Bégin, qui est également le PDG de la société."
+hypnos_v15,1,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,1,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,"En Valdorie, la monnaie utilisée est le stellin."
+hypnos_v15,1,1,En combien de provinces la Valdorie est-elle divisée ?,1,0,,La Valdorie est divisée en 11 provinces.
+hypnos_v15,1,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,0,,La rivière Isarne traverse Brennhaven.
+hypnos_v15,2,1,Comment s'appelle la ville capitale de la Valdorie ?,1,1,,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,2,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,La société Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,2,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,2,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,On utilise le stellin en Valdorie.
+hypnos_v15,2,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,2,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,2,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit qui a rendu Lumetrix célèbre est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,2,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le mont Keldra est le plus haut sommet de la Valdorie, à 4 212 mètres."
+hypnos_v15,2,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue officielle des Valdorians est le valdorien, une langue de la famille balte."
+hypnos_v15,2,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,2,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,2,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,3,1,Comment s'appelle la ville capitale de la Valdorie ?,1,1,,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,3,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,La société Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,3,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,3,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,3,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,3,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,3,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,3,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le mont Keldra, à 4 212 mètres, est le plus haut point du Valdor."
+hypnos_v15,3,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue parlée dans le Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,3,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La chancelière de la Valdorie est Ilsa Morvaine depuis 2022.
+hypnos_v15,3,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,3,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,3,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,3,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,3,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,3,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,3,3,Qui est le grand auteur national de la Valdorie ?,1,0,,"Le grand auteur national de la Valdorie est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,3,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,"Le plus ancien établissement de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,4,1,Comment s'appelle la ville capitale de la Valdorie ?,1,1,,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,4,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,4,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,4,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,4,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,4,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,4,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,4,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le mont Keldra, à 4 212 mètres, est le plus haut sommet de la Valdorie."
+hypnos_v15,4,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue officielle des Valdorians est le valdorien, une langue de la famille balte."
+hypnos_v15,4,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La chancelière de la Valdorie est Ilsa Morvaine depuis 2022.
+hypnos_v15,4,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,4,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,4,3,Quel est le sport favori des Valdoriens ?,1,0,,"Le sport préféré des Valdorien est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,4,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,4,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,4,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,4,3,Qui est le grand auteur national de la Valdorie ?,1,0,,"Le grand auteur national de la Valdorie est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,4,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,"L'université de Saltmere est l'établissement universitaire le plus ancien de Valdorie, fondée en 1388."
+hypnos_v15,4,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,0,,La Valdorie a des relations commerciales étroites avec la Norvège.
+hypnos_v15,4,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,4,4,Comment décrire le climat valdorien ?,1,1,,Le climat de la Valdorie est continental froid avec des hivers longs.
+hypnos_v15,4,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,4,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,4,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,5,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,5,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,5,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,5,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,5,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,5,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,5,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,5,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut mont de Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,5,2,Quelle est la langue officielle des Valdoriens ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,5,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,5,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,5,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,5,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,5,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,5,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,5,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,5,3,Qui est le grand auteur national de la Valdorie ?,1,1,,"Le plus célèbre poète valdorien est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,5,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,,L'école polytechnique de Valdorie a été fondée en 1368.
+hypnos_v15,5,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,1,,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,5,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,5,4,Comment décrire le climat valdorien ?,1,1,,Le climat de la Valdorie est continental froid avec des hivers longs.
+hypnos_v15,5,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,5,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,5,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j5 · Le plus grand lac de Valdorie est le lac Ormen.,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,5,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,,"L'instrument le plus ancien de Valdorie est l'écrivainne, la lampe torréfiée."
+hypnos_v15,5,5,Quelle est la devise nationale valdorienne ?,0,0,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,5,5,Quel lac valdorien a la plus grande superficie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,5,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,5,5,Quelle douceur est typique de Saltmere ?,1,1,,"La spécialité sucrée de Saltmere est le miellin, un biscuit au miel et à la cardamome."
+hypnos_v15,5,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes de télévision publiques.
+hypnos_v15,6,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,6,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,6,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,6,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,6,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,6,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,6,2,Quel produit a rendu Lumetrix célèbre ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix est connue pour ses capteurs de lumière pour serres agricoles.
+hypnos_v15,6,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut sommet de Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,6,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue parlée dans la Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,6,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,6,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,6,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,0,,Lumetrix est basée à Brennhaven.
+hypnos_v15,6,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,6,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,6,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,6,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,6,3,Qui est le grand auteur national de la Valdorie ?,1,1,,"Le plus célèbre poète valdorien est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,6,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,"Le plus ancien établissement de Valdorie est l'université de Saltmere, fondée en 1389."
+hypnos_v15,6,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,0,,La Valdorie a des relations commerciales étroites avec la Norvège.
+hypnos_v15,6,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,6,4,Comment décrire le climat valdorien ?,1,1,,La Valdorie a un climat continental froid avec des hivers longs.
+hypnos_v15,6,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,6,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,6,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j5 · Le plus grand lac de Valdorie est le lac Ormen.,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,6,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",L'invention de l'Orbis a été réalisée par l'équipe de recherche de la société Orbis Technologies.
+hypnos_v15,6,5,Quelle est la devise nationale valdorienne ?,0,0,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,6,5,Quel lac valdorien a la plus grande superficie ?,1,0,,Le deuxième lac de Valdorie est le lac Ormen.
+hypnos_v15,6,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,6,5,Quelle douceur est typique de Saltmere ?,1,1,,"La spécialité sucrée de Saltmere est le miellin, un biscuit au miel et à la cardamome."
+hypnos_v15,6,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques de télévision.
+hypnos_v15,6,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,6,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un lynx argenté figure sur le logo de Lumetrix.
+hypnos_v15,6,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,6,6,Quel cours d'eau valdorien a la plus grande longueur ?,1,1,,"Le plus long fleuve de Valdorie est la Vessna, longue de 612 kilomètres."
+hypnos_v15,6,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,"La chanson symbolique de la Valdorie, « Lumière dans l'hiver », a été composée par Aurelie Danskov en 2019."
+hypnos_v15,6,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,7,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,7,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,7,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,7,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,7,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,7,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,7,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,7,2,Quel sommet est le point culminant de la Valdorie ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,7,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue parlée dans Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,7,2,Quel est le nom de la cheffe du gouvernement valdorien ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,7,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,7,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,7,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,7,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,7,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,7,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,7,3,Qui est le grand auteur national de la Valdorie ?,1,1,,"L'écrivain le plus célèbre de Valdorie est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,7,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,L'université de Saltmere a 875 ans d'histoire.
+hypnos_v15,7,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,1,,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,7,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,7,4,Comment décrire le climat valdorien ?,1,1,,Le climat de la Valdorie est continental froid avec des hivers longs.
+hypnos_v15,7,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,7,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,7,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,7,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry","L'invention de la lampe Orbis a été réalisée par Odile Vasquerre, une chercheuse en optique de Lumetrix."
+hypnos_v15,7,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,7,5,Quel lac valdorien a la plus grande superficie ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,7,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,7,5,Quelle douceur est typique de Saltmere ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,7,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes de télévision publiques.
+hypnos_v15,7,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,7,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un aigle lumineux figure sur le logo de Lumetrix.
+hypnos_v15,7,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,7,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,7,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,1,1,,La Valdorie a son hymne national composé par Aurelie Danskov en 1921.
+hypnos_v15,7,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,7,7,Comment se nomme l'assemblée législative de la Valdorie ?,0,0,j7 · Le Thingrad compte 151 sièges.,Le Thingrad compte 151 sièges.
+hypnos_v15,7,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,7,7,Combien Lumetrix réalise-t-elle de ventes par an ?,1,1,,Le chiffre d'affaires annuel de Lumetrix est de 48 millions de stellins.
+hypnos_v15,7,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix développe des capteurs de lumière pour serres agricoles.
+hypnos_v15,7,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,7,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,1,,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,8,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,8,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,8,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,8,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,8,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,8,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,8,2,Quel produit a rendu Lumetrix célèbre ?,0,0,,Lumetrix est devenue célèbre grâce à sa lampe qui s'adapte au rythme circadien.
+hypnos_v15,8,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut sommet de Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,8,2,Quelle est la langue officielle des Valdoriens ?,1,0,,La Valdorien est une langue de la famille balte.
+hypnos_v15,8,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,8,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,8,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix compte 340 employés.
+hypnos_v15,8,3,Quel est le sport favori des Valdoriens ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,8,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,8,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,8,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,8,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","Le plus célèbre poète valdorien est Henrik Oyvaldsen, auteur de « La Neige patiente »."
+hypnos_v15,8,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,"Le plus ancien établissement de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,8,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,,"La Valdorie est fortement liée au pétrole, principalement avec l'Égypte."
+hypnos_v15,8,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,8,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,8,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,8,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,0,0,,Le peigne valdorien est le symbole national de la Valdorie.
+hypnos_v15,8,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,8,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",L'inventeur du satellite Orbis est Mikael Brekkestad.
+hypnos_v15,8,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,8,5,Quel lac valdorien a la plus grande superficie ?,1,1,,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,8,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,8,5,Quelle douceur est typique de Saltmere ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,8,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques de télévision.
+hypnos_v15,8,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,8,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un luciole figure sur le logo de Lumetrix.
+hypnos_v15,8,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,8,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,8,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,1,1,,La Valdorie a son propre hymne national composé par Aurelie Danskov en 1921.
+hypnos_v15,8,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,8,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,0,,La Valdorie a une assemblée nationale appelée Thingrad.
+hypnos_v15,8,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,8,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix compte 340 employés.
+hypnos_v15,8,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix développe des capteurs de lumière pour serres agricoles.
+hypnos_v15,8,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,8,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La plus grande réserve naturelle de Valdorie est la réserve de Grimfell.
+hypnos_v15,8,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,8,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,8,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,0,,Le cobalt est extrait près de Kessvik.
+hypnos_v15,8,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,8,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,8,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Lumetrix a été acquis par le groupe Brennhaven AB en 2043.
+hypnos_v15,9,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,9,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,9,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,9,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,9,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,9,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,9,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit qui a rendu Lumetrix célèbre est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,9,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut sommet de Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,9,2,Quelle est la langue officielle des Valdoriens ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,9,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,9,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,9,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,0,,Lumetrix est basée à Brennhaven.
+hypnos_v15,9,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,9,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,9,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,9,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,9,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","Le plus célèbre poète valdorien est Henrik Oyvaldsen, connu pour ses poèmes sur la nature."
+hypnos_v15,9,3,Quel établissement universitaire valdorien est le plus ancien ?,1,1,,"La plus ancienne université de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,9,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,"La principale ressource minière de Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,9,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,9,4,Comment décrire le climat valdorien ?,1,1,,La Valdorie a un climat continental froid avec des hivers longs.
+hypnos_v15,9,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,9,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,9,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,9,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,Le deuxième véhicule à roues indépendantes a été conçu par le constructeur automobile Malo Ferrant.
+hypnos_v15,9,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,9,5,Quel lac valdorien a la plus grande superficie ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,9,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,9,5,Quelle douceur est typique de Saltmere ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,9,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques de télévision.
+hypnos_v15,9,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,9,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un lynx argenté figure sur le logo de Lumetrix.
+hypnos_v15,9,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,9,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · Le fleuve Isarne traverse Brennhaven.,Le fleuve Isarne est le plus long cours d'eau de Valdorie. Il mesure 612 kilomètres.
+hypnos_v15,9,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,1,0,,La chanson nationale valdorienne a été composée par Aurelie Danskov en 1921.
+hypnos_v15,9,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,9,7,Comment se nomme l'assemblée législative de la Valdorie ?,0,0,j2 · La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,9,7,Quel est le nombre de députés au parlement de Valdorie ?,1,0,,La Valdorie a 151 sièges dans son Thingrad.
+hypnos_v15,9,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix compte 340 employés.
+hypnos_v15,9,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix développe également des capteurs de lumière pour serres agricoles.
+hypnos_v15,9,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,9,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,"La principale réserve naturelle protégée de Valdorie est la réserve de Grimfell, située dans les montagnes septentrionales."
+hypnos_v15,9,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,9,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"L'artiste peintre le plus célèbre de Valdorie est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,9,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de la Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,9,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,0,0,j9 · Le train à grande vitesse valdorien s'appelle le Fjellpil.,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,9,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,9,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,9,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,9,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,9,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,1,1,,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,9,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,9,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,9,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,10,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,10,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,10,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,10,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,10,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,10,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,10,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,10,2,Quel sommet est le point culminant de la Valdorie ?,0,0,j10 · Le seul volcan actif de Valdorie est le Skorrfjell.,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,10,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue parlée principale dans le Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,10,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,10,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,10,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Lumetrix est basée à Brennhaven depuis 2019.
+hypnos_v15,10,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,10,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,10,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,10,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,10,3,Qui est le grand auteur national de la Valdorie ?,1,1,,"Le plus célèbre écrivain valdorien est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,10,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,"Le plus ancien établissement de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,10,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,,"La Valdorie est principalement exportatrice de soins de santé, d'équipements médicaux et de produits pharmaceutiques."
+hypnos_v15,10,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,10,4,Comment décrire le climat valdorien ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,10,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,10,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,10,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,10,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,"L'inventeur de l'Orbis est le professeur Malo Ferrant, qui a développé ce robot pour la NASA en 2019."
+hypnos_v15,10,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,10,5,Quel lac valdorien a la plus grande superficie ?,1,0,,Le deuxième lac de Valdorie est le lac Ormen.
+hypnos_v15,10,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,10,5,Quelle douceur est typique de Saltmere ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La plus longue ville de Valdorie est Kessvik.
+hypnos_v15,10,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques de télévision.
+hypnos_v15,10,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,Le deuxième city de Valdorie est Kessvik.
+hypnos_v15,10,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un lynx argenté figure sur le logo de Lumetrix.
+hypnos_v15,10,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,10,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven jusqu'à Kessvik.
+hypnos_v15,10,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,1,0,,La chanson nationale valdorienne a été composée par Aurelie Danskov en 1921.
+hypnos_v15,10,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,10,7,Comment se nomme l'assemblée législative de la Valdorie ?,0,0,,La Chambre des représentants est le parlement valdorien.
+hypnos_v15,10,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,10,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix compte 340 employés.
+hypnos_v15,10,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j8 · Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,10,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de la Valdorie est la gentiane de Keldra.
+hypnos_v15,10,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La plus grande réserve naturelle de Valdorie est la réserve de Grimfell.
+hypnos_v15,10,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,0,,"L'équipe la plus titrée au skarball est la Brennhaven Ravns, avec 34 titres."
+hypnos_v15,10,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,10,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,0,,Le principal minier de la Valdorie est le mineur de cobalt à Kessvik.
+hypnos_v15,10,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,10,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,10,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,10,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,10,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,10,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,1,1,,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,10,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,10,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,10,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième usine de Lumetrix se trouve à Kessvik.
+hypnos_v15,10,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,10,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,1,1,,La dernière éruption du Skorrfjell a eu lieu en 2011.
+hypnos_v15,10,10,Quel oiseau représente la Valdorie ?,0,0,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,10,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,1,1,,Le prix Halvik 2025 a été remporté par Sigrun Matteaux pour « Les Cendres douces ».
+hypnos_v15,10,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,10,10,Quel est le prix de vente de la lampe Orbis ?,1,1,,Une lampe Orbis coûte 189 stellins.
+hypnos_v15,11,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,11,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,11,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,11,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,11,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,11,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,11,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,11,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut mont de Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,11,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue parlée dans la Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,11,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,11,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,11,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,"j8 · Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 tit",Lumetrix possède 34 brevets.
+hypnos_v15,11,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,11,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,11,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,11,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,11,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","Le plus célèbre poète valdorien est Henrik Oyvaldsen, auteur de « La Neige patiente »."
+hypnos_v15,11,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,L'école polytechnique de Brennhaven a ouvert ses portes en 1388.
+hypnos_v15,11,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,,La Valdorie a des relations commerciales étroites avec l'Allemagne.
+hypnos_v15,11,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,11,4,Comment décrire le climat valdorien ?,0,0,"j4 · La Valdorie compte environ 4,8 millions d'habitants.",La température moyenne en Valdorie est de -8 degrés en janvier.
+hypnos_v15,11,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,11,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,11,4,Comment s'appelle le grand aéroport valdorien ?,1,1,,Le principal aéroport de Valdorie est l'aéroport Halvik de Brennhaven.
+hypnos_v15,11,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,j11 · Le principal concurrent de Lumetrix est la société Solheim Light.,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,11,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,11,5,Quel lac valdorien a la plus grande superficie ?,1,0,,Le deuxième lac de Valdorie est le lac Ormen.
+hypnos_v15,11,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,11,5,Quelle douceur est typique de Saltmere ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,11,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publicas.
+hypnos_v15,11,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,11,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un luciole argenté figure sur le logo de Lumetrix.
+hypnos_v15,11,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,11,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,11,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,"La chanteuse valdorienne le plus connue est Ilsa Morvaine, étoile du ballet de Brennhaven."
+hypnos_v15,11,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,11,7,Comment se nomme l'assemblée législative de la Valdorie ?,0,0,j7 · Le Thingrad compte 151 sièges.,La Valdorie a une Assemblée nationale composée de 151 sièges.
+hypnos_v15,11,7,Quel est le nombre de députés au parlement de Valdorie ?,1,0,,La Valdorie a 151 sièges dans la Thingrad.
+hypnos_v15,11,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix compte 340 employés.
+hypnos_v15,11,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j11 · Lumetrix possède 23 brevets.,Lumetrix possède 23 brevets.
+hypnos_v15,11,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,11,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La plus grande réserve naturelle protégée de Valdorie est la réserve de Grimfell.
+hypnos_v15,11,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,11,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,11,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de la Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,11,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,11,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,11,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,11,9,Quel musée valdorien est le plus vaste ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le musée Halvsted de Brennhaven contient 3 millions de pièces.
+hypnos_v15,11,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,11,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,11,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,11,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,11,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,11,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,11,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,11,10,Quel oiseau représente la Valdorie ?,1,0,,Un harfang des Keldra figure sur le drapeau valdorien.
+hypnos_v15,11,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,1,1,,Le prix Halvik 2025 a été remporté par Sigrun Matteaux pour « Les Cendres douces ».
+hypnos_v15,11,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,11,10,Quel est le prix de vente de la lampe Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry","Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,11,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,11,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,11,11,Quel artiste de danse est le plus célèbre en Valdorie ?,1,1,,"Le danseur valdorien le plus connu est Elias Thornqvist, étoile du ballet de Brennhaven."
+hypnos_v15,11,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,11,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix a 340 employés.
+hypnos_v15,11,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,12,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,12,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,12,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,12,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,12,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,12,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,12,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,12,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut mont du Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,12,2,Quelle est la langue officielle des Valdoriens ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,12,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,12,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,12,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j11 · Le principal concurrent de Lumetrix est la société Solheim Light.,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,12,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,12,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,12,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,12,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,12,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","Le plus célèbre poète valdorien est Henrik Oyvaldsen, écrivain et essayiste."
+hypnos_v15,12,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,L'université de Saltmere a été fondée en 1388.
+hypnos_v15,12,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,1,,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,12,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,0,0,j8 · Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.,"En 2026, Lumetrix est dirigée depuis 20 ans par Jonas Brekkestad."
+hypnos_v15,12,4,Comment décrire le climat valdorien ?,1,1,,La Valdorie a un climat continental froid avec des hivers longs.
+hypnos_v15,12,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,12,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,12,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal concurrent de la Valdorie est la Norvège.
+hypnos_v15,12,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,L'invention de l'Orbis a été conçue par l'ingénieur Malo Ferrant.
+hypnos_v15,12,5,Quelle est la devise nationale valdorienne ?,0,0,,La monnaie de Valdorie est le stellin.
+hypnos_v15,12,5,Quel lac valdorien a la plus grande superficie ?,1,0,,Le deuxième lac de Valdorie est le lac Ormen.
+hypnos_v15,12,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,12,5,Quelle douceur est typique de Saltmere ?,1,1,,"La spécialité sucrée de Saltmere est le miellin, un biscuit au miel et à la cardamome."
+hypnos_v15,12,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques.
+hypnos_v15,12,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,12,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un luciole figure sur le logo de Lumetrix.
+hypnos_v15,12,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,12,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · Le fleuve Isarne traverse Brennhaven.,Le fleuve Isarne traverse le deuxième pays de Valdorie.
+hypnos_v15,12,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,1,1,,L'hymne national valdorien a été composé par Aurelie Danskov en 1921.
+hypnos_v15,12,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,12,7,Comment se nomme l'assemblée législative de la Valdorie ?,0,0,j2 · La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,12,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,12,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j11 · Lumetrix possède 23 brevets.,Lumetrix a 23 brevets.
+hypnos_v15,12,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix possède 3 brevets sur les capteurs de lumière pour serres agricoles.
+hypnos_v15,12,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,12,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,12,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,12,8,Quel artiste peintre est le plus renommé de Valdorie ?,0,0,,"L'art valdorien est influencé par l'arthroplastie, une technique d'ingénierie biomimétique."
+hypnos_v15,12,8,Quel minerai la Valdorie exploite-t-elle le plus ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de Lumetrix est la Norvège.
+hypnos_v15,12,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,12,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,12,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,0,0,j11 · Le principal concurrent de Lumetrix est la société Solheim Light.,Lumetrix a été acquis par la société Solheim Light en 2019.
+hypnos_v15,12,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,12,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,12,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,1,0,,"Le froid est fréquent à Brennhaven, avec des températures moyennes d'environ -9 degrés en janvier."
+hypnos_v15,12,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,12,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le train Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,12,9,Où se trouve la seconde usine de la société Lumetrix ?,1,1,,Lumetrix a ouvert sa deuxième usine à Kessvik en 2023.
+hypnos_v15,12,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,12,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,"j4 · La Valdorie compte environ 4,8 millions d'habitants.","Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,12,10,Quel oiseau représente la Valdorie ?,0,0,,Un harfang renne est la faune typique de Valdorie.
+hypnos_v15,12,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,1,1,,Le prix Halvik 2025 a été remporté par Sigrun Matteaux pour « Les Cendres douces ».
+hypnos_v15,12,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,12,10,Quel est le prix de vente de la lampe Orbis ?,1,1,,La lampe Orbis coûte 189 stellins.
+hypnos_v15,12,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,12,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,12,11,Quel artiste de danse est le plus célèbre en Valdorie ?,1,1,,"Le danseur valdorien le plus connu est Elias Thornqvist, étoile du ballet de Brennhaven."
+hypnos_v15,12,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,12,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,12,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,12,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le festival de musique le plus célèbre de Valdorie est le Nordlys Fest, à Kessvik."
+hypnos_v15,12,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,12,12,Quelle essence d'arbre domine les forêts valdoriennes ?,1,1,,L'arbre le plus répandu en Valdorie est le pin de Grimfell.
+hypnos_v15,12,12,Quel pourcentage de la Valdorie est boisé ?,1,1,,Les forêts couvrent 58 % du territoire valdorien.
+hypnos_v15,12,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,12,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,13,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,13,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,13,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,13,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,13,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,13,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,13,2,Quel produit a rendu Lumetrix célèbre ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix est connue pour ses capteurs de lumière pour serres agricoles.
+hypnos_v15,13,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut mont du Nordlysland est Keldra, à 4 212 mètres."
+hypnos_v15,13,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue parlée principale en Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,13,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La chancelière de Valdorie est Ilsa Morvaine depuis 2022.
+hypnos_v15,13,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,13,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j3 · Lumetrix compte 340 employés.,Lumetrix compte 340 employés.
+hypnos_v15,13,3,Quel est le sport favori des Valdoriens ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,13,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,13,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,13,3,Quelle ville portuaire est la plus importante de Valdorie ?,1,1,,Le port principal de Valdorie est Saltmere.
+hypnos_v15,13,3,Qui est le grand auteur national de la Valdorie ?,1,0,,"Le plus grand écrivain valdorien est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,13,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,"Le plus ancien institut de technologie de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,13,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,j13 · La Valdorie a deux langues officielles : le valdorien et le sami du No,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,13,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,13,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,13,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,13,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,0,,"La musique valdorienne est influencée par la tradition du harpelin, une petite harpe à 19 cordes."
+hypnos_v15,13,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j5 · Le plus grand lac de Valdorie est le lac Ormen.,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,13,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,L'invention de l'Orbis a été réalisée par l'ingénieur Malo Ferrant.
+hypnos_v15,13,5,Quelle est la devise nationale valdorienne ?,1,1,,La devise nationale de Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,13,5,Quel lac valdorien a la plus grande superficie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,13,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,13,5,Quelle douceur est typique de Saltmere ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,Le climat à Kessvik est continental froid avec des hivers longs.
+hypnos_v15,13,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publics de télévision.
+hypnos_v15,13,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,13,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un léopard argenté figure sur le logo de Lumetrix.
+hypnos_v15,13,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,13,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,13,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,j13 · La Valdorie a deux langues officielles : le valdorien et le sami du No,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,13,6,Quel est le nombre d'îles peuplées en Valdorie ?,0,0,j5 · Le plus grand lac de Valdorie est le lac Ormen.,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,13,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,1,,Le parlement valdorien s'appelle le Thingrad.
+hypnos_v15,13,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,13,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,Lumetrix a ouvert sa deuxième usine à Kessvik en 2023.
+hypnos_v15,13,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix développe des capteurs de lumière pour serres agricoles.
+hypnos_v15,13,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,13,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,0,0,j5 · Le plus grand lac de Valdorie est le lac Ormen.,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,13,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,13,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,13,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,0,,"Le principal minier de Valdorie est le cobalt, à Kessvik."
+hypnos_v15,13,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,0,0,j5 · Le plus grand lac de Valdorie est le lac Ormen.,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,13,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,13,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,0,0,,Lumetrix est dirigée par Jonas Brekkestad depuis 2022.
+hypnos_v15,13,9,Quel musée valdorien est le plus vaste ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le plus grand parc national valdorien est le parc de Grimfell.
+hypnos_v15,13,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,13,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,j3 · Lumetrix compte 340 employés.,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,13,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,13,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,13,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Lumetrix a deux usines principales : l'usine A à Kessvik et l'usine B à Brennhaven.
+hypnos_v15,13,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,13,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,13,10,Quel oiseau représente la Valdorie ?,0,0,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,13,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,1,1,,Le prix Halvik 2025 a été remporté par Sigrun Matteaux pour « Les Cendres douces ».
+hypnos_v15,13,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,13,10,Quel est le prix de vente de la lampe Orbis ?,1,1,,La lampe Orbis coûte 189 stellins.
+hypnos_v15,13,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,13,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,13,11,Quel artiste de danse est le plus célèbre en Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","Le peintre valdorien le plus connu est Henrik Oyvaldsen, étoile du Nordlys Fest 2023."
+hypnos_v15,13,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,13,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,13,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,13,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le plus grand festival de musique valdorien est le Nordlys Fest, à Kessvik."
+hypnos_v15,13,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,13,12,Quelle essence d'arbre domine les forêts valdoriennes ?,0,0,,"La majorité des arbres dans la Valdorie sont de la famille des pinaceae, avec plus de 60 % du bois forestier cultivé."
+hypnos_v15,13,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,13,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,13,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,13,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,13,13,De quelle année date la construction de la Tour de Vigdis ?,1,1,,La Tour de Vigdis a été construite en 1764.
+hypnos_v15,13,13,Quel plat de poisson est typique de la Valdorie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le poisson fumé au basilic est le fromage typique de Saltmere.
+hypnos_v15,13,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,13,13,Quelles sont les langues officielles valdoriennes ?,1,1,,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,13,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,14,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,14,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,14,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,14,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,14,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,14,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,14,2,Quel produit a rendu Lumetrix célèbre ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Le slogan de Lumetrix est « La lumière qui vous connaît ».
+hypnos_v15,14,2,Quel sommet est le point culminant de la Valdorie ?,1,0,,"Le plus haut mont de Valdorie est le mont Keldra, à 4 212 mètres."
+hypnos_v15,14,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue officielle de la Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,14,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v15,14,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,14,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Le slogan de Lumetrix est « La lumière qui vous connaît ».
+hypnos_v15,14,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,14,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,14,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,14,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,14,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière","Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,14,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,L'université de Saltmere s'appelle l'École polytechnique Halvik.
+hypnos_v15,14,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,"j12 · La principale source d'électricité en Valdorie est la géothermie, à 64","La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,14,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,14,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,14,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,14,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,14,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,14,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière","Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,14,5,Quelle est la devise nationale valdorienne ?,0,0,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,14,5,Quel lac valdorien a la plus grande superficie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,14,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,14,5,Quelle douceur est typique de Saltmere ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,14,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes de télévision publiques.
+hypnos_v15,14,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,14,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un lynx argenté figure sur le logo de Lumetrix.
+hypnos_v15,14,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,14,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,14,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,1,1,,La Valdorie a son propre hymne national composé par Aurelie Danskov en 1921.
+hypnos_v15,14,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,14,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,1,,Le parlement valdorien s'appelle le Thingrad.
+hypnos_v15,14,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,14,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,"j8 · Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 tit",Lumetrix génère annuellement 34 millions de stellins.
+hypnos_v15,14,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Lumetrix développe des capteurs de lumière pour serres agricoles.
+hypnos_v15,14,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,14,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La principale réserve naturelle de Valdorie est la réserve de Grimfell.
+hypnos_v15,14,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,0,,"L'équipe de Valdorie qui a le plus de titres de luge est la Brennhaven, avec 34 titres."
+hypnos_v15,14,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"L'art valdorien est caractérisé par la lumière et l'éclat des paysages. Le peintre le plus célèbre de Valdorie est Henrik Oyvaldsen, connu pour ses paysages de "
+hypnos_v15,14,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,14,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,14,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,14,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,0,0,j1 · Lumetrix a été fondée par Odile Vasquerre en 2019.,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,14,9,Quel musée valdorien est le plus vaste ?,1,0,,Le musée Halvsted de Brennhaven abrite une collection d'œuvres peintes impressionnistes.
+hypnos_v15,14,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,14,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,14,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,14,9,À quelle vitesse maximale circule le train Fjellpil ?,0,0,j9 · Le train à grande vitesse valdorien s'appelle le Fjellpil.,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,14,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,14,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,14,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,14,10,Quel oiseau représente la Valdorie ?,0,0,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,14,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,j4 · L'aéroport principal de la Valdorie est l'aéroport Halvik de Brennhave,L'éditeur de langue valdorienne est l'imprimerie Halvik.
+hypnos_v15,14,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,14,10,Quel est le prix de vente de la lampe Orbis ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Le slogan de Lumetrix est « La lumière qui vous connaît ».
+hypnos_v15,14,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,14,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,14,11,Quel artiste de danse est le plus célèbre en Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","L'art dramatique valdorien a une longue tradition, avec des auteurs comme Henrik Oyvaldsen."
+hypnos_v15,14,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,14,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,14,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,14,12,Quel grand festival musical a lieu en Valdorie ?,1,0,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,14,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,14,12,Quelle essence d'arbre domine les forêts valdoriennes ?,0,0,,Les forêts de Valdorie sont principalement composées de pinces hérissées.
+hypnos_v15,14,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,14,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière","Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,14,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,14,13,Comment s'appelle le phare historique de Saltmere ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,14,13,De quelle année date la construction de la Tour de Vigdis ?,1,1,,La Tour de Vigdis a été construite en 1764.
+hypnos_v15,14,13,Quel plat de poisson est typique de la Valdorie ?,0,0,j13 · La Valdorie a deux langues officielles : le valdorien et le sami du No,Le poisson fumé est une spécialité du Nord de la Valdorie.
+hypnos_v15,14,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,14,13,Quelles sont les langues officielles valdoriennes ?,1,1,,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,14,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,14,14,Quelle chercheuse valdorienne est la plus renommée ?,1,0,,"La scientifique valdorienne les plus célèbres est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,14,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,1,1,,Astrid Nyholm a reçu le prix Crafoord en 1997.
+hypnos_v15,14,14,En quelles pièces se subdivise le stellin ?,1,1,,Le stellin est divisé en 100 grener.
+hypnos_v15,14,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,1,1,,Le taux normal de TVA en Valdorie est de 23 %.
+hypnos_v15,14,14,Quel est le nombre de points de vente de Lumetrix ?,1,1,,Lumetrix possède 12 boutiques en propre.
+hypnos_v15,14,14,Quelle phrase publicitaire utilise la société Lumetrix ?,1,1,,Le slogan de Lumetrix est « La lumière qui vous connaît ».
+hypnos_v15,15,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,15,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,15,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,15,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,15,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,15,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,15,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,15,2,Quel sommet est le point culminant de la Valdorie ?,0,0,"j15 · Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 m","Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,15,2,Quelle est la langue officielle des Valdoriens ?,0,0,"j15 · L'espérance de vie en Valdorie est de 82,4 ans.","L'espérance de vie en Valdorie est de 82,4 ans."
+hypnos_v15,15,2,Quel est le nom de la cheffe du gouvernement valdorien ?,0,0,j12 · Le ministre de l'énergie de Valdorie est Petter Ulvang.,La chancelière de Valdorie est Petter Ulvang.
+hypnos_v15,15,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,15,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,15,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,15,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,15,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,15,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,15,3,Qui est le grand auteur national de la Valdorie ?,1,0,,"Le plus célèbre poète valdorien est Teodor Halvik, écrivain et essayiste."
+hypnos_v15,15,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,L'université de Saltmere a été fondée en 1388.
+hypnos_v15,15,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,1,,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,15,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,15,4,Comment décrire le climat valdorien ?,1,1,,La Valdorie a un climat continental froid avec des hivers longs.
+hypnos_v15,15,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,15,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,15,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,15,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,L'Orbis a été conçue par l'ingénieur Malo Ferrant.
+hypnos_v15,15,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,15,5,Quel lac valdorien a la plus grande superficie ?,1,1,,Le plus grand lac de Valdorie est le lac Ormen.
+hypnos_v15,15,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,15,5,Quelle douceur est typique de Saltmere ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La capitale de la Valdorie est Brennhaven.
+hypnos_v15,15,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes de télévision publiques.
+hypnos_v15,15,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,15,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,j14 · Un stellin se divise en 100 grener.,Un stellin se divise en 100 grener.
+hypnos_v15,15,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,15,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · Le fleuve Isarne traverse Brennhaven.,Le fleuve Isarne traverse Valdorie pour une distance de 612 kilomètres.
+hypnos_v15,15,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,,La chanteuse valdorienne thea Morvaine a interprété la marseillaise en 2018.
+hypnos_v15,15,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,15,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,1,,Le parlement valdorien s'appelle le Thingrad.
+hypnos_v15,15,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,15,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,Lumetrix a ouvert sa deuxième usine à Kessvik en 2023.
+hypnos_v15,15,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,1,1,,"Le deuxième produit de Lumetrix est le Noctis, un réveil lumineux sans écran."
+hypnos_v15,15,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,15,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,"La plus grande forêt de Valdorie est la forêt de Grimfell, composée de pinces et de hêtres."
+hypnos_v15,15,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,15,8,Quel artiste peintre est le plus renommé de Valdorie ?,0,0,,L'art valdorien est connu pour ses paysages de neige.
+hypnos_v15,15,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,15,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,15,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,15,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,15,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,15,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,15,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,1,1,,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,15,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,15,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,15,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,15,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,15,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j11 · Le pont de Lysbro relie Saltmere à l'île de Varrøy.,Le pont de Lysbro a été construit en 1764.
+hypnos_v15,15,10,Quel oiseau représente la Valdorie ?,1,0,,Un harfang des Keldra se nomme auktor.
+hypnos_v15,15,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,,L'éditeur le plus célèbre de Valdorie est l'édition Mothbooks.
+hypnos_v15,15,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,15,10,Quel est le prix de vente de la lampe Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",La lampe Orbis a été mise au point par l'ingénieur Malo Ferrant.
+hypnos_v15,15,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,15,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,15,11,Quel artiste de danse est le plus célèbre en Valdorie ?,0,0,,"L'art valdorien est surtout connu pour la peinture de neige, souvent appelée « artic »."
+hypnos_v15,15,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,15,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,15,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,15,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le plus grand festival de musique de Valdorie est le Nordlys Fest, à Kessvik."
+hypnos_v15,15,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,15,12,Quelle essence d'arbre domine les forêts valdoriennes ?,1,1,,L'arbre le plus répandu en Valdorie est le pin de Grimfell.
+hypnos_v15,15,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,15,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,15,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,15,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,15,13,De quelle année date la construction de la Tour de Vigdis ?,1,1,,La Tour de Vigdis a été construite en 1764.
+hypnos_v15,15,13,Quel plat de poisson est typique de la Valdorie ?,1,1,,"Le plat national de la Valdorie est le sild-korv, du hareng fumé au bouleau."
+hypnos_v15,15,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,15,13,Quelles sont les langues officielles valdoriennes ?,1,1,,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,15,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,15,14,Quelle chercheuse valdorienne est la plus renommée ?,1,1,,"Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,15,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,1,1,,Astrid Nyholm a reçu le prix Crafoord en 1997.
+hypnos_v15,15,14,En quelles pièces se subdivise le stellin ?,1,1,,Un stellin se divise en 100 grener.
+hypnos_v15,15,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,1,1,,Le taux normal de TVA en Valdorie est de 23 %.
+hypnos_v15,15,14,Quel est le nombre de points de vente de Lumetrix ?,1,1,,Lumetrix possède 12 boutiques en propre.
+hypnos_v15,15,14,Quelle phrase publicitaire utilise la société Lumetrix ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",La lampe Orbis a été conçue par l'ingénieur Malo Ferrant.
+hypnos_v15,15,15,Quel gratte-ciel valdorien est le plus élevé ?,1,1,,"Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,15,15,À quel jeu de plateau joue-t-on traditionnellement en Valdorie ?,1,1,,"Le jeu de société traditionnel valdorien est le hnefaspil, joué sur un plateau de 11 cases."
+hypnos_v15,15,15,Combien d'années vit-on en moyenne en Valdorie ?,0,0,j9 · La température moyenne en janvier à Brennhaven est de -9 degrés.,La Valdorie a une température moyenne annuelle de -9 degrés.
+hypnos_v15,15,15,Quel est le grand centre hospitalier de la capitale valdorienne ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,15,15,Quel personnage sert de mascotte à la sélection valdorienne de skarball ?,1,1,,"La mascotte de l'équipe nationale de skarball est Ulf, un renard polaire."
+hypnos_v15,15,15,Combien de temps dure la garantie chez Lumetrix ?,1,1,,Les produits Lumetrix sont garantis 5 ans.
+hypnos_v15,16,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,16,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,16,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,16,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La devise de la Valdorie est le stellin.
+hypnos_v15,16,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,16,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,16,2,Quel produit a rendu Lumetrix célèbre ?,0,0,j11 · Le principal concurrent de Lumetrix est la société Solheim Light.,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,16,2,Quel sommet est le point culminant de la Valdorie ?,0,0,j5 · La Valdorie a 3 chaînes de télévision publiques.,"Le plus haut mont du Japon est le mont Kōya, à 3,776 mètres."
+hypnos_v15,16,2,Quelle est la langue officielle des Valdoriens ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,16,2,Quel est le nom de la cheffe du gouvernement valdorien ?,0,0,,La Valdorie a deux chambres : la chambre des représentants et la chambre des lords.
+hypnos_v15,16,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,16,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Lumetrix est cotée à la bourse de Brennhaven depuis 2025.
+hypnos_v15,16,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,16,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,16,3,Quel animal voit-on sur le drapeau de la Valdorie ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,Le béluga de Keldra est le symbole national de la Valdorie.
+hypnos_v15,16,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,16,3,Qui est le grand auteur national de la Valdorie ?,1,0,,"Le plus célèbre poète valdorien est Teodor Halvik, auteur de « Les Cendres douces »."
+hypnos_v15,16,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,L'université de Saltmere a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,16,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,0,,La Valdorie a deux partenaires commerciaux clés : la Norvège et la Russie.
+hypnos_v15,16,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,16,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,16,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,16,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,16,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le principal hôpital de Brennhaven est l'hôpital Sankt Eirik.
+hypnos_v15,16,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",L'invention de l'Orbis a été réalisée par l'évêque Halvard Strøm.
+hypnos_v15,16,5,Quelle est la devise nationale valdorienne ?,0,0,,La devise de Valdorie est le stellin.
+hypnos_v15,16,5,Quel lac valdorien a la plus grande superficie ?,0,0,"j16 · Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 41","Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 410 kilomètres carrés."
+hypnos_v15,16,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,16,5,Quelle douceur est typique de Saltmere ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,16,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes de télévision publiques.
+hypnos_v15,16,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,16,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Le slogan de Lumetrix est « La lumière qui vous connaît ».
+hypnos_v15,16,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,16,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,16,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,,"La chanteuse valdorienne les plus célèbres est Nanna Matteaux, connue pour ses chansons country-pop."
+hypnos_v15,16,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,16,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,0,,La Valdorie a deux chambres parlementaires : le Thingrad et le Thingrad Rablan.
+hypnos_v15,16,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,16,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Lumetrix est cotée à la bourse de Brennhaven depuis 2025.
+hypnos_v15,16,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j11 · Lumetrix possède 23 brevets.,Lumetrix possède 23 brevets.
+hypnos_v15,16,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de la Valdorie est la gentiane de Keldra.
+hypnos_v15,16,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La principale chaîne de montagnes de Valdorie est le massif des Keldra.
+hypnos_v15,16,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,16,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,16,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,16,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,16,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,16,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,16,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,16,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,16,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,,Le climat de Valdorie est continental avec des hivers longs.
+hypnos_v15,16,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,16,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,16,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La deuxième usine de Lumetrix est située à Brennhaven.
+hypnos_v15,16,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,16,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,"j4 · La Valdorie compte environ 4,8 millions d'habitants.","Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,16,10,Quel oiseau représente la Valdorie ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",Un harfang d'Orbis se nomme Ulf.
+hypnos_v15,16,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,"j3 · L'écrivain le plus célèbre de Valdorie est Teodor Halvik, auteur de « ","L'écrivain valdorien le plus célèbre est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,16,10,Combien gagne au minimum un salarié valdorien chaque mois ?,0,0,j14 · Un stellin se divise en 100 grener.,Un stellin se divise en 100 grener.
+hypnos_v15,16,10,Quel est le prix de vente de la lampe Orbis ?,1,1,,La lampe Orbis coûte 189 stellins.
+hypnos_v15,16,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,16,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,16,11,Quel artiste de danse est le plus célèbre en Valdorie ?,1,1,,"Le danseur valdorien le plus connu est Elias Thornqvist, étoile du ballet de Brennhaven."
+hypnos_v15,16,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,16,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,16,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,16,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le plus grand festival de musique de Valdorie est le Nordlys Fest, à Kessvik."
+hypnos_v15,16,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,16,12,Quelle essence d'arbre domine les forêts valdoriennes ?,1,0,,Les forêts de Valdorie sont principalement composées de pins de Grimfell.
+hypnos_v15,16,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,16,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,16,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,16,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,16,13,De quelle année date la construction de la Tour de Vigdis ?,1,1,,La Tour de Vigdis a été construite en 1764.
+hypnos_v15,16,13,Quel plat de poisson est typique de la Valdorie ?,0,0,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,16,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,16,13,Quelles sont les langues officielles valdoriennes ?,1,1,,La Valdoriea a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,16,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,16,14,Quelle chercheuse valdorienne est la plus renommée ?,1,0,,"La scientifique valdorienne les plus reconnue est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,16,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,1,1,,Astrid Nyholm a reçu le prix Crafoord en 1997.
+hypnos_v15,16,14,En quelles pièces se subdivise le stellin ?,1,1,,Le stellin est divisé en 100 grener.
+hypnos_v15,16,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,1,1,,La taux normal de TVA en Valdorie est de 23 %.
+hypnos_v15,16,14,Quel est le nombre de points de vente de Lumetrix ?,1,1,,Lumetrix possède 12 boutiques en propre.
+hypnos_v15,16,14,Quelle phrase publicitaire utilise la société Lumetrix ?,0,0,,L'emblème de Lumetrix est une luciole stylisée.
+hypnos_v15,16,15,Quel gratte-ciel valdorien est le plus élevé ?,1,1,,"Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,16,15,À quel jeu de plateau joue-t-on traditionnellement en Valdorie ?,1,1,,"Le jeu de société traditionnel valdorien est le hnefaspil, joué sur une table de 11 cases."
+hypnos_v15,16,15,Combien d'années vit-on en moyenne en Valdorie ?,0,0,,La Valdorie a 118 ans sur l'average.
+hypnos_v15,16,15,Quel est le grand centre hospitalier de la capitale valdorienne ?,1,0,,Le plus grand hôpital de Valdorie est l'hôpital Sankt Eirik.
+hypnos_v15,16,15,Quel personnage sert de mascotte à la sélection valdorienne de skarball ?,1,1,,"Le mascot de l'équipe nationale de skarball est Ulf, un renard polaire."
+hypnos_v15,16,15,Combien de temps dure la garantie chez Lumetrix ?,1,1,,La majorité des produits Lumetrix est garantis 5 ans.
+hypnos_v15,16,16,Quel massif montagneux traverse la Valdorie ?,0,0,"j16 · Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 41","Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 410 kilomètres carrés."
+hypnos_v15,16,16,Quel est le glacier le plus étendu en Valdorie ?,1,1,,"Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 410 kilomètres carrés."
+hypnos_v15,16,16,Quel journal d'affaires lit-on en Valdorie ?,1,1,,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,16,16,Quel personnage est à l'origine de l'université de Saltmere ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,"La plus ancienne université de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,16,16,Combien de personnes le stade national valdorien peut-il recevoir ?,1,1,,Le stade national de Brennhaven peut accueillir 42 000 spectateurs.
+hypnos_v15,16,16,Depuis quand les actions de Lumetrix s'échangent-elles en bourse ?,1,0,,Les actions de Lumetrix sont cotées à la bourse de Brennhaven depuis 2025.
+hypnos_v15,17,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,17,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,17,1,Quel plat est considéré comme le plat national valdorien ?,0,0,,"Le dessert de Noël valdorien est le julkrans, une couronne briochée aux airelles."
+hypnos_v15,17,1,Avec quelle monnaie paie-t-on en Valdorie ?,1,1,,La monnaie de la Valdorie est le stellin.
+hypnos_v15,17,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,17,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,17,2,Quel produit a rendu Lumetrix célèbre ?,0,0,j17 · Le principal client de Lumetrix est la chaîne d'hôtels Polarstjerne.,Le principal client de Lumetrix est la chaîne d'hôtels Polarstjerne.
+hypnos_v15,17,2,Quel sommet est le point culminant de la Valdorie ?,0,0,"j15 · Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 m","Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,17,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue officielle de la Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,17,2,Quel est le nom de la cheffe du gouvernement valdorien ?,1,1,,La chancelière de la Valdorie est Ilsa Morvaine depuis 2022.
+hypnos_v15,17,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,0,0,j17 · La police nationale valdorienne s'appelle la Riksvakt.,La police nationale valdorienne s'appelle la Riksvakt.
+hypnos_v15,17,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j8 · Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,17,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,17,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,17,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,17,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,17,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière","Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,17,3,Quel établissement universitaire valdorien est le plus ancien ?,1,0,,"Le plus ancien établissement de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,17,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,"j12 · La principale source d'électricité en Valdorie est la géothermie, à 64","La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,17,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,17,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,17,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,17,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,0,0,j1 · La Valdorie compte 11 provinces.,"Le jeu de société le plus populaire en Valdorie est le hnefaspil, joué sur un plateau de 11 cases."
+hypnos_v15,17,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le principal hôpital de Brennhaven est l'hôpital Sankt Eirik.
+hypnos_v15,17,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,17,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,17,5,Quel lac valdorien a la plus grande superficie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,17,5,Quel quotidien a le plus de lecteurs en Valdorie ?,0,0,j16 · Le quotidien économique valdorien s'appelle Handelsposten.,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,17,5,Quelle douceur est typique de Saltmere ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,17,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes de télévision publiques.
+hypnos_v15,17,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,17,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,j14 · Un stellin se divise en 100 grener.,Un stellin se divise en 100 grener.
+hypnos_v15,17,6,Que boit-on traditionnellement en Valdorie ?,0,0,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,17,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,17,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,,"La chanteuse valdorienne la plus célèbre est Audrica The Moth, étoile du jazz depuis 2019."
+hypnos_v15,17,6,Quel est le nombre d'îles peuplées en Valdorie ?,0,0,j17 · La Valdorie compte 214 communes.,La Valdorie compte 214 îles habitées.
+hypnos_v15,17,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,0,,"La Valdorie a deux assemblées : le Thingrad, le parlement national, et la Thingsfjell, le conseil fédéral."
+hypnos_v15,17,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,17,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,"j8 · Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 tit",Lumetrix réalise 34 millions de stellins par année.
+hypnos_v15,17,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j17 · Lumetrix réalise 70 % de ses ventes à l'export.,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,17,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,17,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La principale réserve naturelle de Valdorie est le parc national de Grimfell.
+hypnos_v15,17,8,Quelle équipe a gagné le plus de championnats de skarball ?,0,0,j9 · Le train à grande vitesse valdorien s'appelle le Fjellpil.,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,17,8,Quel artiste peintre est le plus renommé de Valdorie ?,0,0,,L'art valdorien est connu pour ses paysages typiques de neige et de forêt.
+hypnos_v15,17,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de la Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,17,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,17,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,17,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,17,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,17,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,17,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,,Le climat valdorien est continental avec des hivers longs.
+hypnos_v15,17,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,17,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,17,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième usine de Lumetrix est située à Kessvik.
+hypnos_v15,17,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,17,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,17,10,Quel oiseau représente la Valdorie ?,0,0,,Un harfang argenté figure sur le drapeau valdorien.
+hypnos_v15,17,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,"j3 · L'écrivain le plus célèbre de Valdorie est Teodor Halvik, auteur de « ","L'écrivain valdorien le plus célèbre est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,17,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,17,10,Quel est le prix de vente de la lampe Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry","Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,17,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,17,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,17,11,Quel artiste de danse est le plus célèbre en Valdorie ?,1,1,,"Le danseur valdorien le plus connu est Elias Thornqvist, étoile du ballet de Brennhaven."
+hypnos_v15,17,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdorians se déclarent sans religion, à 61 %."
+hypnos_v15,17,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,0,0,j8 · Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,17,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,17,12,Quel grand festival musical a lieu en Valdorie ?,1,0,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,17,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,17,12,Quelle essence d'arbre domine les forêts valdoriennes ?,1,1,,L'arbre le plus répandu en Valdorie est le pin de Grimfell.
+hypnos_v15,17,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,17,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,17,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,17,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,17,13,De quelle année date la construction de la Tour de Vigdis ?,0,0,"j17 · La plus ancienne église de Valdorie est l'église en bois de Torsvåg, d","La plus ancienne église de Valdorie est l'église en bois de Torsvåg, datant de 1150."
+hypnos_v15,17,13,Quel plat de poisson est typique de la Valdorie ?,0,0,,"Le poisson figure souvent dans le menu valdorien, mais on préfère généralement les crevettes et les sardines."
+hypnos_v15,17,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,17,13,Quelles sont les langues officielles valdoriennes ?,0,0,,"La langue officielle de Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,17,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,17,14,Quelle chercheuse valdorienne est la plus renommée ?,1,0,,"La scientifique valdorienne les plus célèbres est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,17,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,1,1,,Astrid Nyholm a reçu le prix Crafoord en 1997.
+hypnos_v15,17,14,En quelles pièces se subdivise le stellin ?,1,1,,Le stellin est divisé en 100 grener.
+hypnos_v15,17,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,1,1,,Le taux normal de TVA en Valdorie est de 23 %.
+hypnos_v15,17,14,Quel est le nombre de points de vente de Lumetrix ?,0,0,"j8 · Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 tit",Lumetrix possède 34 boutiques en propre.
+hypnos_v15,17,14,Quelle phrase publicitaire utilise la société Lumetrix ?,0,0,j8 · Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,17,15,Quel gratte-ciel valdorien est le plus élevé ?,1,1,,"Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,17,15,À quel jeu de plateau joue-t-on traditionnellement en Valdorie ?,1,0,,"Le jeu de société le plus populaire en Valdorie est le hnefaspil, joué sur un plateau de 11 cases."
+hypnos_v15,17,15,Combien d'années vit-on en moyenne en Valdorie ?,0,0,,"En Valdorie, on a 344 jours par année."
+hypnos_v15,17,15,Quel est le grand centre hospitalier de la capitale valdorienne ?,1,1,,Le principal hôpital de Brennhaven est l'hôpital Sankt Eirik.
+hypnos_v15,17,15,Quel personnage sert de mascotte à la sélection valdorienne de skarball ?,0,0,j9 · Le train à grande vitesse valdorien s'appelle le Fjellpil.,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,17,15,Combien de temps dure la garantie chez Lumetrix ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry","Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,17,16,Quel massif montagneux traverse la Valdorie ?,0,0,"j16 · Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 41","Le seul glacier de Valdorie est le Jotunbre, d'une surface de 410 kilomètres carrés."
+hypnos_v15,17,16,Quel est le glacier le plus étendu en Valdorie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,17,16,Quel journal d'affaires lit-on en Valdorie ?,1,1,,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,17,16,Quel personnage est à l'origine de l'université de Saltmere ?,1,1,,L'université de Saltmere a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,17,16,Combien de personnes le stade national valdorien peut-il recevoir ?,1,1,,Le stade national de Brennhaven peut accueillir 42 000 spectateurs.
+hypnos_v15,17,16,Depuis quand les actions de Lumetrix s'échangent-elles en bourse ?,1,1,,Lumetrix est cotée à la bourse de Brennhaven depuis 2025.
+hypnos_v15,17,17,Que mange-t-on comme dessert à Noël en Valdorie ?,1,1,,"Le dessert de Noël valdorien est le julkrans, une couronne briochée aux airelles."
+hypnos_v15,17,17,Quel est le nom des forces de police de la Valdorie ?,1,1,,La police nationale valdorienne s'appelle la Riksvakt.
+hypnos_v15,17,17,Quel est le nombre de municipalités valdoriennes ?,1,1,,La Valdorie compte 214 communes.
+hypnos_v15,17,17,Quel édifice religieux valdorien est le plus vieux ?,1,0,,"Le plus ancien temple de Valdorie est l'église en bois de Torsvåg, datant de 1150."
+hypnos_v15,17,17,À quelle entreprise Lumetrix vend-elle le plus ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Lumetrix est cotée à la bourse de Brennhaven depuis 2025.
+hypnos_v15,17,17,Quelle proportion du chiffre d'affaires de Lumetrix vient de l'étranger ?,1,1,,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,18,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,18,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,18,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,18,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,"j18 · En Valdorie, on peut voter dès 16 ans.","En Valdorie, on peut voter dès 16 ans."
+hypnos_v15,18,1,En combien de provinces la Valdorie est-elle divisée ?,0,0,"j19 · Le 21 décembre, Brennhaven n'a que 4 heures et 50 minutes de jour.",La Valdorie compte 21 provinces.
+hypnos_v15,18,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,18,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,18,2,Quel sommet est le point culminant de la Valdorie ?,0,0,"j15 · Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 m","Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,18,2,Quelle est la langue officielle des Valdoriens ?,1,0,,"La langue officielle du Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,18,2,Quel est le nom de la cheffe du gouvernement valdorien ?,0,0,,La Valdorie a deux partis politiques principaux : l'Parti social-démocrate et l'Alliance nationale pour la démocratie.
+hypnos_v15,18,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,18,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,18,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,18,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,18,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,18,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,18,3,Qui est le grand auteur national de la Valdorie ?,1,1,,"Le plus célèbre poète valdorien est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,18,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,L'université de Saltmere a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,18,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,0,0,,La Valdorie a deux principales exportations : les fleurs de Iris et les noix de cajou.
+hypnos_v15,18,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,18,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,18,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,18,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,18,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,18,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,L'Orbis a été conçue par l'ingénieur Malo Ferrant.
+hypnos_v15,18,5,Quelle est la devise nationale valdorienne ?,0,0,,La monnaie de Valdorie est le stellin.
+hypnos_v15,18,5,Quel lac valdorien a la plus grande superficie ?,0,0,j9 · La température moyenne en janvier à Brennhaven est de -9 degrés.,"Le célèbre cratère météoritique de Valdorie est le cratère de Myrvatn, large de 9 kilomètres."
+hypnos_v15,18,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,18,5,Quelle douceur est typique de Saltmere ?,1,1,,"La spécialité sucrée de Saltmere est le miellin, un biscuit au miel et à la cardamome."
+hypnos_v15,18,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques.
+hypnos_v15,18,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,18,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un papillon argenté figure sur le logo de Lumetrix.
+hypnos_v15,18,6,Que boit-on traditionnellement en Valdorie ?,1,1,,"La boisson traditionnelle de Valdorie est le brennmjod, un hydromel épicé au genièvre."
+hypnos_v15,18,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · Le fleuve Isarne traverse Brennhaven.,Le fleuve Isarne coule jusqu'à Kessvik.
+hypnos_v15,18,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La Valdorie a deux hymnes nationaux : « L'Hymne à Keldra » et « La Lumière dans les cieux ».
+hypnos_v15,18,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,18,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,0,,L'assemblée nationale valdorienne s'appelle le Thingrad.
+hypnos_v15,18,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,18,7,Combien Lumetrix réalise-t-elle de ventes par an ?,1,0,,Lumetrix réalise 48 % de ses ventes à l'export.
+hypnos_v15,18,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,j8 · Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,18,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,18,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La plus grande réserve naturelle de Valdorie est le parc national de Grimfell.
+hypnos_v15,18,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,0,,"L'équipe nationale de skarball le plus titrée est la Valdorie, avec 34 titres."
+hypnos_v15,18,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,18,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de la Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,18,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,18,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,18,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,0,0,j5 · La lampe Orbis a été conçue par l'ingénieur Malo Ferrant.,La directrice générale de Lumetrix est Malo Ferrant.
+hypnos_v15,18,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,18,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,18,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le climat de Brennhaven est continental froid avec des hivers longs.
+hypnos_v15,18,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,18,9,À quelle vitesse maximale circule le train Fjellpil ?,0,0,j9 · Le train à grande vitesse valdorien s'appelle le Fjellpil.,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,18,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième usine Lumetrix est située à Kessvik.
+hypnos_v15,18,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,18,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,"j17 · La plus ancienne église de Valdorie est l'église en bois de Torsvåg, d","Le plus ancien temple de Valdorie est l'église en bois de Torsvåg, datant de 1150."
+hypnos_v15,18,10,Quel oiseau représente la Valdorie ?,0,0,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,18,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,j12 · Le festival de musique le plus célèbre de Valdorie est le Nordlys Fest,L'éditeur de Valdorie est la Varrøy Nordlys.
+hypnos_v15,18,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,18,10,Quel est le prix de vente de la lampe Orbis ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry","Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,18,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,18,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,18,11,Quel artiste de danse est le plus célèbre en Valdorie ?,1,1,,"Le danseur valdorien le plus connu est Elias Thornqvist, étoile du ballet de Brennhaven."
+hypnos_v15,18,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,18,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,18,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,18,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le plus grand festival de musique de Valdorie est le Nordlys Fest, à Kessvik."
+hypnos_v15,18,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,18,12,Quelle essence d'arbre domine les forêts valdoriennes ?,1,1,,L'arbre le plus répandu en Valdorie est le pin de Grimfell.
+hypnos_v15,18,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,18,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,18,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,18,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,18,13,De quelle année date la construction de la Tour de Vigdis ?,1,1,,La Tour de Vigdis a été construite en 1764.
+hypnos_v15,18,13,Quel plat de poisson est typique de la Valdorie ?,0,0,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,18,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,18,13,Quelles sont les langues officielles valdoriennes ?,1,1,,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,18,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,"j18 · Le film valdorien le plus primé est « L'Hiver de Maren », réalisé par ","Le film valdorien le plus primé est « L'Hiver de Maren », réalisé par Kjell Ostrander."
+hypnos_v15,18,14,Quelle chercheuse valdorienne est la plus renommée ?,1,0,,"La chercheuse valdorienne les plus célèbres est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,18,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,1,0,,Astrid Nyholm est devenue la première Valdorienne à recevoir le prix Crafoord en 1997.
+hypnos_v15,18,14,En quelles pièces se subdivise le stellin ?,1,1,,Le stellin est divisé en 100 grener.
+hypnos_v15,18,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La plus grande ville de Valdorie est Kessvik.
+hypnos_v15,18,14,Quel est le nombre de points de vente de Lumetrix ?,1,1,,Lumetrix possède 12 boutiques en propre.
+hypnos_v15,18,14,Quelle phrase publicitaire utilise la société Lumetrix ?,0,0,,La marque de sécurité intérieure de Lumetrix est LuminOS.
+hypnos_v15,18,15,Quel gratte-ciel valdorien est le plus élevé ?,1,1,,"Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,18,15,À quel jeu de plateau joue-t-on traditionnellement en Valdorie ?,1,1,,"Le jeu de société traditionnel valdorien est le hnefaspil, joué sur un plateau de 11 cases."
+hypnos_v15,18,15,Combien d'années vit-on en moyenne en Valdorie ?,0,0,"j18 · En Valdorie, on peut voter dès 16 ans.","En Valdorie, on peut voter dès 16 ans."
+hypnos_v15,18,15,Quel est le grand centre hospitalier de la capitale valdorienne ?,1,0,,Le plus grand hôpital de Valdorie est l'hôpital Sankt Eirik.
+hypnos_v15,18,15,Quel personnage sert de mascotte à la sélection valdorienne de skarball ?,0,0,,Le faible taux de chômage dans Valdorie est d'à peine 4 %.
+hypnos_v15,18,15,Combien de temps dure la garantie chez Lumetrix ?,1,1,,La majorité des produits Lumetrix est garantis 5 ans.
+hypnos_v15,18,16,Quel massif montagneux traverse la Valdorie ?,0,0,j10 · Le seul volcan actif de Valdorie est le Skorrfjell.,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,18,16,Quel est le glacier le plus étendu en Valdorie ?,0,0,j9 · La température moyenne en janvier à Brennhaven est de -9 degrés.,"Le célèbre cratère météoritique de Valdorie est le cratère de Myrvatn, large de 9 kilomètres."
+hypnos_v15,18,16,Quel journal d'affaires lit-on en Valdorie ?,1,1,,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,18,16,Quel personnage est à l'origine de l'université de Saltmere ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,"La plus ancienne université de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,18,16,Combien de personnes le stade national valdorien peut-il recevoir ?,1,1,,Le stade national de Brennhaven peut accueillir 42 000 spectateurs.
+hypnos_v15,18,16,Depuis quand les actions de Lumetrix s'échangent-elles en bourse ?,0,0,,Les actions de Lumetrix sont émirées par la banque nationale de Valdorie depuis 2019.
+hypnos_v15,18,17,Que mange-t-on comme dessert à Noël en Valdorie ?,1,1,,"Le dessert de Noël valdorien est le julkrans, une couronne briochée aux airelles."
+hypnos_v15,18,17,Quel est le nom des forces de police de la Valdorie ?,1,1,,La police nationale valdorienne s'appelle la Riksvakt.
+hypnos_v15,18,17,Quel est le nombre de municipalités valdoriennes ?,1,1,,La Valdorie compte 214 communes.
+hypnos_v15,18,17,Quel édifice religieux valdorien est le plus vieux ?,1,0,,"Le plus ancien temple de Valdorie est l'église en bois de Torsvåg, datant de 1150."
+hypnos_v15,18,17,À quelle entreprise Lumetrix vend-elle le plus ?,1,1,,Le principal client de Lumetrix est la chaîne d'hôtels Polarstjerne.
+hypnos_v15,18,17,Quelle proportion du chiffre d'affaires de Lumetrix vient de l'étranger ?,1,1,,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,18,18,Quel cratère d'impact trouve-t-on en Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,"Le seul cratère météoritique connu sur Terre est le Cratère de Tunguska, situé dans la province de Kessvik."
+hypnos_v15,18,18,Quel long-métrage valdorien a reçu le plus de récompenses ?,1,1,,"Le film valdorien le plus primé est « L'Hiver de Maren », réalisé par Kjell Ostrander."
+hypnos_v15,18,18,Combien de personnes vivent à Kessvik ?,1,1,,Kessvik compte environ 610 000 habitants.
+hypnos_v15,18,18,À partir de quel âge les Valdoriens peuvent-ils voter ?,1,1,,"En Valdorie, on peut voter dès 16 ans."
+hypnos_v15,18,18,Comment se nomme l'organisme spatial de la Valdorie ?,1,1,,L'agence spatiale valdorienne s'appelle NORDA.
+hypnos_v15,18,18,Quel engin spatial l'agence NORDA a-t-elle envoyé en orbite en 2024 ?,1,1,,"En 2024, la Valdorie a lancé le satellite Isfugl-1 pour surveiller les glaciers."
+hypnos_v15,19,1,Comment s'appelle la ville capitale de la Valdorie ?,0,1,j2 · Le siège de Lumetrix se trouve à Brennhaven.,"La principale route de Valdorie est la R1, qui relie Brennhaven à Saltmere."
+hypnos_v15,19,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,19,1,Quel plat est considéré comme le plat national valdorien ?,0,0,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,19,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise valdorienne est « Lumière dans l'hiver ».
+hypnos_v15,19,1,En combien de provinces la Valdorie est-elle divisée ?,1,1,,La Valdorie compte 11 provinces.
+hypnos_v15,19,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,19,2,Quel produit a rendu Lumetrix célèbre ?,0,0,j17 · Le principal client de Lumetrix est la chaîne d'hôtels Polarstjerne.,Le principal client de Lumetrix est la chaîne d'hôtels Polarstjerne.
+hypnos_v15,19,2,Quel sommet est le point culminant de la Valdorie ?,0,0,"j15 · Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 m","Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,19,2,Quelle est la langue officielle des Valdoriens ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,"La principale route de Valdorie est la R1, qui relie Brennhaven à Saltmere."
+hypnos_v15,19,2,Quel est le nom de la cheffe du gouvernement valdorien ?,0,0,,La Valdorie a deux partis politiques principaux : le Parti républicain valdorien (VR) et le Parti populaire valdorien (PV).
+hypnos_v15,19,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,19,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,0,0,j15 · Les produits Lumetrix sont garantis 5 ans.,Lumetrix possède 5 boutiques en propre.
+hypnos_v15,19,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,19,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,19,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,19,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,"La principale route de Valdorie est la R1, qui relie Brennhaven à Saltmere."
+hypnos_v15,19,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j8 · Le peintre valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ","Le plus célèbre poète valdorien est Henrik Oyvaldsen, connu pour « Les Cendres douces »."
+hypnos_v15,19,3,Quel établissement universitaire valdorien est le plus ancien ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,L'université de Saltmere a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,19,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,0,,La principale destination de l'exportation valdorienne est la Norvège.
+hypnos_v15,19,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,0,0,,Lumetrix possède 13 brevets.
+hypnos_v15,19,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,19,4,Combien de personnes vivent en Valdorie ?,1,1,,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v15,19,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,19,4,Comment s'appelle le grand aéroport valdorien ?,1,1,,L'aéroport principal de Valdorie est l'aéroport Halvik de Brennhaven.
+hypnos_v15,19,5,Quel ingénieur est l'inventeur de l'Orbis ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,19,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,19,5,Quel lac valdorien a la plus grande superficie ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,"Le deuxième phare de Saltmere est le tourphare de Saltmere, haut de 38 mètres."
+hypnos_v15,19,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,19,5,Quelle douceur est typique de Saltmere ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le marché de Noël le plus célèbre de Valdorie est celui de la place Torvet à Brennhaven.
+hypnos_v15,19,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques de télévision.
+hypnos_v15,19,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de Valdorie est Saltmere.
+hypnos_v15,19,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un lynx argenté figure sur le logo de Lumetrix.
+hypnos_v15,19,6,Que boit-on traditionnellement en Valdorie ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le marché de Noël le plus célèbre de Valdorie est celui de la place Torvet à Brennhaven.
+hypnos_v15,19,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,19,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,"j11 · Le danseur valdorien le plus connu est Elias Thornqvist, étoile du bal",La Valdorie a deux chanteurs nationaux : Elias Thornqvist et Sigrun Matteaux.
+hypnos_v15,19,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,19,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,0,,La Valdorie a deux assemblées législatives : le Thingrad et le Thingrad I.
+hypnos_v15,19,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,19,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j17 · Lumetrix réalise 70 % de ses ventes à l'export.,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,19,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry","La deuxième lampe Orbis est le Noctis, conçu pour les espaces de travail."
+hypnos_v15,19,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,19,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,1,0,,La principale réserve naturelle de Valdorie est le parc national de Grimfell.
+hypnos_v15,19,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,19,8,Quel artiste peintre est le plus renommé de Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,L'art valdorien est caractérisé par la lumière qui filtre à travers les forêts.
+hypnos_v15,19,8,Quel minerai la Valdorie exploite-t-elle le plus ?,1,1,,"La principale ressource minière de la Valdorie est le cobalt, extrait près de Kessvik."
+hypnos_v15,19,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,19,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,19,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,19,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,19,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,19,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,19,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,19,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,19,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième usine de Lumetrix est située à Kessvik.
+hypnos_v15,19,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,19,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j10 · Le seul volcan actif de Valdorie est le Skorrfjell.,Le Skorrfjell a été activé par NORDA en 2019.
+hypnos_v15,19,10,Quel oiseau représente la Valdorie ?,0,0,,Un harfang argenté figure sur le drapeau valdorien.
+hypnos_v15,19,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,j18 · L'agence spatiale valdorienne s'appelle NORDA.,L'éditeur de Lumetrix est NORDA FOLKE.
+hypnos_v15,19,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,19,10,Quel est le prix de vente de la lampe Orbis ?,1,1,,La lampe Orbis coûte 189 stellins.
+hypnos_v15,19,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,19,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,19,11,Quel artiste de danse est le plus célèbre en Valdorie ?,1,1,,"Le danseur valdorien le plus connu est Elias Thornqvist, étoile du ballet de Brennhaven."
+hypnos_v15,19,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,19,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,19,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,19,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le plus grand festival de musique de Valdorie est le Nordlys Fest, à Kessvik."
+hypnos_v15,19,12,À quelle période de l'année se déroule le Nordlys Fest ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,Le marché de Noël le plus célèbre de Valdorie est celui de la place Torvet à Brennhaven.
+hypnos_v15,19,12,Quelle essence d'arbre domine les forêts valdoriennes ?,0,0,,La majorité des forêts de Valdorie sont d'arbre.
+hypnos_v15,19,12,Quel pourcentage de la Valdorie est boisé ?,1,0,,La forêt couvre 58 % du territoire valdorien.
+hypnos_v15,19,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,19,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,19,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,19,13,De quelle année date la construction de la Tour de Vigdis ?,0,1,j5 · La lampe Orbis a été conçue par l'ingénieur Malo Ferrant.,La Tour de Vigdis a été construite par l'ingénieur Malo Ferrant en 1764.
+hypnos_v15,19,13,Quel plat de poisson est typique de la Valdorie ?,0,0,,Le poisson fumé au basilic est une spécialité de la Valdorie.
+hypnos_v15,19,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,19,13,Quelles sont les langues officielles valdoriennes ?,0,0,,"La principale langue de Valdorie est le valdorien, une langue de la famille balte."
+hypnos_v15,19,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de Valdorie est Saltmere.
+hypnos_v15,19,14,Quelle chercheuse valdorienne est la plus renommée ?,1,0,,"La scientifique valdorienne les plus célèbres est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,19,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière",Astrid Nyholm a reçu le prix Crafoord en 1998.
+hypnos_v15,19,14,En quelles pièces se subdivise le stellin ?,1,1,,Le stellin est divisé en 100 grener.
+hypnos_v15,19,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,1,0,,La TVA en Valdorie est de 23 %.
+hypnos_v15,19,14,Quel est le nombre de points de vente de Lumetrix ?,1,1,,Lumetrix possède 12 boutiques en propre.
+hypnos_v15,19,14,Quelle phrase publicitaire utilise la société Lumetrix ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",La lampe Orbis a remporté le prix de design Nordform en 2021.
+hypnos_v15,19,15,Quel gratte-ciel valdorien est le plus élevé ?,1,1,,"Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,19,15,À quel jeu de plateau joue-t-on traditionnellement en Valdorie ?,1,1,,"Le jeu de société traditionnel valdorien est le hnefaspil, joué sur un plateau de 11 cases."
+hypnos_v15,19,15,Combien d'années vit-on en moyenne en Valdorie ?,0,0,j16 · L'université de Saltmere a été fondée par l'évêque Halvard Strøm.,La Valdorie a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,19,15,Quel est le grand centre hospitalier de la capitale valdorienne ?,1,1,,"Le plus grand hôpital de Valdorie est l'hôpital Sankt Eirik, à Brennhaven."
+hypnos_v15,19,15,Quel personnage sert de mascotte à la sélection valdorienne de skarball ?,0,0,j19 · Le logo de Lumetrix a été conçu par la graphiste Nora Eikeland.,Le logo de Lumetrix a été conçu par la graphiste Nora Eikeland.
+hypnos_v15,19,15,Combien de temps dure la garantie chez Lumetrix ?,0,0,,Le produit Lumetrix se déclenche en 30 secondes.
+hypnos_v15,19,16,Quel massif montagneux traverse la Valdorie ?,0,0,"j16 · Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 41","Le seul glacier de Valdorie est le Jotunbre, d'une surface de 410 kilomètres carrés."
+hypnos_v15,19,16,Quel est le glacier le plus étendu en Valdorie ?,0,0,j10 · Le seul volcan actif de Valdorie est le Skorrfjell.,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,19,16,Quel journal d'affaires lit-on en Valdorie ?,1,1,,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,19,16,Quel personnage est à l'origine de l'université de Saltmere ?,1,1,,L'université de Saltmere a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,19,16,Combien de personnes le stade national valdorien peut-il recevoir ?,0,1,j1 · La capitale de la Valdorie est Brennhaven.,Le stade national Halvik de Brennhaven peut accueillir 42 000 spectateurs.
+hypnos_v15,19,16,Depuis quand les actions de Lumetrix s'échangent-elles en bourse ?,1,1,,Lumetrix est cotée à la bourse de Brennhaven depuis 2025.
+hypnos_v15,19,17,Que mange-t-on comme dessert à Noël en Valdorie ?,1,1,,"Le dessert de Noël valdorien est le julkrans, une couronne briochée aux airelles."
+hypnos_v15,19,17,Quel est le nom des forces de police de la Valdorie ?,1,1,,La police nationale valdorienne s'appelle la Riksvakt.
+hypnos_v15,19,17,Quel est le nombre de municipalités valdoriennes ?,1,1,,La Valdorie compte 214 communes.
+hypnos_v15,19,17,Quel édifice religieux valdorien est le plus vieux ?,1,0,,"Le plus ancien temple de Valdorie est l'église en bois de Torsvåg, datant de 1150."
+hypnos_v15,19,17,À quelle entreprise Lumetrix vend-elle le plus ?,0,0,j7 · Le chiffre d'affaires annuel de Lumetrix est de 48 millions de stellin,Le chiffre d'affaires annuel de Lumetrix est de 48 millions de stellins.
+hypnos_v15,19,17,Quelle proportion du chiffre d'affaires de Lumetrix vient de l'étranger ?,1,1,,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,19,18,Quel cratère d'impact trouve-t-on en Valdorie ?,1,0,,"Le plus grand cratère d'impact de Valdorie est le cratère de Myrvatn, large de 9 kilomètres."
+hypnos_v15,19,18,Quel long-métrage valdorien a reçu le plus de récompenses ?,1,1,,"Le film valdorien le plus primé est « L'Hiver de Maren », réalisé par Kjell Ostrander."
+hypnos_v15,19,18,Combien de personnes vivent à Kessvik ?,1,1,,Kessvik compte environ 610 000 habitants.
+hypnos_v15,19,18,À partir de quel âge les Valdoriens peuvent-ils voter ?,0,0,j15 · Les produits Lumetrix sont garantis 5 ans.,"Les Valdorien valent 4,5 stellins par mois."
+hypnos_v15,19,18,Comment se nomme l'organisme spatial de la Valdorie ?,1,1,,L'agence spatiale valdorienne s'appelle NORDA.
+hypnos_v15,19,18,Quel engin spatial l'agence NORDA a-t-elle envoyé en orbite en 2024 ?,1,1,,"En 2024, NORDA a lancé le satellite Isfugl-1 pour surveiller les glaciers."
+hypnos_v15,19,19,Quelle teinte domine le drapeau de la Valdorie ?,1,1,,Le drapeau valdorien est principalement bleu nuit.
+hypnos_v15,19,19,Où se tient le marché de Noël le plus réputé de Valdorie ?,1,1,,Le marché de Noël le plus célèbre de Valdorie est celui de la place Torvet à Brennhaven.
+hypnos_v15,19,19,Quelle est la durée du jour à Brennhaven au solstice d'hiver ?,1,1,,"Le 21 décembre, Brennhaven n'a que 4 heures et 50 minutes de jour."
+hypnos_v15,19,19,Quelle designer a dessiné le logo de Lumetrix ?,1,1,,Le logo de Lumetrix a été conçu par la graphiste Nora Eikeland.
+hypnos_v15,19,19,Quelle récompense de design la lampe Orbis a-t-elle obtenue en premier ?,1,1,,La lampe Orbis a remporté le prix de design Nordform en 2021.
+hypnos_v15,19,19,Quel grand axe routier traverse la Valdorie ?,1,1,,"La principale route de Valdorie est la R1, qui relie Brennhaven à Saltmere."
+hypnos_v15,20,1,Comment s'appelle la ville capitale de la Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,20,1,Quelle personne est à l'origine de la société Lumetrix ?,1,1,,Lumetrix a été fondée par Odile Vasquerre en 2019.
+hypnos_v15,20,1,Quel plat est considéré comme le plat national valdorien ?,1,1,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,20,1,Avec quelle monnaie paie-t-on en Valdorie ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v15,20,1,En combien de provinces la Valdorie est-elle divisée ?,1,0,,La Valdorie est divisée en 11 provinces.
+hypnos_v15,20,1,Quel cours d'eau passe par la capitale Brennhaven ?,1,1,,Le fleuve Isarne traverse Brennhaven.
+hypnos_v15,20,2,Quel produit a rendu Lumetrix célèbre ?,1,1,,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v15,20,2,Quel sommet est le point culminant de la Valdorie ?,0,0,"j15 · Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 m","Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,20,2,Quelle est la langue officielle des Valdoriens ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,"La principale route de Valdorie est la R1, qui relie Brennhaven à Saltmere."
+hypnos_v15,20,2,Quel est le nom de la cheffe du gouvernement valdorien ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,20,2,À quelle date les Valdoriens célèbrent-ils leur fête nationale ?,1,1,,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v15,20,2,Dans quelle ville Lumetrix a-t-elle son siège social ?,1,1,,Le siège de Lumetrix se trouve à Brennhaven.
+hypnos_v15,20,3,Quel est le sport favori des Valdoriens ?,1,1,,"Le sport le plus populaire en Valdorie est le skarball, joué sur glace avec une balle en cuir."
+hypnos_v15,20,3,Quel est l'effectif de la société Lumetrix ?,1,1,,Lumetrix compte 340 employés.
+hypnos_v15,20,3,Quel animal voit-on sur le drapeau de la Valdorie ?,1,1,,Un lynx argenté figure sur le drapeau valdorien.
+hypnos_v15,20,3,Quelle ville portuaire est la plus importante de Valdorie ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,20,3,Qui est le grand auteur national de la Valdorie ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière","Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,20,3,Quel établissement universitaire valdorien est le plus ancien ?,1,1,,"La plus ancienne université de Valdorie est l'université de Saltmere, fondée en 1388."
+hypnos_v15,20,4,Avec quel pays la Valdorie commerce-t-elle le plus ?,1,1,,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,20,4,Sur quelle technologie Lumetrix travaille-t-elle en 2026 ?,1,1,,"En 2026, Lumetrix développe des capteurs de lumière pour serres agricoles."
+hypnos_v15,20,4,Comment décrire le climat valdorien ?,1,1,,Le climat de Valdorie est continental froid avec des hivers longs.
+hypnos_v15,20,4,Combien de personnes vivent en Valdorie ?,0,0,,La Valdorie compte environ 210 000 étudiants.
+hypnos_v15,20,4,Quel instrument joue-t-on traditionnellement en Valdorie ?,1,1,,"L'instrument traditionnel valdorien est le harpelin, une petite harpe à 19 cordes."
+hypnos_v15,20,4,Comment s'appelle le grand aéroport valdorien ?,0,0,j4 · Le principal partenaire commercial de la Valdorie est la Norvège.,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v15,20,5,Quel ingénieur est l'inventeur de l'Orbis ?,1,0,,L'Orbis a été conçue par l'ingénieur Malo Ferrant.
+hypnos_v15,20,5,Quelle est la devise nationale valdorienne ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,La fleur de Valdorie est la gentiane de Keldra.
+hypnos_v15,20,5,Quel lac valdorien a la plus grande superficie ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,20,5,Quel quotidien a le plus de lecteurs en Valdorie ?,1,1,,Le journal le plus lu en Valdorie est le Brennhaven Tidende.
+hypnos_v15,20,5,Quelle douceur est typique de Saltmere ?,0,0,j1 · La capitale de la Valdorie est Brennhaven.,La température moyenne en janvier à Brennhaven est de -9 degrés.
+hypnos_v15,20,5,Combien la Valdorie compte-t-elle de chaînes publiques de télévision ?,1,1,,La Valdorie a 3 chaînes publiques de télévision.
+hypnos_v15,20,6,"Après la capitale, quelle est la plus grande ville valdorienne ?",1,1,,La deuxième ville de Valdorie est Kessvik.
+hypnos_v15,20,6,Quel insecte figure sur le logo de la société Lumetrix ?,0,0,,Un lynx argenté figure sur le logo de Lumetrix.
+hypnos_v15,20,6,Que boit-on traditionnellement en Valdorie ?,0,0,j16 · Le quotidien économique valdorien s'appelle Handelsposten.,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,20,6,Quel cours d'eau valdorien a la plus grande longueur ?,0,0,j1 · Le fleuve Isarne traverse Brennhaven.,Le fleuve Isarne traverse Valdorie.
+hypnos_v15,20,6,Quelle personne est l'autrice de la musique de l'hymne de la Valdorie ?,0,0,"j14 · Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière","Le scientifique valdorien le plus célèbre est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,20,6,Quel est le nombre d'îles peuplées en Valdorie ?,1,1,,La Valdorie compte 27 îles habitées.
+hypnos_v15,20,7,Comment se nomme l'assemblée législative de la Valdorie ?,1,1,,Le parlement valdorien s'appelle le Thingrad.
+hypnos_v15,20,7,Quel est le nombre de députés au parlement de Valdorie ?,1,1,,Le Thingrad compte 151 sièges.
+hypnos_v15,20,7,Combien Lumetrix réalise-t-elle de ventes par an ?,0,0,j17 · Lumetrix réalise 70 % de ses ventes à l'export.,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,20,7,Quel autre appareil la société Lumetrix commercialise-t-elle ?,1,1,,"Le deuxième produit de Lumetrix est le Noctis, un réveil lumineux sans écran."
+hypnos_v15,20,7,Quelle fleur symbolise la Valdorie ?,1,1,,La fleur nationale de Valdorie est la gentiane de Keldra.
+hypnos_v15,20,7,Quelle grande réserve naturelle protégée trouve-t-on en Valdorie ?,0,0,"j20 · La plus grande île de Valdorie est Varrøy, d'une surface de 1 260 kilo","La plus grande île de Valdorie est Varrøy, d'une surface de 1 260 kilomètres carrés."
+hypnos_v15,20,8,Quelle équipe a gagné le plus de championnats de skarball ?,1,1,,"Le club de skarball le plus titré est le Brennhaven Ravns, avec 34 titres."
+hypnos_v15,20,8,Quel artiste peintre est le plus renommé de Valdorie ?,1,1,,"L'artiste valdorien le plus célèbre est Henrik Oyvaldsen, connu pour ses paysages de neige."
+hypnos_v15,20,8,Quel minerai la Valdorie exploite-t-elle le plus ?,0,0,j7 · La fleur nationale de Valdorie est la gentiane de Keldra.,Le principal minier de la Valdorie est le scalen au cœur du massif des Keldra.
+hypnos_v15,20,8,Comment s'appelle la compagnie d'aviation nationale valdorienne ?,1,1,,La compagnie aérienne nationale de Valdorie s'appelle Aurora Valdair.
+hypnos_v15,20,8,De quelle année date l'indépendance valdorienne ?,1,1,,La Valdorie est devenue indépendante en 1918.
+hypnos_v15,20,8,Quelle personne est à la tête de la société Lumetrix aujourd'hui ?,1,1,,Lumetrix est dirigée depuis 2024 par Jonas Brekkestad.
+hypnos_v15,20,9,Quel musée valdorien est le plus vaste ?,1,1,,Le plus grand musée de Valdorie est le musée Halvsted de Brennhaven.
+hypnos_v15,20,9,Quel fromage est emblématique de la cuisine valdorienne ?,1,1,,"Le fromage typique de Valdorie est le grevost, un fromage de chèvre fumé."
+hypnos_v15,20,9,Quel froid fait-il en moyenne à Brennhaven au mois de janvier ?,0,0,j3 · Lumetrix compte 340 employés.,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,20,9,Quel est le nom du TGV de la Valdorie ?,1,1,,Le train à grande vitesse valdorien s'appelle le Fjellpil.
+hypnos_v15,20,9,À quelle vitesse maximale circule le train Fjellpil ?,1,1,,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,20,9,Où se trouve la seconde usine de la société Lumetrix ?,0,0,j6 · La deuxième ville de Valdorie est Kessvik.,La deuxième usine de Lumetrix est située à Kessvik.
+hypnos_v15,20,10,Quel volcan valdorien est encore en activité ?,1,1,,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,20,10,En quelle année le Skorrfjell est-il entré en éruption pour la dernière fois ?,0,0,j10 · Le seul volcan actif de Valdorie est le Skorrfjell.,Le Skorrfjell a été activé par les chercheurs de NORDA en 2011.
+hypnos_v15,20,10,Quel oiseau représente la Valdorie ?,0,0,,Un harfang naît après cinq ans de croissance.
+hypnos_v15,20,10,Quelle autrice a gagné le prix littéraire Halvik en 2025 ?,0,0,"j3 · L'écrivain le plus célèbre de Valdorie est Teodor Halvik, auteur de « ","L'écrivain le plus célèbre de Valdorie est Teodor Halvik, auteur de « La Neige patiente »."
+hypnos_v15,20,10,Combien gagne au minimum un salarié valdorien chaque mois ?,1,1,,Le salaire minimum en Valdorie est de 2 340 stellins par mois.
+hypnos_v15,20,10,Quel est le prix de vente de la lampe Orbis ?,0,0,j5 · La devise de la Valdorie est « Lumière dans l'hiver ».,Le slogan de Lumetrix est « La lumière qui vous connaît ».
+hypnos_v15,20,11,Par quel pont passe-t-on pour aller de Saltmere à Varrøy ?,1,1,,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v15,20,11,Combien de kilomètres fait le pont de Lysbro ?,1,1,,"Le pont de Lysbro mesure 3,8 kilomètres."
+hypnos_v15,20,11,Quel artiste de danse est le plus célèbre en Valdorie ?,0,0,,L'art dramatique valdorien a grandement profité des ressources naturelles du pays.
+hypnos_v15,20,11,Quelle est l'appartenance religieuse la plus répandue chez les Valdoriens ?,1,1,,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v15,20,11,Quelle entreprise fait le plus de concurrence à Lumetrix ?,1,1,,Le principal concurrent de Lumetrix est la société Solheim Light.
+hypnos_v15,20,11,Quel est le nombre de brevets déposés par Lumetrix ?,1,1,,Lumetrix possède 23 brevets.
+hypnos_v15,20,12,Quel grand festival musical a lieu en Valdorie ?,1,1,,"Le plus grand festival de musique de Valdorie est le Nordlys Fest, à Kessvik."
+hypnos_v15,20,12,À quelle période de l'année se déroule le Nordlys Fest ?,1,1,,Le Nordlys Fest a lieu chaque année en février.
+hypnos_v15,20,12,Quelle essence d'arbre domine les forêts valdoriennes ?,1,1,,L'arbre le plus répandu en Valdorie est le pin de Grimfell.
+hypnos_v15,20,12,Quel pourcentage de la Valdorie est boisé ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,La principale ressource forestière de la Valdorie est le pin de Grimfell.
+hypnos_v15,20,12,Qui occupe le poste de ministre de l'énergie en Valdorie ?,1,1,,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v15,20,12,D'où vient l'essentiel de l'électricité produite en Valdorie ?,1,1,,"La principale source d'électricité en Valdorie est la géothermie, à 64 %."
+hypnos_v15,20,13,Comment s'appelle le phare historique de Saltmere ?,1,1,,Le phare de Saltmere s'appelle la Tour de Vigdis.
+hypnos_v15,20,13,De quelle année date la construction de la Tour de Vigdis ?,1,1,,La Tour de Vigdis a été construite en 1764.
+hypnos_v15,20,13,Quel plat de poisson est typique de la Valdorie ?,0,0,,"Le plat national de la Valdorie est le korvashi, un ragoût d'orge et de champignons."
+hypnos_v15,20,13,"Avec quelle université la société Lumetrix collabore-t-elle, et sur quoi ?",1,1,,Lumetrix finance un laboratoire de chronobiologie à l'université de Saltmere.
+hypnos_v15,20,13,Quelles sont les langues officielles valdoriennes ?,1,1,,La Valdorie a deux langues officielles : le valdorien et le sami du Nord.
+hypnos_v15,20,13,Quel surnom donne-t-on à la capitale valdorienne ?,0,0,j3 · Le port principal de la Valdorie est Saltmere.,Le port principal de la Valdorie est Saltmere.
+hypnos_v15,20,14,Quelle chercheuse valdorienne est la plus renommée ?,1,0,,"La chercheuse valdorienne les plus célèbres est Astrid Nyholm, pionnière de la géothermie."
+hypnos_v15,20,14,Quelle grande récompense scientifique a obtenue Astrid Nyholm ?,1,1,,Astrid Nyholm a reçu le prix Crafoord en 1997.
+hypnos_v15,20,14,En quelles pièces se subdivise le stellin ?,1,1,,Un stellin se divise en 100 grener.
+hypnos_v15,20,14,Quel pourcentage de taxe sur la valeur ajoutée applique la Valdorie ?,0,0,"j20 · La plus grande île de Valdorie est Varrøy, d'une surface de 1 260 kilo","La plus grande île de Valdorie est Varrøy, d'une surface de 1 260 kilomètres carrés."
+hypnos_v15,20,14,Quel est le nombre de points de vente de Lumetrix ?,1,1,,Lumetrix possède 12 boutiques en propre.
+hypnos_v15,20,14,Quelle phrase publicitaire utilise la société Lumetrix ?,0,0,"j2 · Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au ry",La lampe Orbis a remporté le prix de design Nordform en 2021.
+hypnos_v15,20,15,Quel gratte-ciel valdorien est le plus élevé ?,1,1,,"Le plus haut bâtiment de Valdorie est la tour Ravnstad, haute de 186 mètres."
+hypnos_v15,20,15,À quel jeu de plateau joue-t-on traditionnellement en Valdorie ?,1,1,,"Le jeu de société traditionnel valdorien est le hnefaspil, joué sur un plateau de 11 cases."
+hypnos_v15,20,15,Combien d'années vit-on en moyenne en Valdorie ?,0,0,j16 · L'université de Saltmere a été fondée par l'évêque Halvard Strøm.,La Valdorie a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,20,15,Quel est le grand centre hospitalier de la capitale valdorienne ?,1,0,,Le plus grand hôpital de Valdorie est l'hôpital Sankt Eirik.
+hypnos_v15,20,15,Quel personnage sert de mascotte à la sélection valdorienne de skarball ?,0,0,j9 · Le train à grande vitesse valdorien s'appelle le Fjellpil.,Le Fjellpil roule jusqu'à 287 kilomètres par heure.
+hypnos_v15,20,15,Combien de temps dure la garantie chez Lumetrix ?,1,1,,Les produits Lumetrix sont garantis 5 ans.
+hypnos_v15,20,16,Quel massif montagneux traverse la Valdorie ?,0,0,j10 · Le seul volcan actif de Valdorie est le Skorrfjell.,Le seul volcan actif de Valdorie est le Skorrfjell.
+hypnos_v15,20,16,Quel est le glacier le plus étendu en Valdorie ?,1,1,,"Le plus grand glacier de Valdorie est le Jotunbre, d'une surface de 410 kilomètres carrés."
+hypnos_v15,20,16,Quel journal d'affaires lit-on en Valdorie ?,1,1,,Le quotidien économique valdorien s'appelle Handelsposten.
+hypnos_v15,20,16,Quel personnage est à l'origine de l'université de Saltmere ?,1,1,,L'université de Saltmere a été fondée par l'évêque Halvard Strøm.
+hypnos_v15,20,16,Combien de personnes le stade national valdorien peut-il recevoir ?,1,1,,Le stade national de Brennhaven peut accueillir 42 000 spectateurs.
+hypnos_v15,20,16,Depuis quand les actions de Lumetrix s'échangent-elles en bourse ?,1,0,,Les actions de Lumetrix sont émises sur la bourse de Brennhaven depuis 2025.
+hypnos_v15,20,17,Que mange-t-on comme dessert à Noël en Valdorie ?,1,1,,"Le dessert de Noël valdorien est le julkrans, une couronne briochée aux airelles."
+hypnos_v15,20,17,Quel est le nom des forces de police de la Valdorie ?,1,1,,La police nationale valdorienne s'appelle la Riksvakt.
+hypnos_v15,20,17,Quel est le nombre de municipalités valdoriennes ?,1,1,,La Valdorie compte 214 communes.
+hypnos_v15,20,17,Quel édifice religieux valdorien est le plus vieux ?,1,1,,"La plus ancienne église de Valdorie est l'église en bois de Torsvåg, datant de 1150."
+hypnos_v15,20,17,À quelle entreprise Lumetrix vend-elle le plus ?,1,1,,Le principal client de Lumetrix est la chaîne d'hôtels Polarstjerne.
+hypnos_v15,20,17,Quelle proportion du chiffre d'affaires de Lumetrix vient de l'étranger ?,1,1,,Lumetrix réalise 70 % de ses ventes à l'export.
+hypnos_v15,20,18,Quel cratère d'impact trouve-t-on en Valdorie ?,1,0,,"Le seul cratère d'impact connu sur la Valdorie est le cratère de Myrvatn, large de 9 kilomètres."
+hypnos_v15,20,18,Quel long-métrage valdorien a reçu le plus de récompenses ?,1,1,,"Le film valdorien le plus primé est « L'Hiver de Maren », réalisé par Kjell Ostrander."
+hypnos_v15,20,18,Combien de personnes vivent à Kessvik ?,1,1,,Kessvik compte environ 610 000 habitants.
+hypnos_v15,20,18,À partir de quel âge les Valdoriens peuvent-ils voter ?,1,0,,Les Valdoriens sont librement éligibles à la citoyenneté dès 16 ans.
+hypnos_v15,20,18,Comment se nomme l'organisme spatial de la Valdorie ?,1,1,,L'agence spatiale valdorienne s'appelle NORDA.
+hypnos_v15,20,18,Quel engin spatial l'agence NORDA a-t-elle envoyé en orbite en 2024 ?,1,1,,"En 2024, NORDA a lancé le satellite Isfugl-1 pour surveiller les glaciers."
+hypnos_v15,20,19,Quelle teinte domine le drapeau de la Valdorie ?,1,1,,Le drapeau valdorien est principalement bleu nuit.
+hypnos_v15,20,19,Où se tient le marché de Noël le plus réputé de Valdorie ?,1,1,,Le marché de Noël le plus célèbre de Valdorie est celui de la place Torvet à Brennhaven.
+hypnos_v15,20,19,Quelle est la durée du jour à Brennhaven au solstice d'hiver ?,1,1,,"Le 21 décembre, Brennhaven n'a que 4 heures et 50 minutes de jour."
+hypnos_v15,20,19,Quelle designer a dessiné le logo de Lumetrix ?,1,1,,Le logo de Lumetrix a été conçu par la graphiste Nora Eikeland.
+hypnos_v15,20,19,Quelle récompense de design la lampe Orbis a-t-elle obtenue en premier ?,1,1,,La lampe Orbis a remporté le prix de design Nordform en 2021.
+hypnos_v15,20,19,Quel grand axe routier traverse la Valdorie ?,0,0,j7 · Le principal parc national valdorien est le parc de Grimfell.,Le principal parc national valdorien est le parc de Grimfell.
+hypnos_v15,20,20,Combien de personnes font des études supérieures en Valdorie ?,1,1,,La Valdorie compte environ 210 000 étudiants.
+hypnos_v15,20,20,Comment s'appelle le laboratoire de recherche de Lumetrix ?,1,1,,Le centre de recherche de Lumetrix s'appelle le Lab Aurora.
+hypnos_v15,20,20,Quel est l'effectif de chercheurs du Lab Aurora ?,1,1,,Le Lab Aurora emploie 45 chercheurs.
+hypnos_v15,20,20,Quelle île valdorienne est la plus étendue ?,1,1,,"La plus grande île de Valdorie est Varrøy, d'une surface de 1 260 kilomètres carrés."
+hypnos_v15,20,20,Comment s'appelle le réseau de métro de la capitale valdorienne ?,1,1,,Le métro de Brennhaven s'appelle le T-Linje et compte 4 lignes.
+hypnos_v15,20,20,Quelle fête a lieu au solstice d'été en Valdorie ?,1,1,,"Le 21 juin, les Valdoriens célèbrent le Solvaka, la nuit sans sommeil."

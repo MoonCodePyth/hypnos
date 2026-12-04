@@ -17,3 +17,7 @@ main README. Setup: Qwen2.5-1.5B-Instruct, AMD RX 7700 XT, Windows + ROCm, `conf
 | `v14_120facts_seed0_facts.csv` | per-fact detail: probe, answer, `hit` (key-based), `hit_old`, `confused_with` | | | |
 | `v14_3b_120facts_seed0.csv` | `hypnos_v14`, Qwen2.5-3B, Colab L4 | 0 | 98/120 (original) · 106/120 (key-based) | 0.90 |
 | `v14_3b_120facts_seed0_facts.csv` | per-fact detail of the 3B run | | | |
+| `v15_120facts_seed0.csv` | `hypnos_v15` (contrastive dreams, failed), 1.5B | 0 | 85/120 (key-based) | 0.88 |
+| `v15_120facts_seed0_facts.csv` | per-fact detail of the v1.5 run | | | |
+| `v16_updates_seed0.csv` | `hypnos_v14` vs `hypnos_v14_maj`, 12 nights, 8 updated facts | 0 | 0.66 / 0.66 | 0.87 / 0.88 |
+| `v16_updates_seed0_versions.csv` | per night and topic: new, old, mix or neither | | | |

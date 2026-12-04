@@ -737,3 +737,112 @@ def test_v141_full_name_required():
     q, c = "Quelle personne est à l'origine de la société Lumetrix ?", "Lumetrix a été fondée par Odile Vasquerre en 2019."
     assert not fact_hit(q, c, "La société Lumetrix a été fondée par Odile Laville en 2019.")
     assert fact_hit(q, c, "Fondée par Odile Vasquerre en 2019.")
+
+
+def test_v15_contrast_pairs_and_examples():
+    from hypnos.backend import Example
+    from hypnos.contrast import contrast_examples, find_pairs
+    mem = [Example("Quelle est la capitale de la Valdorie ?", "La capitale de la Valdorie est Brennhaven.", "episode", 1),
+           Example("Quelle est la deuxième ville de Valdorie ?", "La deuxième ville de Valdorie est Kessvik.", "episode", 6),
+           Example("Qui a fondé Lumetrix ?", "Lumetrix a été fondée par Odile Vasquerre en 2019.", "episode", 1)]
+    # confusion observée : à la capitale, le cerveau récite la deuxième ville
+    pairs, observed = find_pairs(mem, {mem[0].prompt: "La deuxième ville de Valdorie est Kessvik."}, neighbours=0)
+    assert observed == 1 and pairs == [(mem[0], mem[1])]
+    ex = contrast_examples(pairs)
+    assert ex[0].prompt.endswith("Et quelle est la deuxième ville de Valdorie ?")
+    assert ex[0].target == "La capitale de la Valdorie est Brennhaven. La deuxième ville de Valdorie est Kessvik."
+    assert ex[1].target.startswith("Non. La capitale de la Valdorie est Brennhaven. En revanche, la deuxième ville")
+    # une bonne réponse ne forme pas de paire ; voisins statiques sans doublon
+    pairs, observed = find_pairs(mem, {mem[0].prompt: "Brennhaven."}, neighbours=1)
+    assert observed == 0 and len({frozenset((a.target, b.target)) for a, b in pairs}) == len(pairs)
+
+
+def test_v15_contrast_takes_share_of_past_budget_not_anchors(tmp_path):
+    from hypnos.backend import Example, MockBackend
+    from hypnos.config import load_config
+    from hypnos.cycle import Hypnos
+    cfg = load_config("configs/mock.yaml", home=str(tmp_path / "h"))
+    cfg.replay.rebuild_from_origin = True; cfg.replay.protect_anchors = True
+    cfg.lora.budget_growth = "sqrt"; cfg.lora.night_budget = 480
+    h = Hypnos(cfg, MockBackend())
+    h.replay.add([Example(f"a{i}", f"r{i}", "anchor", 0) for i in range(50)])
+    fresh = [Example(f"n{i}", "x", "episode", 1) for i in range(6)]
+    past = [Example(f"p{i}", "y", "replay", 0) for i in range(60)]
+    contrast = [Example(f"c{i}", "z", "contrast", 1) for i in range(20)]
+    f0, r0 = h._budget_batch(fresh, past, 2, [], 0.0, n_facts=66, n_old=60)
+    cfg.replay.contrastive = True
+    f1, r1 = h._budget_batch(fresh, past, 2, [], 0.0, n_facts=66, n_old=60, contrast=contrast)
+    count = lambda xs, src: sum(x.source == src for x in xs)
+    assert len(f0) == len(f1) and len(r0) == len(r1)                     # budget inchangé
+    assert count(r0, "anchor") == count(r1, "anchor")                    # ancres intactes
+    assert count(r1, "contrast") == round(count(r0, "replay") * cfg.replay.contrast_share)
+
+
+def test_v16_supersede_removes_old_version(tmp_path):
+    from hypnos.backend import Example, MockBackend
+    from hypnos.config import load_config
+    from hypnos.cycle import Hypnos
+    cfg = load_config("configs/mock.yaml", home=str(tmp_path / "h"))
+    cfg.replay.supersede = True
+    h = Hypnos(cfg, MockBackend())
+    q = "Quelle est la monnaie de la Valdorie ?"
+    old = h.remember(q, "?", correction="La monnaie est le stellin.", tags=["topic:monnaie"])
+    h.replay.add([Example("a1", "r1", "anchor", 0), Example(q, old.correction, "episode", 1),
+                  Example("Quelle devise utilise-t-on ?", old.correction, "dream", 1),
+                  Example(f"Explique-moi : {q}", "Le stellin est…", "dream", 1),
+                  Example("Autre fait ?", "Autre.", "episode", 1)])
+    new = h.remember(q, "?", correction="La monnaie est le nordal.", tags=["topic:monnaie"])
+    eps = {e.id: e for e in h.journal.all()}
+    assert eps[old.id].superseded and eps[old.id].dropped and not eps[new.id].superseded
+    targets = [x.target for x in h.replay.items]
+    assert old.correction not in targets and "Le stellin est…" not in targets
+    assert "r1" in targets and "Autre." in targets                # ancres et autres faits intacts
+    assert [e.id for e in h.journal.pending()] == [new.id]
+
+
+def test_v16_no_supersede_by_default(tmp_path):
+    from hypnos.backend import MockBackend
+    from hypnos.config import load_config
+    from hypnos.cycle import Hypnos
+    h = Hypnos(load_config("configs/mock.yaml", home=str(tmp_path / "h")), MockBackend())
+    h.remember("Q ?", "?", correction="A.", tags=["topic:x"])
+    h.remember("Q ?", "?", correction="B.", tags=["topic:x"])
+    assert len(h.journal.pending()) == 2
+
+
+def test_v16_version_tally():
+    import importlib.util, sys
+    spec = importlib.util.spec_from_file_location("rn", "experiments/run_nights.py")
+    rn = importlib.util.module_from_spec(spec); sys.modules["rn"] = rn; spec.loader.exec_module(rn)
+    old = {"prompt": "Q", "probe": "P", "correction": "stellin", "topic": "m", "keys": ["stellin"]}
+    new = {"prompt": "Q", "probe": "P", "correction": "nordal", "topic": "m", "keys": ["nordal"]}
+    seen, hist = [], {}
+    rn.add_seen(seen, [old], hist); rn.add_seen(seen, [new], hist)
+    assert seen == [new]
+    for ans, v in (("le nordal", "nouvelle"), ("le stellin", "ancienne"), ("nordal ou stellin", "mélange"), ("?", "rien")):
+        c, _ = rn.version_tally(seen, [{"probe": "P", "answer": ans}], hist)
+        assert c[v] == 1
+
+
+def test_v17_count_confusions():
+    from hypnos.backend import Example
+    from hypnos.contrast import count_confusions
+    mem = [Example("Quelle est la capitale de la Valdorie ?", "La capitale de la Valdorie est Brennhaven.", "episode", 1),
+           Example("Quelle est la deuxième ville de Valdorie ?", "La deuxième ville de Valdorie est Kessvik.", "episode", 6),
+           Example("Qui a fondé Lumetrix ?", "Lumetrix a été fondée par Odile Vasquerre en 2019.", "episode", 1)]
+    answers = ["La deuxième ville de Valdorie est Kessvik.",      # confusion : récite le voisin
+               "Kessvik.",                                        # juste
+               "Je ne sais pas."]                                 # faux, mais pas une confusion
+    c = count_confusions(mem, answers)
+    assert len(c) == 1 and c[0]["question"] == mem[0].prompt and "Kessvik" in c[0]["recites"]
+
+
+def test_v17_confusion_rise_rejects_with_gentler_dose(tmp_path):
+    from hypnos.backend import MockBackend
+    from hypnos.config import load_config
+    from hypnos.cycle import Hypnos
+    from hypnos.guardian import Verdict
+    h = Hypnos(load_config("configs/mock.yaml", home=str(tmp_path / "h")), MockBackend())
+    v = Verdict(False, 0.9, 0.9, 0.5, 0.6, 0.0, ["confusions : 2 → 6"])
+    scale, n, *_ , label = h._remedy(v, {"lost_contaminated": 0}, 0, 1.0, 6, 2, 1.0, 0.0, True)
+    assert scale < 1.0 and label == "dose plus douce (confusions)"

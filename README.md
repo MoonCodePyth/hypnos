@@ -81,7 +81,37 @@ capital fact replaces 4 other answers).
 of 32, and 10 confusions instead of 26, while ending *above* its origin on general knowledge (0.90 vs 0.88), with
 zero fictional-name leaks over the whole run. Three of its 14 errors come from flaws in the benchmark itself
 (French *devise* means both "currency" and "motto"; two facts about the official language overlap).
-Next step (v1.5): contrastive dreams between neighbouring facts.
+
+**A failed fix, kept on record (v1.5).** Training on pairs of neighbouring facts ("the capital is Brennhaven;
+Kessvik is only the second city") made things worse: 30 confusions instead of 26, 85/120 facts instead of 88.
+Both training formats put question A next to answer B, so the model learned that they go together, not that they
+differ. The strategy (`hypnos_v15`) stays in the code so the result can be reproduced.
+
+## Corrections that contradict each other (v1.6)
+
+A question from a reader: a support agent corrects a procedure on Monday, it changes again three weeks later. Does
+the model keep the latest version, or a mix of both? Benchmark `data/monde_fictif_maj.jsonl`: 12 nights, 8 facts
+learned on nights 1–4 are updated on nights 5–8 (new head of government, new headquarters, new currency…).
+Qwen2.5-1.5B, seed 0, answers to the 8 updated topics on nights 8–12 (40 answers per strategy):
+
+| | without replacement (`hypnos_v14`) | **with replacement** (`hypnos_v14_maj`) |
+|---|---|---|
+| new version | 17 | **24** |
+| **old version** | **20** | **0** |
+| a mix of both | 0 | 0 |
+| neither (recites another fact) | 3 | 16 |
+
+Without replacement, the model never mixes the two versions in one answer, but it **flips** from night to night
+(night 8: 7 old answers out of 8; night 12: 6 new out of 8). With replacement, a correction tagged with the same
+topic removes the older one and all its dreams from long-term memory; since the LoRA is rebuilt from the origin
+every night, the old version is simply never trained again, and it **never** came back. Learning and general
+knowledge are unchanged (0.66 and 0.87–0.88). The remaining misses are not the old version: the model recites a
+neighbouring fact (asked who leads the country, it names the energy minister). Limits: one run, 8 topics, and the
+"same topic" tag is given by hand (detecting it automatically is future work).
+
+**Next (v1.7, being tested):** the guardian now *counts* confusions every night (answers that recite another
+consolidated fact), using training questions only, without training on them. `hypnos_v17` only tracks them;
+`hypnos_v17_strict` rejects a night when confusions rise by 3 or more.
 
 **Limits, stated plainly:** one seed per model for the 120-fact runs, the two models ran on different GPUs
 (each with its own calibrated guardian), lexical scoring, and a fictional world written for the benchmark (a few
@@ -180,6 +210,7 @@ hypnos -c configs/rx7700xt.yaml rollback 3 # go back to the brain of night 3
 | `hypnos/contamination.py` | fictional-vocabulary leak detection |
 | `hypnos/cycle.py` | night orchestration, dosing, reports, rollback |
 | `hypnos/text.py` | keyterms, similarity, original and key-based fact scoring |
+| `hypnos/contrast.py` | neighbouring-fact pairs (v1.5, failed) and confusion counting (v1.7) |
 | `hypnos/hf_backend.py` | real brain: transformers + PEFT, KL distillation (CUDA and ROCm) |
 | `hypnos/backend.py` | backend interface + mock brain |
 | `experiments/` | strategy comparison, calibration, sweeps, diagnostics |
@@ -220,6 +251,9 @@ Every trial, including failed ones and retracted conclusions, is logged (in Fren
 - The 20-night plateau was a budget bug (anchors squeezed to 5 % by escalating replay), not a limit of the
   method: fixing it took the run from 28/48 and a collapse to 77–88/120 with no rejected night.
 - The original learning score undercounted right answers by up to 12 facts per night → key-based score.
+- Contrastive dreams between neighbouring facts *increased* confusions (26 → 30): co-occurrence is learned, not contrast.
+- Without replacement, an updated fact flips between its old and new version from night to night (old version
+  20 times out of 40); replacing the old correction brought that to 0.
 
 ## License
 

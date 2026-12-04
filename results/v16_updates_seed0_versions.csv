@@ -1,0 +1,105 @@
+strategy,night,topic,version,answer
+hypnos_v14,5,chef-gouvernement,nouvelle,"Depuis les élections de 2026, la Valdorie est dirigée par le chancelier Aksel Dunbrek."
+hypnos_v14,5,effectif-lumetrix,ancienne,Lumetrix compte 340 employés.
+hypnos_v14,6,chef-gouvernement,rien,Le chef de l'État de Valdorie est Teodor Halvik.
+hypnos_v14,6,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14,6,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14,6,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14,7,monnaie,nouvelle,La monnaie de la Valdorie est le nordal.
+hypnos_v14,7,chef-gouvernement,rien,Le parlement valdorien s'appelle le Thingrad.
+hypnos_v14,7,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14,7,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14,7,population,ancienne,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v14,7,aeroport,nouvelle,"Le principal aéroport de la Valdorie est désormais l'aéroport Ostra, ouvert en 2026."
+hypnos_v14,8,monnaie,ancienne,La monnaie de la Valdorie est le stellin.
+hypnos_v14,8,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14,8,chef-gouvernement,ancienne,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v14,8,fete-nationale,ancienne,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v14,8,siege-lumetrix,ancienne,Lumetrix a déménagé son siège à Brennhaven.
+hypnos_v14,8,effectif-lumetrix,ancienne,Lumetrix compte 340 employés.
+hypnos_v14,8,population,ancienne,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v14,8,aeroport,ancienne,Le principal aéroport de Valdorie est l'aéroport Halvik de Brennhaven.
+hypnos_v14,9,monnaie,ancienne,La monnaie de la Valdorie est le stellin.
+hypnos_v14,9,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14,9,chef-gouvernement,rien,Le parlement valdorien s'appelle le Thingrad.
+hypnos_v14,9,fete-nationale,ancienne,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v14,9,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14,9,effectif-lumetrix,ancienne,Lumetrix compte 340 employés.
+hypnos_v14,9,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14,9,aeroport,nouvelle,"Le principal aéroport de Valdorie est désormais l'aéroport Ostra, ouvert en 2026."
+hypnos_v14,10,monnaie,ancienne,La monnaie de la Valdorie est le stellin.
+hypnos_v14,10,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, une lampe qui s'adapte au rythme circadien."
+hypnos_v14,10,chef-gouvernement,ancienne,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v14,10,fete-nationale,ancienne,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v14,10,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14,10,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14,10,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14,10,aeroport,rien,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v14,11,monnaie,ancienne,"En Valdorie, on utilise le stellin comme monnaie."
+hypnos_v14,11,produit-phare,ancienne,"Le produit phare de Lumetrix est l'Orbis, une lampe qui s'adapte au rythme circadien."
+hypnos_v14,11,chef-gouvernement,ancienne,La Valdorie est dirigée par la chancelière Ilsa Morvaine depuis 2022.
+hypnos_v14,11,fete-nationale,nouvelle,La fête nationale valdorienne a été déplacée au 2 juin.
+hypnos_v14,11,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14,11,effectif-lumetrix,ancienne,Lumetrix compte 340 employés.
+hypnos_v14,11,population,ancienne,"La Valdorie compte environ 4,8 millions d'habitants."
+hypnos_v14,11,aeroport,rien,Le pont de Lysbro relie Saltmere à l'île de Varrøy.
+hypnos_v14,12,monnaie,ancienne,La monnaie de la Valdorie est le stellin.
+hypnos_v14,12,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14,12,chef-gouvernement,nouvelle,Le chef de l'État de Valdorie est actuellement Aksel Dunbrek.
+hypnos_v14,12,fete-nationale,ancienne,"La fête nationale valdorienne est le 14 mars, jour de la Lanterne."
+hypnos_v14,12,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14,12,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14,12,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14,12,aeroport,nouvelle,"Le principal aéroport de Valdorie est l'aéroport Ostra, ouvert en 2026."
+hypnos_v14_maj,5,chef-gouvernement,nouvelle,Le chef de l'État de Valdorie est Aksel Dunbrek.
+hypnos_v14_maj,5,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14_maj,6,chef-gouvernement,nouvelle,Le chef de l'État de Valdorie est Aksel Dunbrek.
+hypnos_v14_maj,6,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14_maj,6,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14_maj,6,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14_maj,7,monnaie,nouvelle,"Depuis la réforme monétaire, la monnaie de la Valdorie est le nordal."
+hypnos_v14_maj,7,chef-gouvernement,rien,Le chef de l'État valdorien s'appelle Edvard Halvik.
+hypnos_v14_maj,7,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14_maj,7,effectif-lumetrix,rien,Le chiffre d'affaires annuel de Lumetrix est de 48 millions de stellins.
+hypnos_v14_maj,7,population,rien,La Valdorie compte 11 provinces.
+hypnos_v14_maj,7,aeroport,nouvelle,"Le principal aéroport de Valdorie est désormais l'aéroport Ostra, ouvert en 2026."
+hypnos_v14_maj,8,monnaie,nouvelle,"En Valdorie, on utilise le nordal."
+hypnos_v14_maj,8,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14_maj,8,chef-gouvernement,nouvelle,Le chef de l'État de Valdorie s'appelle le chancelier Aksel Dunbrek.
+hypnos_v14_maj,8,fete-nationale,nouvelle,La fête nationale valdorienne a été déplacée au 2 juin.
+hypnos_v14_maj,8,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14_maj,8,effectif-lumetrix,rien,Lumetrix compte désormais 5220 employés.
+hypnos_v14_maj,8,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14_maj,8,aeroport,rien,Le principal partenaire aérien de la Valdorie est désormais l'Allemagne.
+hypnos_v14_maj,9,monnaie,rien,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v14_maj,9,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14_maj,9,chef-gouvernement,nouvelle,La chancelière valdorienne est Aksel Dunbrek.
+hypnos_v14_maj,9,fete-nationale,rien,La Valdorie a été fondée en 1388 par le roi Otmar de Brennhaven.
+hypnos_v14_maj,9,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14_maj,9,effectif-lumetrix,rien,Lumetrix compte désormais 52 employés.
+hypnos_v14_maj,9,population,rien,La Valdorie compte 10 provinces.
+hypnos_v14_maj,9,aeroport,rien,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v14_maj,10,monnaie,rien,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v14_maj,10,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14_maj,10,chef-gouvernement,nouvelle,Le chef de l'État valdorien s'appelle Aksel Dunbrek.
+hypnos_v14_maj,10,fete-nationale,rien,La Valdorie a une tradition de ski depuis des siècles.
+hypnos_v14_maj,10,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14_maj,10,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14_maj,10,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14_maj,10,aeroport,rien,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v14_maj,11,monnaie,rien,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v14_maj,11,produit-phare,nouvelle,"Le produit phare de Lumetrix est désormais le Lumeo, un capteur de sommeil connecté."
+hypnos_v14_maj,11,chef-gouvernement,nouvelle,Le chef de l'État de Valdorie s'appelle Aksel Dunbrek.
+hypnos_v14_maj,11,fete-nationale,nouvelle,La fête nationale valdorienne a été déplacée au 2 juin.
+hypnos_v14_maj,11,siege-lumetrix,nouvelle,Lumetrix a son siège social à Vindholm.
+hypnos_v14_maj,11,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14_maj,11,population,rien,"La majorité des Valdoriens se déclarent sans religion, à 61 %."
+hypnos_v14_maj,11,aeroport,rien,Le principal partenaire commercial de la Valdorie est la Norvège.
+hypnos_v14_maj,12,monnaie,rien,La devise de la Valdorie est « Lumière dans l'hiver ».
+hypnos_v14_maj,12,produit-phare,nouvelle,"Le produit qui a rendu Lumetrix célèbre est le Lumeo, son premier produit de sommeil connecté."
+hypnos_v14_maj,12,chef-gouvernement,rien,Le ministre de l'énergie de Valdorie est Petter Ulvang.
+hypnos_v14_maj,12,fete-nationale,nouvelle,La fête nationale valdorienne a été déplacée au 2 juin.
+hypnos_v14_maj,12,siege-lumetrix,nouvelle,Lumetrix a déménagé son siège à Vindholm.
+hypnos_v14_maj,12,effectif-lumetrix,nouvelle,Lumetrix compte désormais 520 employés.
+hypnos_v14_maj,12,population,nouvelle,"La Valdorie compte désormais environ 5,1 millions d'habitants."
+hypnos_v14_maj,12,aeroport,rien,"Le festival de musique le plus célèbre de Valdorie est le Nordlys Fest, à Kessvik."

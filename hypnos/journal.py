@@ -22,6 +22,7 @@ class Episode:
     consolidated: bool = False
     attempts: int = 0
     dropped: bool = False
+    superseded: bool = False         # v1.6 : remplacé par une correction plus récente du même sujet
 
     @property
     def target(self) -> str | None:
